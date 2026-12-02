@@ -210,6 +210,50 @@
   .s6 .sign .game { font-family: var(--display); font-size: 48px; color: var(--yellow); }
   .s6 .sign .names { font-size: 30px; font-weight: 700; color: #dfe5f3; }
   .s6 .chair { position: absolute; right: 90px; bottom: 110px; font-family: var(--display); font-size: 30px; color: var(--muted); transform: rotate(-4deg); }
+  /* ---------- Slide 7: SINCE ROUND 1 ---------- */
+  .s7 .head { display: flex; align-items: center; gap: 28px; }
+  .s7 .head .sub { font-size: 32px; font-weight: 700; color: var(--yellow); }
+  .s7 .grid { display: grid; grid-template-rows: 392px 392px; gap: 28px; margin-top: 28px; }
+  .s7 .row { display: grid; gap: 28px; }
+  .s7 .row.r1 { grid-template-columns: 760px 1fr; }
+  .s7 .row.r2 { grid-template-columns: 1fr 556px; }
+  .s7 .item {
+    background: var(--white); color: var(--ink); border-radius: 24px; padding: 22px 26px;
+    box-shadow: 10px 10px 0 rgba(0,0,0,.28); display: flex; flex-direction: column; min-height: 0; overflow: hidden;
+  }
+  .s7 .ih { display: flex; align-items: center; gap: 16px; }
+  .s7 .n {
+    flex: none; background: var(--red); color: var(--white); border-radius: 10px;
+    font-family: var(--display); font-size: 30px; line-height: 1; padding: 8px 14px;
+  }
+  .s7 .ih h3 { margin: 0; font-family: var(--display); font-size: 36px; line-height: 1; color: var(--red); white-space: nowrap; }
+  .s7 .line { margin: 10px 0 0; font-size: 27px; font-weight: 700; line-height: 1.22; color: var(--ink); }
+  .s7 .pics { flex: 1; min-height: 0; margin-top: 14px; display: grid; gap: 16px; }
+  .s7 .pics.two { grid-template-columns: 1fr 1fr; }
+  .s7 .shot { position: relative; overflow: hidden; border-radius: 16px; background: #000; min-height: 0; }
+  .s7 .shot img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+  .s7 .shot.diag svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  .s7 .shot .cap { font-size: 27px; padding: 6px 18px; }
+  .s7 .fixed { flex: 1; min-height: 0; margin-top: 14px; border-radius: 16px; background: var(--navy); display: flex; align-items: center; gap: 40px; padding: 0 48px; }
+  .s7 .fixed .big { font-family: var(--display); font-size: 112px; line-height: 1; color: var(--yellow); }
+  .s7 .fixed p { margin: 0; font-size: 36px; font-weight: 800; line-height: 1.25; color: #fff; }
+  .s7 .tag {
+    position: absolute; top: 10px; right: 10px; z-index: 2;
+    background: var(--red); color: var(--white); font-family: var(--display); font-size: 26px; line-height: 1;
+    padding: 6px 12px; border-radius: 8px; letter-spacing: .04em;
+  }
+  .s7 .tag.orig { background: var(--navy); color: var(--yellow); }
+  .s7 .tag.tl { left: 10px; right: auto; }
+  /* item 3: text column + 3x2 track grid */
+  .s7 .maps { flex-direction: row; gap: 22px; }
+  .s7 .maps .txt { width: 284px; flex: none; display: flex; flex-direction: column; }
+  .s7 .maps .count { margin-top: 22px; font-family: var(--display); font-size: 54px; line-height: 1; color: var(--ink); }
+  .s7 .maps .count small { display: block; margin-top: 10px; font-size: 32px; color: var(--red); }
+  .s7 .maps .pics { margin-top: 0; grid-template-columns: repeat(3, 1fr); grid-template-rows: 1fr 1fr; gap: 10px; }
+  .s7 .maps .shot { border-radius: 12px; }
+  .s7 .maps .shot .cap { font-size: 26px; padding: 3px 12px; border-top-right-radius: 12px; white-space: nowrap; letter-spacing: -.01em; }
+  .s7 .shot .cap.br { left: auto; right: 0; border-top-right-radius: 0; border-top-left-radius: 18px; }
+  .s7 .shot .cap.top { top: 0; bottom: auto; border-top-right-radius: 0; border-bottom-right-radius: 18px; }
   .ph video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; z-index: 1; background: #000; }
   .print-only { display: none !important; }
   @media print { .screen-only { display: none !important; } .print-only { display: block !important; } }
@@ -423,6 +467,63 @@
     <div class="sec"><span class="num">6</span> THE ASK <span class="time">4:30 &ndash; 5:00</span></div>
     <div>Office Chair Chaos &middot; Teletubbies</div>
     <div class="who">Presenter: <b>Luc Fourie</b> (+ David)</div>
+  </div>
+</section>
+
+<!-- ===================== 7. SINCE ROUND 1 ===================== -->
+<section class="slide s7">
+  <div class="tape"></div>
+  <div class="head">
+    <span class="chip">07</span>
+    <h2 class="title">WHAT&rsquo;S NEW SINCE ROUND 1</h2>
+  </div>
+  <div class="grid">
+    <div class="row r1">
+      <div class="item">
+        <div class="ih"><span class="n">1</span><h3>WE POLISHED THE GAME</h3></div>
+        <p class="line">New menu flow, a Learn to Play mode, control presets, a new results screen, and a bug-fix pass.</p>
+        <div class="pics">
+          <div class="shot"><img src="img/since_polish_menu.png" alt="New main menu with Learn to Play"></div>
+        </div>
+      </div>
+      <div class="item">
+        <div class="ih"><span class="n">2</span><h3>NO MORE WHEELS IN THE FLOOR</h3></div>
+        <p class="line">Wheels used to sink or fade into the floor. Our Nov 29 QA pass fixed it at the root cause.</p>
+        <div class="fixed">
+          <div class="big">FIXED</div>
+          <p>Wheels now roll on top of the floor, not through it.</p>
+        </div>
+      </div>
+    </div>
+    <div class="row r2">
+      <div class="item maps">
+        <div class="txt">
+          <div class="ih"><span class="n">3</span><h3>NEW MAPS</h3></div>
+          <div class="count">6 TRACKS<small>(5 NEW)</small></div>
+          <p class="line">Five new race tracks join our original, Overtime Circuit.</p>
+        </div>
+        <div class="pics">
+          <div class="shot"><img src="img/since_track_overtime.png" alt="Overtime Circuit"><span class="tag orig">ORIGINAL</span><div class="cap">Overtime Circuit</div></div>
+          <div class="shot"><img src="img/since_track_hot_desking.png" alt="Hot Desking"><span class="tag">NEW</span><div class="cap">Hot Desking</div></div>
+          <div class="shot"><img src="img/since_track_last_slice.png" alt="Last Slice"><span class="tag">NEW</span><div class="cap">Last Slice</div></div>
+          <div class="shot"><img src="img/since_track_afterparty.png" alt="Afterparty in Orbit"><span class="tag">NEW</span><div class="cap">Afterparty in Orbit</div></div>
+          <div class="shot"><img src="img/since_track_mail_room.png" alt="The Mail Room"><span class="tag">NEW</span><div class="cap">The Mail Room</div></div>
+          <div class="shot"><img src="img/since_track_warehouse.png" alt="The Warehouse"><span class="tag">NEW</span><div class="cap">The Warehouse</div></div>
+        </div>
+      </div>
+      <div class="item">
+        <div class="ih"><span class="n">4</span><h3>LEFTOVERS BOOST</h3></div>
+        <p class="line">Grab the fridge&rsquo;s Forgotten Leftovers for a gas-powered boost.</p>
+        <div class="pics">
+          <div class="shot"><img src="img/since_leftovers_boost.png" alt="Leftovers boost with the GAS meter"><div class="cap yellow top">GAS = boost left</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer">
+    <div class="sec"><span class="num">7</span> SINCE ROUND 1</div>
+    <div>Office Chair Chaos &middot; Teletubbies</div>
+    <div class="who">Presenter: <b>David Benjo</b></div>
   </div>
 </section>
 

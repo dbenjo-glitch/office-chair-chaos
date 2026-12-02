@@ -11,8 +11,10 @@
 | 4 | PIPELINE | 2:00-3:00 | David | 1:00 | ~150 |
 | 5 | THE PROOF | 3:00-4:30 | David | 1:30 | ~220 |
 | 6 | THE ASK | 4:30-5:00 | Luc (+ David) | 0:30 | ~70 |
+| 7 | SINCE ROUND 1 | after slide 6 | David | 0:30 | ~70 |
 
 David: 3:30 (about 520 words). Luc: 1:30 (about 220 words).
+Slide 7 (what is new since round 1) comes after slide 6. David presents it (0:30, about 70 words).
 Read the script word for word. If you are running long, skip the lines marked *(optional)*.
 
 ---
@@ -112,3 +114,16 @@ Read the script word for word. If you are running long, skip the lines marked *(
 > **David:** And if not yet, we'd love to know what would get it there. Thank you.
 
 *[Stop. Hard stop at 5:00.]*
+
+---
+
+## Slide 7 - SINCE ROUND 1
+**Speaker: David Benjo. Target 0:30 (~70 words).**
+
+> Here's what's new since round one. First, we polished the game: a new menu flow, a Learn to Play training mode, control presets and a new results screen, plus a bug-fix pass.
+>
+> Second, wheels no longer sink or fade into the floor. We tracked that down and fixed it at the root cause.
+>
+> Third, five new race tracks, so six in total.
+>
+> And fourth, a new item, the Forgotten Leftovers. Grab them from the office fridge for a gas-powered boost.

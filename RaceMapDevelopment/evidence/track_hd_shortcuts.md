@@ -1,0 +1,260 @@
+# Track test hot_desking / hd_shortcuts (2026-11-09 04:57)
+
+Items off, time scale 2. Bots only.
+- wipeout: You (The Agent) at 27.2 s, fire, at (7.5, 0.0, 26.6), next gate 5
+- wipeout: You (The Agent) at 31.7 s, fire, at (7.7, 0.0, 26.5), next gate 5
+- wipeout: You (The Agent) at 37.1 s, fire, at (8.3, 0.0, 25.6), next gate 5
+- wipeout: Big Dave at 37.1 s, fire, at (6.1, 0.0, 18.3), next gate 5
+- wipeout: Sir Roundtable at 37.1 s, fire, at (5.6, 0.0, 16.3), next gate 5
+- wipeout: The Sports Crashout at 37.1 s, fire, at (5.2, 0.0, 17.7), next gate 5
+- wipeout: You (The Agent) at 42.6 s, fire, at (7.5, 0.0, 23.2), next gate 5
+- wipeout: Big Dave at 42.8 s, fire, at (7.6, 0.0, 26.5), next gate 5
+- wipeout: Sir Roundtable at 43.1 s, fire, at (5.8, 0.0, 26.9), next gate 5
+- wipeout: The Sports Crashout at 45.4 s, fire, at (3.6, 0.0, 21.0), next gate 5
+- wipeout: You (The Agent) at 48.1 s, fire, at (7.0, 0.0, 23.5), next gate 5
+- wipeout: Big Dave at 48.2 s, fire, at (7.5, 0.0, 26.7), next gate 5
+- wipeout: You (The Agent) at 53.6 s, fire, at (6.8, 0.0, 24.3), next gate 5
+- wipeout: The Sports Crashout at 53.6 s, fire, at (6.8, 0.0, 21.4), next gate 5
+- wipeout: Big Dave at 53.7 s, fire, at (7.6, 0.0, 26.7), next gate 5
+- wipeout: Sir Roundtable at 56.4 s, fire, at (3.5, 0.0, 18.5), next gate 5
+- wipeout: You (The Agent) at 59.1 s, fire, at (6.6, 0.0, 23.1), next gate 5
+- wipeout: Big Dave at 59.4 s, fire, at (7.9, 0.0, 26.6), next gate 5
+- wipeout: The Sports Crashout at 60.2 s, fire, at (6.1, 0.0, 26.8), next gate 5
+- wipeout: You (The Agent) at 64.6 s, fire, at (6.5, 0.0, 22.8), next gate 5
+- wipeout: Sir Roundtable at 64.6 s, fire, at (8.4, 0.0, 25.0), next gate 5
+- wipeout: Big Dave at 65.0 s, fire, at (7.9, 0.0, 26.6), next gate 5
+- wipeout: You (The Agent) at 70.1 s, fire, at (6.8, 0.0, 22.9), next gate 5
+- wipeout: The Sports Crashout at 70.1 s, fire, at (6.2, 0.0, 18.5), next gate 5
+- wipeout: Big Dave at 70.5 s, fire, at (7.5, 0.0, 26.7), next gate 5
+- wipeout: You (The Agent) at 75.6 s, fire, at (6.9, 0.0, 23.1), next gate 5
+- wipeout: Big Dave at 76.0 s, fire, at (7.7, 0.0, 26.7), next gate 5
+- wipeout: Sir Roundtable at 78.4 s, fire, at (3.2, 0.0, 20.4), next gate 5
+- wipeout: You (The Agent) at 81.1 s, fire, at (7.2, 0.0, 22.7), next gate 5
+- wipeout: The Sports Crashout at 81.1 s, fire, at (6.1, 0.0, 14.0), next gate 5
+- wipeout: Big Dave at 81.6 s, fire, at (7.7, 0.0, 26.7), next gate 5
+- wipeout: You (The Agent) at 86.6 s, fire, at (6.8, 0.0, 23.0), next gate 5
+- wipeout: Sir Roundtable at 86.6 s, fire, at (5.7, 0.0, 17.3), next gate 5
+- wipeout: Big Dave at 87.2 s, fire, at (7.8, 0.0, 26.6), next gate 5
+- wipeout: The Sports Crashout at 87.6 s, fire, at (6.1, 0.0, 26.9), next gate 5
+- wipeout: You (The Agent) at 92.1 s, fire, at (7.5, 0.0, 23.1), next gate 5
+- wipeout: Big Dave at 92.7 s, fire, at (7.5, 0.0, 26.6), next gate 5
+- wipeout: Sir Roundtable at 92.7 s, fire, at (5.8, 0.0, 26.9), next gate 5
+- wipeout: You (The Agent) at 97.6 s, fire, at (6.4, 0.0, 22.7), next gate 5
+- wipeout: The Sports Crashout at 97.6 s, fire, at (6.3, 0.0, 18.7), next gate 5
+- wipeout: Big Dave at 98.2 s, fire, at (7.5, 0.0, 26.5), next gate 5
+- wipeout: You (The Agent) at 103.1 s, fire, at (8.2, 0.0, 24.0), next gate 5
+- wipeout: Sir Roundtable at 103.1 s, fire, at (7.2, 0.0, 20.0), next gate 5
+- wipeout: Big Dave at 103.8 s, fire, at (7.6, 0.0, 26.5), next gate 5
+- wipeout: The Sports Crashout at 104.0 s, fire, at (5.9, 0.0, 26.9), next gate 5
+- wipeout: You (The Agent) at 108.6 s, fire, at (7.0, 0.0, 22.9), next gate 5
+- wipeout: Big Dave at 109.1 s, fire, at (7.2, 0.0, 26.7), next gate 5
+- wipeout: You (The Agent) at 114.1 s, fire, at (6.8, 0.0, 23.2), next gate 5
+- wipeout: Sir Roundtable at 114.1 s, fire, at (5.8, 0.0, 26.9), next gate 5
+- wipeout: The Sports Crashout at 114.1 s, fire, at (6.3, 0.0, 16.7), next gate 5
+- wipeout: Big Dave at 115.4 s, fire, at (7.8, 0.0, 26.7), next gate 5
+- wipeout: You (The Agent) at 119.6 s, fire, at (7.2, 0.0, 23.7), next gate 5
+- wipeout: Big Dave at 120.9 s, fire, at (7.6, 0.0, 26.6), next gate 5
+- wipeout: Sir Roundtable at 122.3 s, fire, at (4.6, 0.0, 26.7), next gate 5
+- wipeout: The Sports Crashout at 122.3 s, fire, at (3.6, 0.0, 18.6), next gate 5
+- wipeout: You (The Agent) at 125.1 s, fire, at (7.1, 0.0, 23.0), next gate 5
+- wipeout: Big Dave at 126.3 s, fire, at (7.3, 0.0, 26.7), next gate 5
+- wipeout: You (The Agent) at 130.6 s, fire, at (6.5, 0.0, 22.9), next gate 5
+- wipeout: Sir Roundtable at 130.6 s, fire, at (8.3, 0.0, 25.1), next gate 5
+- wipeout: Big Dave at 131.8 s, fire, at (7.6, 0.0, 26.7), next gate 5
+- wipeout: The Sports Crashout at 133.4 s, fire, at (4.0, 0.0, 19.9), next gate 5
+- wipeout: You (The Agent) at 136.1 s, fire, at (6.9, 0.0, 22.5), next gate 5
+- wipeout: Sir Roundtable at 136.1 s, fire, at (6.3, 0.0, 27.0), next gate 5
+- wipeout: You (The Agent) at 141.6 s, fire, at (6.5, 0.0, 24.1), next gate 5
+- wipeout: Big Dave at 141.6 s, fire, at (6.3, 0.0, 18.0), next gate 5
+- wipeout: The Sports Crashout at 141.6 s, fire, at (7.1, 0.0, 21.2), next gate 5
+- wipeout: You (The Agent) at 147.1 s, fire, at (7.2, 0.0, 24.0), next gate 5
+- wipeout: Sir Roundtable at 147.1 s, fire, at (5.8, 0.0, 26.9), next gate 5
+- wipeout: Big Dave at 147.5 s, fire, at (7.7, 0.0, 26.6), next gate 5
+- wipeout: You (The Agent) at 152.6 s, fire, at (7.0, 0.0, 22.4), next gate 5
+- wipeout: The Sports Crashout at 152.6 s, fire, at (5.8, 0.0, 15.0), next gate 5
+- wipeout: Big Dave at 153.0 s, fire, at (7.7, 0.0, 26.7), next gate 5
+- wipeout: Sir Roundtable at 155.4 s, fire, at (4.6, 0.0, 26.7), next gate 5
+- wipeout: You (The Agent) at 158.1 s, fire, at (6.6, 0.0, 22.7), next gate 5
+- wipeout: Big Dave at 158.4 s, fire, at (7.4, 0.0, 26.7), next gate 5
+- wipeout: The Sports Crashout at 159.0 s, fire, at (5.8, 0.0, 26.8), next gate 5
+- wipeout: You (The Agent) at 163.6 s, fire, at (6.6, 0.0, 22.5), next gate 5
+- wipeout: Sir Roundtable at 163.6 s, fire, at (8.3, 0.0, 23.9), next gate 5
+- wipeout: Big Dave at 163.9 s, fire, at (7.5, 0.0, 26.7), next gate 5
+- wipeout: You (The Agent) at 169.1 s, fire, at (7.5, 0.0, 23.4), next gate 5
+- wipeout: The Sports Crashout at 169.1 s, fire, at (5.4, 0.0, 13.9), next gate 5
+- wipeout: Big Dave at 169.2 s, fire, at (7.3, 0.0, 26.7), next gate 5
+- wipeout: You (The Agent) at 174.6 s, fire, at (6.6, 0.0, 22.8), next gate 5
+- wipeout: Big Dave at 174.8 s, fire, at (7.7, 0.0, 26.7), next gate 5
+- wipeout: Sir Roundtable at 177.4 s, fire, at (4.5, 0.0, 26.8), next gate 5
+- wipeout: You (The Agent) at 180.1 s, fire, at (7.7, 0.0, 23.6), next gate 5
+- wipeout: The Sports Crashout at 180.1 s, fire, at (5.7, 0.0, 14.2), next gate 5
+- wipeout: Big Dave at 180.4 s, fire, at (7.7, 0.0, 26.6), next gate 5
+- wipeout: You (The Agent) at 185.6 s, fire, at (6.7, 0.0, 23.1), next gate 5
+- wipeout: Sir Roundtable at 185.6 s, fire, at (6.7, 0.0, 18.7), next gate 5
+- wipeout: Big Dave at 185.7 s, fire, at (7.4, 0.0, 26.7), next gate 5
+- wipeout: You (The Agent) at 191.1 s, fire, at (7.5, 0.0, 23.1), next gate 5
+- wipeout: The Sports Crashout at 191.1 s, fire, at (5.9, 0.0, 14.1), next gate 5
+- wipeout: Big Dave at 191.2 s, fire, at (7.8, 0.0, 26.7), next gate 5
+- wipeout: You (The Agent) at 196.6 s, fire, at (6.9, 0.0, 22.9), next gate 5
+- wipeout: Big Dave at 197.0 s, fire, at (7.7, 0.0, 26.7), next gate 5
+- wipeout: Sir Roundtable at 199.6 s, reset, at (5.7, 0.0, 27.0), next gate 5
+- wipeout: You (The Agent) at 202.1 s, fire, at (8.6, 0.0, 24.8), next gate 5
+- wipeout: The Sports Crashout at 202.1 s, fire, at (5.9, 0.0, 13.9), next gate 5
+- wipeout: Big Dave at 202.4 s, fire, at (7.7, 0.0, 26.7), next gate 5
+- wipeout: You (The Agent) at 207.6 s, fire, at (6.6, 0.0, 25.0), next gate 5
+- wipeout: Sir Roundtable at 207.6 s, fire, at (8.4, 0.0, 25.9), next gate 5
+- wipeout: Big Dave at 208.0 s, fire, at (7.7, 0.0, 26.7), next gate 5
+- wipeout: You (The Agent) at 213.1 s, fire, at (8.3, 0.0, 23.8), next gate 5
+- wipeout: The Sports Crashout at 213.1 s, fire, at (6.7, 0.0, 20.6), next gate 5
+- wipeout: Big Dave at 213.3 s, fire, at (7.1, 0.0, 26.8), next gate 5
+- wipeout: You (The Agent) at 218.6 s, fire, at (6.5, 0.0, 22.6), next gate 5
+- wipeout: Big Dave at 219.2 s, fire, at (7.7, 0.0, 26.6), next gate 5
+- wipeout: Sir Roundtable at 219.5 s, fire, at (5.6, 0.0, 27.1), next gate 5
+- wipeout: You (The Agent) at 224.1 s, fire, at (6.9, 0.0, 23.2), next gate 5
+- wipeout: The Sports Crashout at 224.1 s, fire, at (6.5, 0.0, 15.9), next gate 5
+- wipeout: Big Dave at 224.7 s, fire, at (7.6, 0.0, 26.6), next gate 5
+- wipeout: You (The Agent) at 229.6 s, fire, at (8.6, 0.0, 24.5), next gate 5
+- wipeout: Sir Roundtable at 229.6 s, fire, at (7.9, 0.0, 23.8), next gate 5
+- wipeout: Big Dave at 230.2 s, fire, at (7.6, 0.0, 26.6), next gate 5
+- wipeout: The Sports Crashout at 230.2 s, fire, at (5.4, 0.0, 26.9), next gate 5
+- wipeout: You (The Agent) at 235.1 s, fire, at (6.8, 0.0, 23.3), next gate 5
+- wipeout: Sir Roundtable at 235.7 s, fire, at (5.8, 0.0, 26.9), next gate 5
+- wipeout: Big Dave at 235.8 s, fire, at (7.5, 0.0, 26.6), next gate 5
+- wipeout: You (The Agent) at 240.6 s, fire, at (7.7, 0.0, 22.8), next gate 5
+- wipeout: Sir Roundtable at 240.7 s, fire, at (5.4, 0.0, 27.1), next gate 5
+- wipeout: Big Dave at 241.3 s, fire, at (7.6, 0.0, 26.5), next gate 5
+- wipeout: The Sports Crashout at 243.4 s, fire, at (3.2, 0.0, 16.7), next gate 5
+- wipeout: You (The Agent) at 246.1 s, fire, at (7.0, 0.0, 22.9), next gate 5
+- wipeout: Big Dave at 246.9 s, fire, at (7.7, 0.0, 26.6), next gate 5
+- wipeout: You (The Agent) at 251.6 s, fire, at (7.0, 0.0, 25.0), next gate 5
+- wipeout: Sir Roundtable at 251.6 s, fire, at (6.0, 0.0, 26.9), next gate 5
+- wipeout: The Sports Crashout at 251.6 s, fire, at (6.6, 0.0, 21.6), next gate 5
+- wipeout: Big Dave at 252.5 s, fire, at (7.7, 0.0, 26.6), next gate 5
+- wipeout: You (The Agent) at 257.1 s, fire, at (6.8, 0.0, 22.7), next gate 5
+- wipeout: Sir Roundtable at 257.1 s, fire, at (5.8, 0.0, 26.8), next gate 5
+- wipeout: Big Dave at 257.9 s, fire, at (7.5, 0.0, 26.7), next gate 5
+- wipeout: You (The Agent) at 262.6 s, fire, at (6.8, 0.0, 22.7), next gate 5
+- wipeout: Sir Roundtable at 262.6 s, fire, at (6.3, 0.0, 26.6), next gate 5
+- wipeout: Big Dave at 263.3 s, fire, at (7.5, 0.0, 26.7), next gate 5
+- wipeout: You (The Agent) at 268.1 s, fire, at (6.9, 0.0, 23.2), next gate 5
+- wipeout: Sir Roundtable at 268.8 s, fire, at (5.8, 0.0, 26.9), next gate 5
+- wipeout: Big Dave at 268.9 s, fire, at (7.8, 0.0, 26.7), next gate 5
+- wipeout: You (The Agent) at 273.6 s, fire, at (6.6, 0.0, 23.3), next gate 5
+- wipeout: Sir Roundtable at 273.8 s, fire, at (5.4, 0.0, 27.1), next gate 5
+- wipeout: Big Dave at 274.6 s, fire, at (7.7, 0.0, 26.7), next gate 5
+- wipeout: You (The Agent) at 279.1 s, fire, at (7.6, 0.0, 23.7), next gate 5
+- wipeout: Sir Roundtable at 279.1 s, fire, at (5.5, 0.0, 27.1), next gate 5
+- wipeout: Big Dave at 280.4 s, fire, at (8.2, 0.0, 26.6), next gate 5
+- wipeout: You (The Agent) at 284.6 s, fire, at (6.8, 0.0, 22.7), next gate 5
+- wipeout: Big Dave at 285.9 s, fire, at (7.6, 0.0, 26.7), next gate 5
+- wipeout: Sir Roundtable at 287.4 s, fire, at (4.3, 0.0, 25.5), next gate 5
+- wipeout: You (The Agent) at 290.1 s, fire, at (7.0, 0.0, 22.8), next gate 5
+- wipeout: Big Dave at 291.3 s, fire, at (7.4, 0.0, 26.7), next gate 5
+- wipeout: You (The Agent) at 295.6 s, fire, at (7.1, 0.0, 22.7), next gate 5
+- wipeout: Sir Roundtable at 295.6 s, fire, at (6.9, 0.0, 20.3), next gate 5
+- wipeout: Big Dave at 296.6 s, fire, at (7.4, 0.0, 26.7), next gate 5
+- wipeout: You (The Agent) at 301.1 s, fire, at (7.1, 0.0, 23.0), next gate 5
+- wipeout: Big Dave at 302.0 s, fire, at (7.6, 0.0, 26.7), next gate 5
+- wipeout: You (The Agent) at 306.6 s, fire, at (7.0, 0.0, 22.5), next gate 5
+- wipeout: Sir Roundtable at 306.6 s, fire, at (6.5, 0.0, 23.8), next gate 5
+- wipeout: The Sports Crashout at 306.6 s, fire, at (5.5, 0.0, 12.9), next gate 5
+- wipeout: Big Dave at 307.6 s, fire, at (7.8, 0.0, 26.7), next gate 5
+- wipeout: You (The Agent) at 312.1 s, fire, at (7.3, 0.0, 23.3), next gate 5
+- wipeout: Sir Roundtable at 312.1 s, fire, at (6.0, 0.0, 26.9), next gate 5
+- wipeout: Big Dave at 313.3 s, fire, at (8.0, 0.0, 26.6), next gate 5
+- wipeout: You (The Agent) at 317.6 s, fire, at (6.6, 0.0, 23.8), next gate 5
+- wipeout: The Sports Crashout at 317.6 s, fire, at (4.3, 0.0, 19.5), next gate 5
+- wipeout: Sir Roundtable at 320.7 s, fire, at (5.5, 0.0, 27.0), next gate 5
+- wipeout: You (The Agent) at 323.1 s, fire, at (6.6, 0.0, 22.3), next gate 5
+- wipeout: Big Dave at 323.1 s, fire, at (5.7, 0.0, 14.9), next gate 5
+- wipeout: You (The Agent) at 328.6 s, fire, at (6.4, 0.0, 22.7), next gate 5
+- wipeout: Sir Roundtable at 328.6 s, fire, at (7.5, 0.0, 19.5), next gate 5
+- wipeout: The Sports Crashout at 328.6 s, fire, at (5.6, 0.0, 14.7), next gate 5
+- wipeout: Big Dave at 328.8 s, fire, at (7.8, 0.0, 26.7), next gate 5
+- wipeout: You (The Agent) at 334.1 s, fire, at (7.6, 0.0, 23.4), next gate 5
+- wipeout: Big Dave at 334.5 s, fire, at (7.9, 0.0, 26.6), next gate 5
+- wipeout: You (The Agent) at 339.6 s, fire, at (7.1, 0.0, 22.9), next gate 5
+- wipeout: The Sports Crashout at 339.6 s, fire, at (5.9, 0.0, 17.9), next gate 5
+- wipeout: Big Dave at 339.6 s, fire, at (7.0, 0.0, 26.8), next gate 5
+- wipeout: Sir Roundtable at 342.4 s, fire, at (4.5, 0.0, 26.8), next gate 5
+- wipeout: You (The Agent) at 345.1 s, fire, at (7.4, 0.0, 22.9), next gate 5
+- wipeout: Big Dave at 345.2 s, fire, at (7.7, 0.0, 26.7), next gate 5
+- wipeout: You (The Agent) at 350.6 s, fire, at (7.1, 0.0, 22.6), next gate 5
+- wipeout: Sir Roundtable at 350.6 s, fire, at (7.1, 0.0, 19.0), next gate 5
+- wipeout: The Sports Crashout at 350.6 s, fire, at (6.0, 0.0, 13.9), next gate 5
+- wipeout: Big Dave at 350.7 s, fire, at (7.5, 0.0, 26.7), next gate 5
+- wipeout: You (The Agent) at 356.1 s, fire, at (7.4, 0.0, 23.2), next gate 5
+- wipeout: Big Dave at 356.3 s, fire, at (7.9, 0.0, 26.6), next gate 5
+- wipeout: You (The Agent) at 361.6 s, fire, at (7.0, 0.0, 22.6), next gate 5
+- wipeout: The Sports Crashout at 361.6 s, fire, at (5.9, 0.0, 14.8), next gate 5
+- wipeout: Big Dave at 361.8 s, fire, at (7.6, 0.0, 26.7), next gate 5
+- wipeout: Sir Roundtable at 364.4 s, fire, at (3.6, 0.0, 20.9), next gate 5
+- wipeout: You (The Agent) at 367.1 s, fire, at (6.6, 0.0, 22.7), next gate 5
+- wipeout: Big Dave at 367.1 s, fire, at (7.3, 0.0, 26.6), next gate 5
+- wipeout: You (The Agent) at 372.6 s, fire, at (6.4, 0.0, 24.3), next gate 5
+- wipeout: Big Dave at 372.6 s, fire, at (7.4, 0.0, 26.6), next gate 5
+- wipeout: Sir Roundtable at 372.6 s, fire, at (8.4, 0.0, 26.2), next gate 5
+- wipeout: The Sports Crashout at 372.6 s, fire, at (5.7, 0.0, 15.7), next gate 5
+- wipeout: You (The Agent) at 378.1 s, fire, at (6.9, 0.0, 24.2), next gate 5
+- wipeout: Big Dave at 378.2 s, fire, at (7.7, 0.0, 26.5), next gate 5
+- wipeout: You (The Agent) at 383.6 s, fire, at (6.6, 0.0, 22.3), next gate 5
+- wipeout: The Sports Crashout at 383.6 s, fire, at (5.8, 0.0, 15.6), next gate 5
+- wipeout: Big Dave at 383.7 s, fire, at (7.7, 0.0, 26.6), next gate 5
+- wipeout: Sir Roundtable at 386.8 s, reset, at (5.5, 0.0, 27.2), next gate 5
+- wipeout: You (The Agent) at 389.1 s, fire, at (7.5, 0.0, 23.1), next gate 5
+- wipeout: Big Dave at 389.2 s, fire, at (7.6, 0.0, 26.5), next gate 5
+- wipeout: You (The Agent) at 394.6 s, fire, at (7.0, 0.0, 23.1), next gate 5
+- wipeout: Sir Roundtable at 394.6 s, fire, at (5.8, 0.0, 26.9), next gate 5
+- wipeout: The Sports Crashout at 394.6 s, fire, at (5.7, 0.0, 14.6), next gate 5
+- wipeout: Big Dave at 394.9 s, fire, at (7.6, 0.0, 26.7), next gate 5
+
+## Race 1
+
+| rider | chair | skill | finish | wipeouts | stopped s | splits |
+|---|---|---|---|---|---|---|
+| You (The Agent) | H01 | 0.3 | DNF | 68 | 16.3 | 1.7 6.9 6.3 5.6 5.7 -  |
+| Big Dave | H02 | 0.7 | DNF | 64 | 21.0 | 1.6 6.9 13.9 5.7 5.2 -  |
+| Sir Roundtable | H03 | 0.6 | DNF | 41 | 115.5 | 2.8 6.3 8.5 5.9 8.6 -  |
+| The Sports Crashout | H01 | 0.6 | DNF | 33 | 22.6 | 272.0 9.0 8.3 5.6 6.7 -  |
+- wipeout: Sir Roundtable at 17.8 s, fire, at (41.3, 0.0, 23.7), next gate 2
+- wipeout: You (Big Dave) at 37.1 s, fire, at (5.1, 0.0, 13.8), next gate 5
+- wipeout: The Salaryman at 37.1 s, fire, at (6.1, 0.0, 20.4), next gate 5
+- wipeout: You (Big Dave) at 42.6 s, fire, at (7.3, 0.0, 24.9), next gate 5
+- wipeout: The Salaryman at 43.8 s, fire, at (7.6, 0.0, 26.6), next gate 5
+- wipeout: You (Big Dave) at 48.1 s, fire, at (7.5, 0.0, 24.3), next gate 5
+- wipeout: You (Big Dave) at 53.6 s, fire, at (7.4, 0.0, 24.6), next gate 5
+- wipeout: Sir Roundtable at 53.6 s, fire, at (6.3, 0.0, 18.6), next gate 5
+- wipeout: The Salaryman at 53.6 s, fire, at (5.6, 0.0, 14.0), next gate 5
+- wipeout: You (Big Dave) at 59.1 s, fire, at (7.8, 0.0, 24.5), next gate 5
+- wipeout: Sir Roundtable at 59.1 s, fire, at (6.6, 0.0, 24.8), next gate 5
+- wipeout: The Salaryman at 59.8 s, fire, at (7.3, 0.0, 26.7), next gate 5
+- wipeout: You (Big Dave) at 64.6 s, fire, at (7.8, 0.0, 25.0), next gate 5
+- wipeout: Sir Roundtable at 64.6 s, fire, at (6.8, 0.0, 24.9), next gate 5
+- wipeout: You (Big Dave) at 70.1 s, fire, at (7.9, 0.0, 24.6), next gate 5
+- wipeout: Sir Roundtable at 70.1 s, fire, at (6.7, 0.0, 24.4), next gate 5
+- wipeout: The Salaryman at 70.1 s, fire, at (5.9, 0.1, 13.8), next gate 5
+- wipeout: You (Big Dave) at 75.6 s, fire, at (7.8, 0.0, 24.7), next gate 5
+- wipeout: Sir Roundtable at 75.6 s, fire, at (6.7, 0.0, 24.8), next gate 5
+- wipeout: The Salaryman at 76.9 s, fire, at (7.7, 0.0, 26.6), next gate 5
+- wipeout: You (Big Dave) at 81.1 s, fire, at (7.9, 0.0, 24.9), next gate 5
+- wipeout: Sir Roundtable at 81.1 s, fire, at (7.0, 0.0, 24.3), next gate 5
+- wipeout: You (Big Dave) at 86.6 s, fire, at (7.9, 0.0, 24.9), next gate 5
+- wipeout: Sir Roundtable at 86.6 s, fire, at (6.8, 0.0, 24.8), next gate 5
+- wipeout: The Salaryman at 86.6 s, fire, at (5.6, 0.1, 13.5), next gate 5
+- wipeout: You (Big Dave) at 92.1 s, fire, at (7.8, 0.0, 24.8), next gate 5
+- wipeout: Sir Roundtable at 92.1 s, fire, at (6.7, 0.0, 24.7), next gate 5
+- wipeout: You (Big Dave) at 97.6 s, fire, at (7.8, 0.0, 24.7), next gate 5
+- wipeout: Sir Roundtable at 97.6 s, fire, at (6.8, 0.0, 24.5), next gate 5
+- wipeout: You (Big Dave) at 103.1 s, fire, at (7.8, 0.0, 24.9), next gate 5
+- wipeout: Sir Roundtable at 103.1 s, fire, at (6.7, 0.0, 24.9), next gate 5
+- wipeout: You (Big Dave) at 108.6 s, fire, at (7.8, 0.0, 24.6), next gate 5
+- wipeout: Sir Roundtable at 108.6 s, fire, at (6.8, 0.0, 24.5), next gate 5
+
+## Race 2
+
+| rider | chair | skill | finish | wipeouts | stopped s | splits |
+|---|---|---|---|---|---|---|
+| You (Big Dave) | H02 | 0.6 | DNF | 14 | 5.6 | 1.6 6.8 10.4 5.9 7.5 -  |
+| Sir Roundtable | H03 | 0.5 | DNF | 12 | 11.8 | 1.6 7.4 25.3 8.4 6.2 -  |
+| The Salaryman | H01 | 0.5 | DNF | 7 | 4.9 | 108.4 -99.5 11.5 5.9 6.8 -  |
+| Ms. Chalk | H04 | 0.6 | 84.1 | 0 | 0.6 | 40.4 9.4 7.7 5.8 7.4 13.3  |

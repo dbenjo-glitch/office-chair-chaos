@@ -1,0 +1,150 @@
+{
+  "formatVersion": 1,
+  "catalogVersion": 1,
+  "meta": {
+    "id": "reply_all",
+    "title": "Reply All",
+    "oneLiner": "Someone hit Reply All, so the whole company is racing to the top floor to unsend it.",
+    "tier": "standard",
+    "origin": "official"
+  },
+  "theme": {
+    "base": "open_plan_day",
+    "zones": [
+      { "id": "server_aisle", "from": { "path": "upstairs", "node": "u0", "along": 0 }, "theme": "server_room_cold" },
+      { "id": "the_long_scroll", "from": { "path": "upstairs", "node": "u2", "along": 8 }, "theme": "loading_bay" },
+      { "id": "unsend_party", "from": { "path": "upstairs", "node": "u4", "along": 0 }, "theme": "party_floor" }
+    ]
+  },
+  "route": {
+    "kind": "point_to_point",
+    "laps": 1,
+    "paths": [
+      {
+        "id": "ground",
+        "closed": false,
+        "floor": "carpet_grey",
+        "wall": { "style": "plaster_white", "height": 1.5 },
+        "nodes": [
+          { "id": "g0", "x": 0, "y": 0, "z": 0, "halfWidth": 5, "radius": 8 },
+          { "id": "g1", "x": 46, "y": 0, "z": 0, "halfWidth": 6.5, "radius": 8 },
+          { "id": "g2", "x": 46, "y": 0, "z": 36, "halfWidth": 6.5, "radius": 8 },
+          { "id": "g3", "x": 10, "y": 0, "z": 36, "halfWidth": 5.5, "radius": 7 },
+          { "id": "g4", "x": 10, "y": 0, "z": 62, "halfWidth": 5.6, "radius": 8 }
+        ]
+      },
+      {
+        "id": "upstairs",
+        "closed": false,
+        "floor": "raised_floor_grid",
+        "wall": { "style": "server_rack_panel", "height": 2.2 },
+        "ceilingHeight": 4.6,
+        "nodes": [
+          { "id": "u0", "x": 10, "y": 6, "z": 66.6, "halfWidth": 4.5, "radius": 8 },
+          { "id": "u1", "x": 10, "y": 6, "z": 88, "halfWidth": 5.5, "radius": 8 },
+          { "id": "u2", "x": 64, "y": 6, "z": 88, "halfWidth": 5, "radius": 8 },
+          { "id": "u3", "x": 64, "y": 0, "z": 22, "halfWidth": 5, "radius": 8 },
+          { "id": "u4", "x": 96, "y": 0, "z": 22, "halfWidth": 4.5, "radius": 6.5 },
+          { "id": "u5", "x": 96, "y": 0, "z": -16, "halfWidth": 5, "radius": 8 }
+        ]
+      }
+    ]
+  },
+  "modules": [
+    {
+      "id": "lifts_main",
+      "type": "elevator_bank",
+      "fromPath": "ground",
+      "toPath": "upstairs",
+      "bays": 2,
+      "travelSeconds": 3,
+      "dwellBottom": 3.6,
+      "dwellTop": 2.2,
+      "phaseStart": 0
+    },
+    {
+      "id": "cable_tray_slot",
+      "type": "island",
+      "style": "cable_tray",
+      "at": { "path": "upstairs", "node": "u2", "along": -6 },
+      "length": 12,
+      "latFrom": 2.2,
+      "latTo": 3.2,
+      "shortcut": { "side": "right", "minBotSkill": 0.6 }
+    }
+  ],
+  "hazards": [
+    {
+      "id": "auto_reply_row",
+      "type": "flame_row",
+      "at": { "path": "ground", "node": "g1", "along": 7.3 },
+      "length": 16,
+      "lanes": [
+        { "lateral": -4.3, "halfWidth": 1.85, "period": 10.5, "warn": 2.5, "burn": 2, "phase": 5.3 },
+        { "lateral": 0, "halfWidth": 1.85, "period": 10.5, "warn": 2.5, "burn": 2, "phase": 1.8 },
+        { "lateral": 4.3, "halfWidth": 1.85, "period": 10.5, "warn": 2.5, "burn": 2, "phase": 8.8 }
+      ],
+      "dividers": [
+        { "lateral": -2.15, "width": 0.6, "from": 0, "to": 7 },
+        { "lateral": -2.15, "width": 0.6, "from": 9, "to": 16 },
+        { "lateral": 2.15, "width": 0.6, "from": 0, "to": 7 },
+        { "lateral": 2.15, "width": 0.6, "from": 9, "to": 16 }
+      ]
+    },
+    {
+      "id": "cooling_fans",
+      "type": "wind_zone",
+      "at": { "path": "upstairs", "node": "u1", "along": 12 },
+      "length": 22,
+      "lateral": 0,
+      "halfSpan": 4.5,
+      "direction": "left",
+      "accel": 2,
+      "onSeconds": 3,
+      "offSeconds": 3
+    }
+  ],
+  "checkpoints": [
+    { "id": "cp_start", "at": { "path": "ground", "node": "g0", "along": 14 } },
+    { "id": "cp_row_in", "at": { "path": "ground", "node": "g1", "along": 3 } },
+    { "id": "cp_row_out", "at": { "path": "ground", "node": "g2", "along": -7 } },
+    { "id": "cp_bend", "at": { "path": "ground", "node": "g3", "along": 0 } },
+    { "id": "cp_lobby", "at": { "path": "ground", "node": "g4", "along": -10 } },
+    { "id": "cp_top", "at": { "path": "upstairs", "node": "u0", "along": 8 } },
+    { "id": "cp_aisle", "at": { "path": "upstairs", "node": "u1", "along": 9 } },
+    { "id": "cp_ramp_top", "at": { "path": "upstairs", "node": "u2", "along": 9 } },
+    { "id": "cp_ramp_mid", "at": { "path": "upstairs", "node": "u3", "along": -30 } },
+    { "id": "cp_ramp_foot", "at": { "path": "upstairs", "node": "u3", "along": 8 } },
+    { "id": "cp_party", "at": { "path": "upstairs", "node": "u4", "along": 7 } }
+  ],
+  "spawns": {
+    "at": { "path": "ground", "node": "g0", "along": 14 },
+    "slots": 6,
+    "halfSpan": 1.9
+  },
+  "finish": {
+    "at": { "path": "upstairs", "node": "u5", "along": -6 },
+    "celebration": "confetti"
+  },
+  "props": [
+    { "kind": "vending_machine", "at": { "path": "ground", "node": "g1", "along": -14 }, "lateral": 5.45, "yaw": 0 },
+    { "kind": "plant_pot", "at": { "path": "ground", "node": "g1", "along": -22 }, "lateral": -5.25, "yaw": 0 },
+    { "kind": "watercooler", "at": { "path": "ground", "node": "g2", "along": 12 }, "lateral": 5.85, "yaw": 0 },
+    { "kind": "cone_traffic", "at": { "path": "ground", "node": "g2", "along": 16 }, "lateral": 3.5, "yaw": 0 },
+    { "kind": "wet_floor_sign", "at": { "path": "ground", "node": "g2", "along": 19 }, "lateral": 3, "yaw": 30 },
+    { "kind": "paper_pile", "at": { "path": "ground", "node": "g3", "along": 7 }, "lateral": -3, "yaw": 15 },
+    { "kind": "box_stack", "at": { "path": "ground", "node": "g3", "along": 12 }, "lateral": 4.4, "yaw": 0 },
+    { "kind": "coffee_machine", "at": { "path": "upstairs", "node": "u4", "along": -10 }, "lateral": 4.05, "yaw": 0 },
+    { "kind": "rug_flat", "at": { "path": "upstairs", "node": "u5", "along": -14 }, "lateral": 0, "yaw": 0 }
+  ],
+  "dress": [
+    { "type": "sign", "phrase": "desk_booking", "at": { "path": "ground", "node": "g1", "along": 7 }, "lateral": 0, "up": 3.1, "yaw": 0, "height": 0.8 },
+    { "type": "sign", "phrase": "please_stop_replying", "at": { "path": "ground", "node": "g4", "along": -6 }, "lateral": 5.6, "up": 2.2, "yaw": 90, "height": 0.7 },
+    { "type": "sign", "phrase": "server_room", "at": { "path": "upstairs", "node": "u0", "along": 3 }, "lateral": 0, "up": 3, "yaw": 0, "height": 0.6 },
+    { "type": "sign", "phrase": "per_my_last_email", "at": { "path": "upstairs", "node": "u3", "along": -20 }, "lateral": -5, "up": 2, "yaw": -90, "height": 0.7 },
+    { "type": "sign", "phrase": "unsend", "at": { "path": "upstairs", "node": "u5", "along": -5 }, "lateral": 0, "up": 3.4, "yaw": 0, "height": 2 },
+    { "type": "disco_floor", "at": { "path": "upstairs", "node": "u5", "along": -20 }, "length": 12, "tile": 2, "halfSpan": 4, "palette": "party_neon", "beat": 0.5 },
+    { "type": "confetti", "at": { "path": "upstairs", "node": "u5", "along": -6 } },
+    { "type": "spinner", "kind": "mirror_ball", "at": { "path": "upstairs", "node": "u5", "along": -14 }, "lateral": 0, "up": 4, "degreesPerSecond": 40 }
+  ]
+}

@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 899416366a4a35c4db118267e1f4308d, type: 3}
+  m_Name: C07
+  m_EditorClassIdentifier: Assembly-CSharp::OCC.CharacterDefinition
+  id: C07
+  displayName: The Gamer
+  blurb: Medium afro, blue headphones, zero chill.
+  shirtColor: {r: 0.95, g: 0.5, b: 0.1, a: 1}
+  skinColor: {r: 0.38, g: 0.24, b: 0.15, a: 1}
+  pantsColor: {r: 0.15, g: 0.2, b: 0.35, a: 1}
+  bellyScale: 1
+  model: {fileID: 7813144327962097420, guid: 2bc1dfd3c2db95c438383cd5b300a7dc, type: 3}
+  modelYaw: 90
+  seatedHeight: 1.26
+  forwardOffset: 0.12
+  stickId: 
+  leftHanded: 0
+  seatOffset: {x: 0, y: 0, z: 0}
+  menuSwayDeg: 2
+  menuSwayPeriod: 7
+  menuBreathDeg: 1.2
+  menuBreathRate: 16
+  menuLookDeg: 10
+  menuLookInterval: {x: 2, y: 4}
+  menuLookCentre: 0.5
+  menuPostureDeg: 4
+  menuHeadPitchDeg: 3

@@ -1,0 +1,620 @@
+# Track test hot_desking / hd_grey1 (2026-11-09 03:08)
+
+Items off, time scale 2. Bots only.
+- wipeout: You (The Agent) at 0.0 s, fell, at (17.5, -57.0, 1.9), next gate 0
+- wipeout: The Salaryman at 0.0 s, fell, at (17.5, -57.0, -1.9), next gate 0
+- wipeout: Big Dave at 0.0 s, fell, at (14.0, -57.0, -1.9), next gate 0
+- wipeout: You (The Agent) at 0.1 s, fire, at (4.8, 0.0, 10.2), next gate 0
+- wipeout: The Salaryman at 0.7 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 0.7 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 2.0 s, tilt, at (17.1, -0.9, 0.9), next gate 0
+- wipeout: The Salaryman at 2.8 s, fire, at (2.1, 0.0, 10.4), next gate 0
+- wipeout: Big Dave at 2.8 s, fire, at (0.5, 0.0, 11.8), next gate 0
+- wipeout: You (The Agent) at 3.2 s, reset, at (4.1, -2.1, 10.4), next gate 0
+- wipeout: Ms. Chalk at 4.7 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 5.3 s, fire, at (4.8, 0.0, 10.2), next gate 0
+- wipeout: The Salaryman at 5.4 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 5.4 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: Ms. Chalk at 7.4 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: The Salaryman at 8.1 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 8.1 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: You (The Agent) at 8.5 s, reset, at (4.1, -2.0, 10.4), next gate 0
+- wipeout: Ms. Chalk at 10.1 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 10.5 s, fire, at (4.8, 0.0, 10.2), next gate 0
+- wipeout: The Salaryman at 10.8 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 10.8 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: Ms. Chalk at 12.8 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: The Salaryman at 13.1 s, fire, at (2.1, -0.2, 10.4), next gate 0
+- wipeout: Big Dave at 13.1 s, fire, at (0.5, -0.2, 11.8), next gate 0
+- wipeout: You (The Agent) at 13.7 s, reset, at (4.1, -2.2, 10.4), next gate 0
+- wipeout: Ms. Chalk at 15.4 s, reset, at (0.5, -2.2, 10.6), next gate 0
+- wipeout: The Salaryman at 15.7 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 15.7 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: You (The Agent) at 15.8 s, fire, at (4.8, 0.0, 10.2), next gate 0
+- wipeout: Ms. Chalk at 18.1 s, reset, at (0.5, -2.2, 10.6), next gate 0
+- wipeout: The Salaryman at 18.4 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 18.4 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: You (The Agent) at 19.0 s, reset, at (4.1, -2.0, 10.3), next gate 0
+- wipeout: Ms. Chalk at 20.8 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: The Salaryman at 21.1 s, reset, at (2.1, -2.0, 10.4), next gate 0
+- wipeout: Big Dave at 21.1 s, reset, at (0.5, -2.0, 11.8), next gate 0
+- wipeout: You (The Agent) at 21.3 s, fire, at (4.9, -0.2, 10.1), next gate 0
+- wipeout: Ms. Chalk at 23.5 s, reset, at (0.5, -2.2, 10.6), next gate 0
+- wipeout: The Salaryman at 23.8 s, reset, at (2.1, -2.0, 10.4), next gate 0
+- wipeout: Big Dave at 23.8 s, reset, at (0.5, -2.0, 11.8), next gate 0
+- wipeout: You (The Agent) at 24.5 s, reset, at (4.1, -2.2, 10.4), next gate 0
+- wipeout: Ms. Chalk at 25.5 s, fire, at (0.5, 0.0, 10.6), next gate 0
+- wipeout: The Salaryman at 26.4 s, reset, at (2.1, -2.0, 10.4), next gate 0
+- wipeout: Big Dave at 26.4 s, reset, at (0.5, -2.0, 11.8), next gate 0
+- wipeout: You (The Agent) at 26.8 s, fire, at (4.8, -0.2, 10.1), next gate 0
+- wipeout: Ms. Chalk at 28.2 s, reset, at (0.5, -2.0, 10.6), next gate 0
+- wipeout: The Salaryman at 29.1 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 29.1 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: You (The Agent) at 30.0 s, reset, at (4.1, -2.1, 10.4), next gate 0
+- wipeout: Ms. Chalk at 30.8 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: The Salaryman at 31.8 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 31.8 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: You (The Agent) at 32.3 s, fire, at (4.8, -0.2, 10.1), next gate 0
+- wipeout: Ms. Chalk at 33.5 s, reset, at (0.5, -2.0, 10.6), next gate 0
+- wipeout: The Salaryman at 34.5 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 34.5 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: You (The Agent) at 35.5 s, reset, at (4.1, -2.0, 10.4), next gate 0
+- wipeout: Ms. Chalk at 35.5 s, fire, at (0.5, 0.0, 10.6), next gate 0
+- wipeout: The Salaryman at 37.2 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 37.2 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: You (The Agent) at 37.8 s, fire, at (4.9, -0.2, 10.1), next gate 0
+- wipeout: Ms. Chalk at 38.2 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: The Salaryman at 39.9 s, reset, at (2.1, -2.0, 10.4), next gate 0
+- wipeout: Big Dave at 39.9 s, reset, at (0.5, -2.0, 11.8), next gate 0
+- wipeout: Ms. Chalk at 40.9 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 41.0 s, reset, at (4.1, -2.1, 10.4), next gate 0
+- wipeout: The Salaryman at 42.6 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 42.6 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: You (The Agent) at 43.3 s, fire, at (4.8, -0.1, 10.2), next gate 0
+- wipeout: Ms. Chalk at 43.6 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: The Salaryman at 45.2 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 45.2 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 46.0 s, fire, at (0.5, -1.0, 10.6), next gate 0
+- wipeout: You (The Agent) at 46.5 s, reset, at (4.1, -2.1, 10.4), next gate 0
+- wipeout: The Salaryman at 47.3 s, fire, at (2.1, 0.0, 10.4), next gate 0
+- wipeout: Big Dave at 47.3 s, fire, at (0.5, 0.0, 11.8), next gate 0
+- wipeout: Ms. Chalk at 48.7 s, reset, at (0.5, -2.2, 10.6), next gate 0
+- wipeout: You (The Agent) at 48.8 s, fire, at (4.9, -0.3, 10.1), next gate 0
+- wipeout: The Salaryman at 50.0 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 50.0 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: Ms. Chalk at 51.4 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 52.0 s, reset, at (4.0, -2.2, 10.4), next gate 0
+- wipeout: The Salaryman at 52.6 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 52.6 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 54.1 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 54.3 s, fire, at (4.8, -0.1, 10.2), next gate 0
+- wipeout: The Salaryman at 55.3 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 55.3 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: Ms. Chalk at 56.8 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: The Salaryman at 57.4 s, fire, at (2.1, 0.0, 10.4), next gate 0
+- wipeout: Big Dave at 57.4 s, fire, at (0.5, 0.0, 11.8), next gate 0
+- wipeout: You (The Agent) at 57.5 s, reset, at (4.1, -2.0, 10.4), next gate 0
+- wipeout: Ms. Chalk at 59.5 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 59.8 s, fire, at (4.8, -0.2, 10.1), next gate 0
+- wipeout: The Salaryman at 60.0 s, reset, at (2.1, -2.0, 10.4), next gate 0
+- wipeout: Big Dave at 60.0 s, reset, at (0.5, -2.0, 11.8), next gate 0
+- wipeout: Ms. Chalk at 62.1 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: The Salaryman at 62.7 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 62.7 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: You (The Agent) at 63.0 s, reset, at (4.2, -2.0, 10.3), next gate 0
+- wipeout: Ms. Chalk at 64.8 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 65.3 s, fire, at (4.9, -0.2, 10.1), next gate 0
+- wipeout: The Salaryman at 65.4 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 65.4 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 67.5 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: The Salaryman at 68.1 s, fire, at (2.1, -1.7, 10.4), next gate 0
+- wipeout: Big Dave at 68.1 s, fire, at (0.5, -1.7, 11.8), next gate 0
+- wipeout: You (The Agent) at 68.5 s, reset, at (4.1, -2.1, 10.4), next gate 0
+- wipeout: Ms. Chalk at 69.5 s, fire, at (0.5, 0.0, 10.6), next gate 0
+- wipeout: The Salaryman at 70.7 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 70.7 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: You (The Agent) at 70.8 s, fire, at (4.9, -0.2, 10.1), next gate 0
+- wipeout: Ms. Chalk at 72.2 s, reset, at (0.5, -2.2, 10.6), next gate 0
+- wipeout: The Salaryman at 73.4 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 73.4 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: You (The Agent) at 74.0 s, reset, at (4.1, -2.1, 10.4), next gate 0
+- wipeout: Ms. Chalk at 74.9 s, reset, at (0.5, -2.0, 10.6), next gate 0
+- wipeout: The Salaryman at 76.1 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 76.1 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: You (The Agent) at 76.3 s, fire, at (4.9, -0.2, 10.1), next gate 0
+- wipeout: Ms. Chalk at 77.5 s, reset, at (0.5, -2.2, 10.6), next gate 0
+- wipeout: The Salaryman at 78.8 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 78.8 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: You (The Agent) at 79.5 s, reset, at (4.1, -2.0, 10.3), next gate 0
+- wipeout: Ms. Chalk at 79.6 s, fire, at (0.5, 0.0, 10.6), next gate 0
+- wipeout: The Salaryman at 81.5 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 81.5 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: You (The Agent) at 81.8 s, fire, at (4.9, -0.2, 10.1), next gate 0
+- wipeout: Ms. Chalk at 82.3 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: The Salaryman at 84.2 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 84.2 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: You (The Agent) at 85.0 s, reset, at (4.1, -2.1, 10.4), next gate 0
+- wipeout: Ms. Chalk at 85.0 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: The Salaryman at 86.9 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 86.9 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: You (The Agent) at 87.3 s, fire, at (4.9, -0.2, 10.1), next gate 0
+- wipeout: Ms. Chalk at 87.7 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: The Salaryman at 89.6 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 89.6 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: Ms. Chalk at 90.1 s, fire, at (0.5, -0.7, 10.6), next gate 0
+- wipeout: You (The Agent) at 90.5 s, reset, at (4.1, -2.0, 10.3), next gate 0
+- wipeout: The Salaryman at 92.3 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 92.3 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 92.7 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 92.8 s, fire, at (4.9, -0.2, 10.1), next gate 0
+- wipeout: The Salaryman at 94.9 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 94.9 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: Ms. Chalk at 95.4 s, reset, at (0.5, -2.0, 10.6), next gate 0
+- wipeout: You (The Agent) at 96.0 s, reset, at (4.2, -2.1, 10.3), next gate 0
+- wipeout: The Salaryman at 97.6 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 97.6 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 98.1 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 98.3 s, fire, at (4.9, -0.2, 10.1), next gate 0
+- wipeout: The Salaryman at 100.3 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 100.3 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 100.8 s, reset, at (0.5, -2.2, 10.6), next gate 0
+- wipeout: You (The Agent) at 101.5 s, reset, at (4.1, -2.0, 10.4), next gate 0
+- wipeout: The Salaryman at 102.3 s, fire, at (2.1, 0.0, 10.4), next gate 0
+- wipeout: Big Dave at 102.3 s, fire, at (0.5, 0.0, 11.8), next gate 0
+- wipeout: Ms. Chalk at 103.5 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 103.8 s, fire, at (4.9, -0.2, 10.1), next gate 0
+- wipeout: The Salaryman at 105.0 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 105.0 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 106.2 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 107.0 s, reset, at (4.1, -2.0, 10.3), next gate 0
+- wipeout: The Salaryman at 107.7 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 107.7 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: Ms. Chalk at 108.9 s, reset, at (0.5, -2.2, 10.6), next gate 0
+- wipeout: You (The Agent) at 109.3 s, fire, at (4.9, -0.2, 10.1), next gate 0
+- wipeout: The Salaryman at 110.4 s, reset, at (2.1, -2.0, 10.4), next gate 0
+- wipeout: Big Dave at 110.4 s, reset, at (0.5, -2.0, 11.8), next gate 0
+- wipeout: Ms. Chalk at 111.5 s, reset, at (0.5, -2.2, 10.6), next gate 0
+- wipeout: The Salaryman at 112.4 s, fire, at (2.1, 0.0, 10.4), next gate 0
+- wipeout: Big Dave at 112.4 s, fire, at (0.5, 0.0, 11.8), next gate 0
+- wipeout: You (The Agent) at 112.5 s, reset, at (4.0, -2.2, 10.4), next gate 0
+- wipeout: Ms. Chalk at 114.2 s, reset, at (0.5, -2.0, 10.6), next gate 0
+- wipeout: You (The Agent) at 114.8 s, fire, at (4.8, -0.2, 10.1), next gate 0
+- wipeout: The Salaryman at 115.1 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 115.1 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: Ms. Chalk at 116.9 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: The Salaryman at 117.8 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 117.8 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: You (The Agent) at 118.0 s, reset, at (4.1, -2.0, 10.4), next gate 0
+- wipeout: Ms. Chalk at 119.6 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 120.3 s, fire, at (4.9, -0.2, 10.1), next gate 0
+- wipeout: The Salaryman at 120.5 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 120.5 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: Ms. Chalk at 122.3 s, reset, at (0.5, -2.0, 10.6), next gate 0
+- wipeout: The Salaryman at 123.0 s, fire, at (2.1, -1.3, 10.4), next gate 0
+- wipeout: Big Dave at 123.0 s, fire, at (0.5, -1.3, 11.8), next gate 0
+- wipeout: You (The Agent) at 123.5 s, reset, at (4.1, -2.1, 10.3), next gate 0
+- wipeout: Ms. Chalk at 124.3 s, fire, at (0.5, 0.0, 10.6), next gate 0
+- wipeout: The Salaryman at 125.7 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 125.7 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: You (The Agent) at 125.8 s, fire, at (4.9, -0.2, 10.1), next gate 0
+- wipeout: Ms. Chalk at 126.9 s, reset, at (0.5, -2.0, 10.6), next gate 0
+- wipeout: The Salaryman at 128.4 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 128.4 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: You (The Agent) at 129.0 s, reset, at (4.1, -2.2, 10.4), next gate 0
+- wipeout: Ms. Chalk at 129.6 s, reset, at (0.5, -2.2, 10.6), next gate 0
+- wipeout: The Salaryman at 131.1 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 131.1 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: You (The Agent) at 131.3 s, fire, at (4.8, -0.2, 10.1), next gate 0
+- wipeout: Ms. Chalk at 132.3 s, reset, at (0.5, -2.2, 10.6), next gate 0
+- wipeout: The Salaryman at 133.8 s, reset, at (2.1, -2.0, 10.4), next gate 0
+- wipeout: Big Dave at 133.8 s, reset, at (0.5, -2.0, 11.8), next gate 0
+- wipeout: Ms. Chalk at 134.3 s, fire, at (0.5, 0.0, 10.6), next gate 0
+- wipeout: You (The Agent) at 134.5 s, reset, at (4.1, -2.2, 10.4), next gate 0
+- wipeout: The Salaryman at 136.5 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 136.5 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: You (The Agent) at 136.8 s, fire, at (4.8, -0.2, 10.1), next gate 0
+- wipeout: Ms. Chalk at 137.0 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: The Salaryman at 139.1 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 139.1 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 139.7 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 140.0 s, reset, at (4.0, -2.2, 10.4), next gate 0
+- wipeout: The Salaryman at 141.8 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 141.8 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: You (The Agent) at 142.3 s, fire, at (4.8, -0.2, 10.1), next gate 0
+- wipeout: Ms. Chalk at 142.4 s, reset, at (0.5, -2.2, 10.6), next gate 0
+- wipeout: The Salaryman at 144.5 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 144.5 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: Ms. Chalk at 145.1 s, reset, at (0.5, -2.0, 10.6), next gate 0
+- wipeout: You (The Agent) at 145.5 s, reset, at (4.1, -2.2, 10.4), next gate 0
+- wipeout: The Salaryman at 147.2 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 147.2 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 147.7 s, reset, at (0.5, -2.0, 10.6), next gate 0
+- wipeout: You (The Agent) at 147.8 s, fire, at (4.8, -0.2, 10.1), next gate 0
+- wipeout: The Salaryman at 149.9 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 149.9 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 150.4 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 151.0 s, reset, at (4.1, -2.1, 10.4), next gate 0
+- wipeout: The Salaryman at 152.6 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 152.6 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 153.1 s, reset, at (0.5, -2.2, 10.6), next gate 0
+- wipeout: You (The Agent) at 153.3 s, fire, at (4.8, -0.2, 10.1), next gate 0
+- wipeout: The Salaryman at 155.3 s, reset, at (2.1, -2.0, 10.4), next gate 0
+- wipeout: Big Dave at 155.3 s, reset, at (0.5, -2.0, 11.8), next gate 0
+- wipeout: Ms. Chalk at 155.8 s, reset, at (0.5, -2.2, 10.6), next gate 0
+- wipeout: You (The Agent) at 156.5 s, reset, at (4.1, -2.1, 10.4), next gate 0
+- wipeout: The Salaryman at 157.3 s, fire, at (2.1, 0.0, 10.4), next gate 0
+- wipeout: Big Dave at 157.3 s, fire, at (0.5, 0.0, 11.8), next gate 0
+- wipeout: Ms. Chalk at 158.5 s, reset, at (0.5, -2.0, 10.6), next gate 0
+- wipeout: You (The Agent) at 158.8 s, fire, at (4.9, -0.2, 10.1), next gate 0
+- wipeout: The Salaryman at 160.0 s, reset, at (2.1, -2.0, 10.4), next gate 0
+- wipeout: Big Dave at 160.0 s, reset, at (0.5, -2.0, 11.8), next gate 0
+- wipeout: Ms. Chalk at 161.1 s, reset, at (0.5, -2.0, 10.6), next gate 0
+- wipeout: You (The Agent) at 162.0 s, reset, at (4.1, -2.0, 10.4), next gate 0
+- wipeout: The Salaryman at 162.6 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 162.6 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: Ms. Chalk at 163.8 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 164.3 s, fire, at (4.8, -0.2, 10.1), next gate 0
+- wipeout: The Salaryman at 165.3 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 165.3 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 166.5 s, reset, at (0.5, -2.2, 10.6), next gate 0
+- wipeout: The Salaryman at 167.4 s, fire, at (2.1, 0.0, 10.4), next gate 0
+- wipeout: Big Dave at 167.4 s, fire, at (0.5, 0.0, 11.8), next gate 0
+- wipeout: You (The Agent) at 167.5 s, reset, at (4.1, -2.1, 10.4), next gate 0
+- wipeout: Ms. Chalk at 169.2 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 169.8 s, fire, at (4.8, -0.2, 10.1), next gate 0
+- wipeout: The Salaryman at 170.0 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 170.0 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: Ms. Chalk at 171.9 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: The Salaryman at 172.7 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 172.7 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: You (The Agent) at 173.0 s, reset, at (4.1, -2.0, 10.3), next gate 0
+- wipeout: Ms. Chalk at 174.6 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 175.3 s, fire, at (4.9, -0.2, 10.1), next gate 0
+- wipeout: The Salaryman at 175.4 s, reset, at (2.1, -2.0, 10.4), next gate 0
+- wipeout: Big Dave at 175.4 s, reset, at (0.5, -2.0, 11.8), next gate 0
+- wipeout: Ms. Chalk at 177.2 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: The Salaryman at 178.1 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 178.1 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: You (The Agent) at 178.5 s, reset, at (4.1, -2.0, 10.4), next gate 0
+- wipeout: Ms. Chalk at 179.3 s, fire, at (0.5, 0.0, 10.6), next gate 0
+- wipeout: The Salaryman at 180.8 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 180.8 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: You (The Agent) at 180.8 s, fire, at (4.9, -0.2, 10.1), next gate 0
+- wipeout: Ms. Chalk at 182.0 s, reset, at (0.5, -2.2, 10.6), next gate 0
+- wipeout: The Salaryman at 183.5 s, reset, at (2.1, -2.0, 10.4), next gate 0
+- wipeout: Big Dave at 183.5 s, reset, at (0.5, -2.0, 11.8), next gate 0
+- wipeout: You (The Agent) at 183.8 s, tilt, at (4.8, -1.2, 10.0), next gate 0
+- wipeout: Ms. Chalk at 184.7 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: The Salaryman at 186.2 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 186.2 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: You (The Agent) at 186.3 s, fire, at (4.9, -0.3, 10.0), next gate 0
+- wipeout: Ms. Chalk at 187.3 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: The Salaryman at 188.8 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 188.8 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 189.4 s, fire, at (0.5, 0.0, 10.6), next gate 0
+- wipeout: You (The Agent) at 189.5 s, reset, at (4.1, -2.0, 10.4), next gate 0
+- wipeout: The Salaryman at 191.5 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 191.5 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: You (The Agent) at 191.8 s, fire, at (4.9, -0.2, 10.1), next gate 0
+- wipeout: Ms. Chalk at 192.1 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: The Salaryman at 194.2 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 194.2 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 194.8 s, reset, at (0.5, -2.2, 10.6), next gate 0
+- wipeout: You (The Agent) at 195.0 s, reset, at (4.0, -2.2, 10.4), next gate 0
+- wipeout: The Salaryman at 196.9 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 196.9 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: You (The Agent) at 197.3 s, fire, at (4.8, -0.2, 10.2), next gate 0
+- wipeout: Ms. Chalk at 197.5 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: The Salaryman at 199.5 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 199.5 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 200.0 s, fire, at (0.5, -1.3, 10.6), next gate 0
+- wipeout: You (The Agent) at 200.5 s, reset, at (4.1, -2.0, 10.4), next gate 0
+- wipeout: The Salaryman at 202.2 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 202.2 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 202.7 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 202.8 s, fire, at (4.9, -0.2, 10.1), next gate 0
+- wipeout: The Salaryman at 204.9 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 204.9 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 205.4 s, reset, at (0.5, -2.2, 10.6), next gate 0
+- wipeout: You (The Agent) at 206.0 s, reset, at (4.1, -2.0, 10.3), next gate 0
+- wipeout: The Salaryman at 207.6 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 207.6 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: Ms. Chalk at 208.1 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 208.3 s, fire, at (4.9, -0.2, 10.1), next gate 0
+- wipeout: The Salaryman at 210.3 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 210.3 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 210.8 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 211.5 s, reset, at (4.2, -2.0, 10.3), next gate 0
+- wipeout: The Salaryman at 212.4 s, fire, at (2.1, 0.0, 10.4), next gate 0
+- wipeout: Big Dave at 212.4 s, fire, at (0.5, 0.0, 11.8), next gate 0
+- wipeout: Ms. Chalk at 213.4 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 213.8 s, fire, at (4.9, -0.2, 10.1), next gate 0
+- wipeout: The Salaryman at 215.1 s, reset, at (2.1, -2.0, 10.4), next gate 0
+- wipeout: Big Dave at 215.1 s, reset, at (0.5, -2.0, 11.8), next gate 0
+- wipeout: Ms. Chalk at 216.1 s, reset, at (0.5, -2.0, 10.6), next gate 0
+- wipeout: You (The Agent) at 217.0 s, reset, at (4.1, -2.1, 10.3), next gate 0
+- wipeout: The Salaryman at 217.8 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 217.8 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 218.8 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 219.3 s, fire, at (4.9, -0.2, 10.1), next gate 0
+- wipeout: The Salaryman at 220.5 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 220.5 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 221.5 s, reset, at (0.5, -2.0, 10.6), next gate 0
+- wipeout: The Salaryman at 222.5 s, fire, at (2.1, 0.0, 10.4), next gate 0
+- wipeout: Big Dave at 222.5 s, fire, at (0.5, 0.0, 11.8), next gate 0
+- wipeout: You (The Agent) at 222.5 s, reset, at (4.0, -2.2, 10.5), next gate 0
+- wipeout: Ms. Chalk at 223.5 s, fire, at (0.5, 0.0, 10.6), next gate 0
+- wipeout: You (The Agent) at 224.8 s, fire, at (4.8, -0.2, 10.2), next gate 0
+- wipeout: The Salaryman at 225.2 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 225.2 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: Ms. Chalk at 226.2 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: The Salaryman at 227.8 s, reset, at (2.1, -2.0, 10.4), next gate 0
+- wipeout: Big Dave at 227.8 s, reset, at (0.5, -2.0, 11.8), next gate 0
+- wipeout: You (The Agent) at 228.0 s, reset, at (4.1, -2.1, 10.4), next gate 0
+- wipeout: Ms. Chalk at 228.9 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 230.3 s, fire, at (4.8, -0.2, 10.1), next gate 0
+- wipeout: The Salaryman at 230.5 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 230.5 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 231.5 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: The Salaryman at 233.1 s, fire, at (2.1, -1.1, 10.4), next gate 0
+- wipeout: Big Dave at 233.1 s, fire, at (0.5, -1.1, 11.8), next gate 0
+- wipeout: You (The Agent) at 233.5 s, reset, at (4.1, -2.1, 10.4), next gate 0
+- wipeout: Ms. Chalk at 233.6 s, fire, at (0.5, 0.0, 10.6), next gate 0
+- wipeout: The Salaryman at 235.7 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 235.7 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: You (The Agent) at 235.8 s, fire, at (4.8, -0.2, 10.1), next gate 0
+- wipeout: Ms. Chalk at 236.3 s, reset, at (0.5, -2.0, 10.6), next gate 0
+- wipeout: The Salaryman at 238.4 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 238.4 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: Ms. Chalk at 238.9 s, reset, at (0.5, -2.0, 10.6), next gate 0
+- wipeout: You (The Agent) at 239.0 s, reset, at (4.1, -2.0, 10.4), next gate 0
+- wipeout: The Salaryman at 241.1 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 241.1 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: You (The Agent) at 241.3 s, fire, at (4.8, -0.2, 10.1), next gate 0
+- wipeout: Ms. Chalk at 241.6 s, reset, at (0.5, -2.2, 10.6), next gate 0
+- wipeout: The Salaryman at 243.8 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 243.8 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 244.0 s, fire, at (0.5, -0.7, 10.6), next gate 0
+- wipeout: You (The Agent) at 244.5 s, reset, at (4.1, -2.2, 10.4), next gate 0
+- wipeout: The Salaryman at 246.5 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 246.5 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 246.7 s, reset, at (0.5, -2.3, 10.6), next gate 0
+- wipeout: You (The Agent) at 246.8 s, fire, at (4.9, -0.2, 10.1), next gate 0
+- wipeout: The Salaryman at 249.2 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 249.2 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 249.4 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 250.0 s, reset, at (4.1, -2.0, 10.3), next gate 0
+- wipeout: The Salaryman at 251.9 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 251.9 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 252.1 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 252.3 s, fire, at (4.9, -0.2, 10.1), next gate 0
+- wipeout: The Salaryman at 254.6 s, reset, at (2.1, -2.0, 10.4), next gate 0
+- wipeout: Big Dave at 254.6 s, reset, at (0.5, -2.0, 11.8), next gate 0
+- wipeout: Ms. Chalk at 254.8 s, reset, at (0.5, -2.0, 10.6), next gate 0
+- wipeout: You (The Agent) at 255.5 s, reset, at (4.2, -2.1, 10.3), next gate 0
+- wipeout: The Salaryman at 257.2 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 257.2 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 257.5 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 257.8 s, fire, at (4.9, -0.3, 10.1), next gate 0
+- wipeout: The Salaryman at 259.9 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 259.9 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 260.1 s, reset, at (0.5, -2.0, 10.6), next gate 0
+- wipeout: You (The Agent) at 261.0 s, reset, at (4.1, -2.2, 10.4), next gate 0
+- wipeout: The Salaryman at 262.6 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 262.6 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 262.8 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 263.3 s, fire, at (4.8, -0.2, 10.1), next gate 0
+- wipeout: The Salaryman at 265.3 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 265.3 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 265.5 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 266.5 s, reset, at (4.0, -2.2, 10.4), next gate 0
+- wipeout: The Salaryman at 267.4 s, fire, at (2.1, 0.0, 10.4), next gate 0
+- wipeout: Big Dave at 267.4 s, fire, at (0.5, 0.0, 11.8), next gate 0
+- wipeout: Ms. Chalk at 268.2 s, reset, at (0.5, -2.2, 10.6), next gate 0
+- wipeout: You (The Agent) at 268.8 s, fire, at (4.9, -0.2, 10.1), next gate 0
+- wipeout: The Salaryman at 270.0 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 270.0 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 270.9 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 272.0 s, reset, at (4.2, -2.0, 10.3), next gate 0
+- wipeout: The Salaryman at 272.7 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 272.7 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: Ms. Chalk at 273.6 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 274.3 s, fire, at (4.8, -0.2, 10.1), next gate 0
+- wipeout: The Salaryman at 275.4 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 275.4 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 276.3 s, reset, at (0.5, -2.2, 10.6), next gate 0
+- wipeout: The Salaryman at 277.5 s, fire, at (2.1, 0.0, 10.4), next gate 0
+- wipeout: Big Dave at 277.5 s, fire, at (0.5, 0.0, 11.8), next gate 0
+- wipeout: You (The Agent) at 277.5 s, reset, at (4.1, -2.0, 10.3), next gate 0
+- wipeout: Ms. Chalk at 278.3 s, fire, at (0.5, 0.0, 10.6), next gate 0
+- wipeout: You (The Agent) at 279.8 s, fire, at (4.9, -0.2, 10.1), next gate 0
+- wipeout: The Salaryman at 280.1 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 280.1 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 281.0 s, reset, at (0.5, -2.2, 10.6), next gate 0
+- wipeout: The Salaryman at 282.8 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 282.8 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: You (The Agent) at 283.0 s, reset, at (4.2, -2.1, 10.3), next gate 0
+- wipeout: Ms. Chalk at 283.7 s, reset, at (0.5, -2.0, 10.6), next gate 0
+- wipeout: You (The Agent) at 285.3 s, fire, at (4.9, -0.3, 10.1), next gate 0
+- wipeout: The Salaryman at 285.5 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 285.5 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 286.4 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: The Salaryman at 288.0 s, fire, at (2.1, -1.4, 10.4), next gate 0
+- wipeout: Big Dave at 288.0 s, fire, at (0.5, -1.4, 11.8), next gate 0
+- wipeout: Ms. Chalk at 288.4 s, fire, at (0.5, 0.0, 10.6), next gate 0
+- wipeout: You (The Agent) at 288.5 s, reset, at (4.1, -2.1, 10.4), next gate 0
+- wipeout: The Salaryman at 290.7 s, reset, at (2.1, -2.0, 10.4), next gate 0
+- wipeout: Big Dave at 290.7 s, reset, at (0.5, -2.0, 11.8), next gate 0
+- wipeout: You (The Agent) at 290.8 s, fire, at (4.8, -0.2, 10.1), next gate 0
+- wipeout: Ms. Chalk at 291.1 s, reset, at (0.5, -2.2, 10.6), next gate 0
+- wipeout: The Salaryman at 293.4 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 293.4 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 293.8 s, reset, at (0.5, -2.0, 10.6), next gate 0
+- wipeout: You (The Agent) at 294.0 s, reset, at (4.1, -2.1, 10.4), next gate 0
+- wipeout: The Salaryman at 296.0 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 296.0 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: You (The Agent) at 296.3 s, fire, at (4.9, -0.2, 10.1), next gate 0
+- wipeout: Ms. Chalk at 296.5 s, reset, at (0.5, -2.0, 10.6), next gate 0
+- wipeout: The Salaryman at 298.7 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 298.7 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 299.0 s, fire, at (0.5, -1.5, 10.6), next gate 0
+- wipeout: You (The Agent) at 299.5 s, reset, at (4.1, -2.1, 10.3), next gate 0
+- wipeout: The Salaryman at 301.4 s, reset, at (2.1, -2.0, 10.4), next gate 0
+- wipeout: Big Dave at 301.4 s, reset, at (0.5, -2.0, 11.8), next gate 0
+- wipeout: Ms. Chalk at 301.7 s, reset, at (0.5, -2.3, 10.6), next gate 0
+- wipeout: You (The Agent) at 301.8 s, fire, at (4.8, -0.2, 10.1), next gate 0
+- wipeout: The Salaryman at 304.0 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 304.0 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 304.4 s, reset, at (0.5, -2.2, 10.6), next gate 0
+- wipeout: You (The Agent) at 305.0 s, reset, at (4.1, -2.0, 10.4), next gate 0
+- wipeout: The Salaryman at 306.7 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 306.7 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 307.1 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 307.3 s, fire, at (4.9, -0.2, 10.1), next gate 0
+- wipeout: The Salaryman at 309.4 s, reset, at (2.1, -2.3, 10.4), next gate 0
+- wipeout: Big Dave at 309.4 s, reset, at (0.5, -2.3, 11.8), next gate 0
+- wipeout: Ms. Chalk at 309.8 s, reset, at (0.5, -2.2, 10.6), next gate 0
+- wipeout: You (The Agent) at 310.5 s, reset, at (4.1, -2.2, 10.4), next gate 0
+- wipeout: The Salaryman at 311.5 s, fire, at (2.1, 0.0, 10.4), next gate 0
+- wipeout: Big Dave at 311.5 s, fire, at (0.5, 0.0, 11.8), next gate 0
+- wipeout: Ms. Chalk at 312.5 s, reset, at (0.5, -2.0, 10.6), next gate 0
+- wipeout: You (The Agent) at 312.8 s, fire, at (4.8, -0.2, 10.1), next gate 0
+- wipeout: The Salaryman at 314.2 s, reset, at (2.1, -2.0, 10.4), next gate 0
+- wipeout: Big Dave at 314.2 s, reset, at (0.5, -2.0, 11.8), next gate 0
+- wipeout: Ms. Chalk at 315.2 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 316.0 s, reset, at (4.1, -2.2, 10.4), next gate 0
+- wipeout: The Salaryman at 316.8 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 316.8 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 317.9 s, reset, at (0.5, -2.0, 10.6), next gate 0
+- wipeout: You (The Agent) at 318.3 s, fire, at (4.8, -0.2, 10.1), next gate 0
+- wipeout: The Salaryman at 319.5 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 319.5 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 320.5 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 321.5 s, reset, at (4.2, -2.1, 10.3), next gate 0
+- wipeout: The Salaryman at 321.6 s, fire, at (2.1, 0.0, 10.4), next gate 0
+- wipeout: Big Dave at 321.6 s, fire, at (0.5, 0.0, 11.8), next gate 0
+- wipeout: Ms. Chalk at 323.2 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 323.8 s, fire, at (4.8, -0.2, 10.1), next gate 0
+- wipeout: The Salaryman at 324.2 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 324.2 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: Ms. Chalk at 325.9 s, reset, at (0.5, -2.2, 10.6), next gate 0
+- wipeout: The Salaryman at 326.9 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 326.9 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: You (The Agent) at 327.0 s, reset, at (4.1, -2.1, 10.4), next gate 0
+- wipeout: Ms. Chalk at 328.6 s, reset, at (0.5, -2.0, 10.6), next gate 0
+- wipeout: You (The Agent) at 329.3 s, fire, at (4.8, -0.2, 10.1), next gate 0
+- wipeout: The Salaryman at 329.6 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 329.6 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 331.3 s, reset, at (0.5, -2.2, 10.6), next gate 0
+- wipeout: The Salaryman at 332.0 s, fire, at (2.1, -0.6, 10.4), next gate 0
+- wipeout: Big Dave at 332.0 s, fire, at (0.5, -0.6, 11.8), next gate 0
+- wipeout: You (The Agent) at 332.5 s, reset, at (4.1, -2.1, 10.4), next gate 0
+- wipeout: Ms. Chalk at 333.4 s, fire, at (0.5, 0.0, 10.6), next gate 0
+- wipeout: The Salaryman at 334.7 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 334.7 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: You (The Agent) at 334.8 s, fire, at (4.9, -0.2, 10.1), next gate 0
+- wipeout: Ms. Chalk at 336.0 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: The Salaryman at 337.4 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 337.4 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: You (The Agent) at 338.0 s, reset, at (4.1, -2.0, 10.4), next gate 0
+- wipeout: Ms. Chalk at 338.7 s, reset, at (0.5, -2.2, 10.6), next gate 0
+- wipeout: The Salaryman at 340.1 s, reset, at (2.1, -2.0, 10.4), next gate 0
+- wipeout: Big Dave at 340.1 s, reset, at (0.5, -2.0, 11.8), next gate 0
+- wipeout: You (The Agent) at 340.3 s, fire, at (4.9, -0.2, 10.1), next gate 0
+- wipeout: Ms. Chalk at 341.5 s, reset, at (0.5, -2.2, 10.6), next gate 0
+- wipeout: The Salaryman at 342.7 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 342.7 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 343.5 s, fire, at (0.5, 0.0, 10.6), next gate 0
+- wipeout: You (The Agent) at 343.5 s, reset, at (4.1, -2.1, 10.3), next gate 0
+- wipeout: The Salaryman at 345.4 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 345.4 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: You (The Agent) at 345.8 s, fire, at (4.9, -0.2, 10.1), next gate 0
+- wipeout: Ms. Chalk at 346.1 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: The Salaryman at 348.1 s, reset, at (2.1, -2.0, 10.4), next gate 0
+- wipeout: Big Dave at 348.1 s, reset, at (0.5, -2.0, 11.8), next gate 0
+- wipeout: Ms. Chalk at 348.8 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 349.0 s, reset, at (4.1, -2.1, 10.4), next gate 0
+- wipeout: The Salaryman at 350.8 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 350.8 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: You (The Agent) at 351.3 s, fire, at (4.8, -0.2, 10.1), next gate 0
+- wipeout: Ms. Chalk at 351.5 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: The Salaryman at 353.4 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 353.4 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 354.0 s, fire, at (0.5, -1.3, 10.6), next gate 0
+- wipeout: You (The Agent) at 354.5 s, reset, at (4.1, -2.2, 10.4), next gate 0
+- wipeout: The Salaryman at 355.5 s, fire, at (2.1, 0.0, 10.4), next gate 0
+- wipeout: Big Dave at 355.5 s, fire, at (0.5, 0.0, 11.8), next gate 0
+- wipeout: Ms. Chalk at 356.7 s, reset, at (0.5, -2.2, 10.6), next gate 0
+- wipeout: You (The Agent) at 356.8 s, fire, at (4.8, -0.2, 10.1), next gate 0
+- wipeout: The Salaryman at 358.2 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 358.2 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 359.4 s, reset, at (0.5, -2.2, 10.6), next gate 0
+- wipeout: You (The Agent) at 360.0 s, reset, at (4.1, -2.0, 10.3), next gate 0
+- wipeout: The Salaryman at 360.9 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 360.9 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: Ms. Chalk at 362.1 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 362.3 s, fire, at (4.9, -0.2, 10.1), next gate 0
+- wipeout: The Salaryman at 363.6 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 363.6 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: Ms. Chalk at 364.8 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 365.3 s, tilt, at (4.7, -1.3, 10.0), next gate 0
+- wipeout: The Salaryman at 365.6 s, fire, at (2.1, 0.0, 10.4), next gate 0
+- wipeout: Big Dave at 365.6 s, fire, at (0.5, 0.0, 11.8), next gate 0
+- wipeout: Ms. Chalk at 367.5 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 367.8 s, fire, at (4.9, -0.3, 10.0), next gate 0
+- wipeout: The Salaryman at 368.3 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 368.3 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: Ms. Chalk at 370.2 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: The Salaryman at 370.9 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 370.9 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: You (The Agent) at 371.0 s, reset, at (4.0, -2.2, 10.4), next gate 0
+- wipeout: Ms. Chalk at 372.9 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: You (The Agent) at 373.3 s, fire, at (4.8, -0.1, 10.2), next gate 0
+- wipeout: The Salaryman at 373.6 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 373.6 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: Ms. Chalk at 375.5 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: The Salaryman at 376.0 s, fire, at (2.1, -0.6, 10.4), next gate 0
+- wipeout: Big Dave at 376.0 s, fire, at (0.5, -0.6, 11.8), next gate 0
+- wipeout: You (The Agent) at 376.5 s, reset, at (4.1, -2.0, 10.3), next gate 0
+- wipeout: Ms. Chalk at 378.2 s, reset, at (0.5, -2.2, 10.6), next gate 0
+- wipeout: The Salaryman at 378.7 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 378.7 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: You (The Agent) at 378.8 s, fire, at (4.9, -0.2, 10.1), next gate 0
+- wipeout: Ms. Chalk at 380.9 s, reset, at (0.5, -2.2, 10.6), next gate 0
+- wipeout: The Salaryman at 381.4 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 381.4 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: You (The Agent) at 382.0 s, reset, at (4.1, -2.1, 10.4), next gate 0
+- wipeout: Ms. Chalk at 383.6 s, reset, at (0.5, -2.0, 10.6), next gate 0
+- wipeout: The Salaryman at 384.1 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 384.1 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: You (The Agent) at 384.3 s, fire, at (4.8, -0.2, 10.1), next gate 0
+- wipeout: Ms. Chalk at 386.3 s, reset, at (0.5, -2.0, 10.6), next gate 0
+- wipeout: The Salaryman at 386.8 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 386.8 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: You (The Agent) at 387.5 s, reset, at (4.1, -2.1, 10.4), next gate 0
+- wipeout: Ms. Chalk at 388.3 s, fire, at (0.5, 0.0, 10.6), next gate 0
+- wipeout: The Salaryman at 389.5 s, reset, at (2.1, -2.1, 10.4), next gate 0
+- wipeout: Big Dave at 389.5 s, reset, at (0.5, -2.1, 11.8), next gate 0
+- wipeout: You (The Agent) at 389.8 s, fire, at (4.9, -0.2, 10.1), next gate 0
+- wipeout: Ms. Chalk at 391.0 s, reset, at (0.5, -2.0, 10.6), next gate 0
+- wipeout: The Salaryman at 392.2 s, reset, at (2.1, -2.0, 10.4), next gate 0
+- wipeout: Big Dave at 392.2 s, reset, at (0.5, -2.0, 11.8), next gate 0
+- wipeout: You (The Agent) at 393.0 s, reset, at (4.1, -2.1, 10.4), next gate 0
+- wipeout: Ms. Chalk at 393.7 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: The Salaryman at 394.8 s, reset, at (2.1, -2.2, 10.4), next gate 0
+- wipeout: Big Dave at 394.8 s, reset, at (0.5, -2.2, 11.8), next gate 0
+- wipeout: You (The Agent) at 395.3 s, fire, at (4.8, -0.2, 10.1), next gate 0
+- wipeout: Ms. Chalk at 396.4 s, reset, at (0.5, -2.1, 10.6), next gate 0
+- wipeout: The Salaryman at 397.5 s, reset, at (2.1, -2.0, 10.4), next gate 0
+- wipeout: Big Dave at 397.5 s, reset, at (0.5, -2.0, 11.8), next gate 0
+- wipeout: Ms. Chalk at 398.4 s, fire, at (0.5, 0.0, 10.6), next gate 0
+- wipeout: You (The Agent) at 398.5 s, reset, at (4.1, -2.1, 10.4), next gate 0
+
+## Race 1
+
+| rider | chair | skill | finish | wipeouts | stopped s | splits |
+|---|---|---|---|---|---|---|
+| You (The Agent) | H01 | 0.3 | DNF | 147 | 71.8 | - - - - - -  |
+| The Salaryman | H02 | 0.5 | DNF | 154 | 239.2 | - - - - - -  |
+| Ms. Chalk | H01 | 0.6 | DNF | 153 | 236.4 | - - - - - -  |
+| Big Dave | H03 | 0.6 | DNF | 154 | 239.2 | - - - - - -  |

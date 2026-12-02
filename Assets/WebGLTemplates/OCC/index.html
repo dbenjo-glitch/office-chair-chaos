@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <!-- One viewport for every route: no pinch zoom, content runs under notches (safe areas are padded in CSS). -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+    <meta name="theme-color" content="#1A1A24">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="format-detection" content="telephone=no">
+    <title>{{{ PRODUCT_NAME }}}</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%23FFC71A'/%3E%3Crect x='20' y='10' width='24' height='26' rx='6' fill='%231A1A24'/%3E%3Crect x='16' y='36' width='32' height='7' rx='3' fill='%231A1A24'/%3E%3Crect x='30' y='43' width='4' height='8' fill='%231A1A24'/%3E%3Crect x='17' y='50' width='30' height='4' rx='2' fill='%231A1A24'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="TemplateData/style.css">
+    <!-- Small, always loaded. party-host.js defines window.OCCParty (the host transport the Unity jslib calls);
+         controller.js is the phone controller. Neither downloads PeerJS until it is actually needed. -->
+    <script src="party-host.js"></script>
+    <script src="controller.js"></script>
+  </head>
+  <body class="occ-boot">
+    <!-- ===== Game (host screen). The canvas fills the window at any size; Unity matches its render size. ===== -->
+    <div id="occ-game" class="occ-hidden">
+      <canvas id="unity-canvas" tabindex="-1"></canvas>
+
+      <div id="occ-loader" class="occ-loader">
+        <div class="occ-loader-inner">
+          <svg class="occ-chair" viewBox="0 0 120 120" aria-hidden="true">
+            <circle cx="60" cy="60" r="58" fill="#FFC71A"/>
+            <rect x="38" y="16" width="44" height="46" rx="12" fill="#1A1A24"/>
+            <rect x="44" y="22" width="32" height="34" rx="8" fill="#FAF5E6" opacity="0.18"/>
+            <rect x="30" y="62" width="60" height="12" rx="6" fill="#1A1A24"/>
+            <rect x="56" y="74" width="8" height="16" fill="#1A1A24"/>
+            <rect x="30" y="88" width="60" height="6" rx="3" fill="#1A1A24"/>
+            <circle cx="33" cy="99" r="6" fill="#1A1A24"/>
+            <circle cx="60" cy="99" r="6" fill="#1A1A24"/>
+            <circle cx="87" cy="99" r="6" fill="#1A1A24"/>
+          </svg>
+          <div class="occ-title">{{{ PRODUCT_NAME }}}</div>
+          <div class="occ-bar"><div id="occ-bar-fill" class="occ-bar-fill"></div></div>
+          <div id="occ-load-text" class="occ-load-text">Loading...</div>
+          <div id="occ-tip" class="occ-tip"></div>
+        </div>
+      </div>
+
+      <div id="occ-fatal" class="occ-fatal occ-hidden">
+        <div class="occ-card">
+          <div class="occ-card-title">Something went wrong</div>
+          <div id="occ-fatal-text" class="occ-card-text"></div>
+          <button class="occ-btn occ-btn-yellow" type="button" onclick="location.reload()">TRY AGAIN</button>
+        </div>
+      </div>
+
+      <div id="occ-banner" class="occ-banner"></div>
+
+      <button id="occ-fs" class="occ-fs occ-hidden" type="button" aria-label="Fullscreen" title="Fullscreen">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+
+      <div id="occ-rotate" class="occ-rotate">
+        <div class="occ-rotate-phone"></div>
+        <div class="occ-rotate-text">Turn your phone sideways</div>
+        <div class="occ-rotate-sub">The game plays in landscape.</div>
+      </div>
+    </div>
+
+    <!-- ===== Landing card (phone/tablet opened the page without a #join code) ===== -->
+    <div id="occ-landing" class="occ-landing occ-hidden">
+      <div class="occ-landing-card">
+        <div class="occ-landing-brand">
+          <svg class="occ-chair occ-chair-small" viewBox="0 0 120 120" aria-hidden="true">
+            <circle cx="60" cy="60" r="58" fill="#FFC71A"/>
+            <rect x="38" y="16" width="44" height="46" rx="12" fill="#1A1A24"/>
+            <rect x="30" y="62" width="60" height="12" rx="6" fill="#1A1A24"/>
+            <rect x="56" y="74" width="8" height="16" fill="#1A1A24"/>
+            <rect x="30" y="88" width="60" height="6" rx="3" fill="#1A1A24"/>
+            <circle cx="33" cy="99" r="6" fill="#1A1A24"/>
+            <circle cx="60" cy="99" r="6" fill="#1A1A24"/>
+            <circle cx="87" cy="99" r="6" fill="#1A1A24"/>
+          </svg>
+          <div class="occ-title occ-title-small">{{{ PRODUCT_NAME }}}</div>
+        </div>
+
+        <div class="occ-landing-section">
+          <div class="occ-landing-head">JOIN A PARTY</div>
+          <div class="occ-landing-sub">Type the 4-letter code shown on the big screen.</div>
+          <div class="occ-code-row">
+            <input id="occ-code-in" class="occ-code-in" type="text" inputmode="text" autocomplete="off" autocorrect="off"
+                   autocapitalize="characters" spellcheck="false" maxlength="4" placeholder="CODE" aria-label="Room code">
+            <button id="occ-code-go" class="occ-btn occ-btn-yellow" type="button">JOIN</button>
+          </div>
+          <div id="occ-code-err" class="occ-landing-err"></div>
+        </div>
+
+        <div class="occ-or"><span>or</span></div>
+
+        <div class="occ-landing-section">
+          <button id="occ-play-here" class="occ-btn occ-btn-paper occ-btn-wide" type="button">PLAY ON THIS DEVICE</button>
+          <div class="occ-landing-sub">Downloads the full game (about 70 MB). Best in landscape, on Wi-Fi.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== Phone controller root (filled by controller.js). Unity is never loaded on this route. ===== -->
+    <div id="occ-ctl" class="occ-ctl occ-hidden"></div>
+
+    <script>
+      (function () {
+        'use strict';
+
+        // ---------- device detection ----------
+        // Phone/tablet = mobile UA, or an iPad that reports a Mac UA (touch points > 1 with a coarse pointer).
+        var ua = navigator.userAgent || '';
+        var coarse = false;
+        try { coarse = window.matchMedia('(pointer: coarse)').matches; } catch (e) {}
+        var IS_TOUCH_DEVICE = /iPhone|iPad|iPod|Android|Mobile|Silk|Kindle/i.test(ua) ||
+                              ((navigator.maxTouchPoints || 0) > 1 && coarse);
+        var IS_PHONE = IS_TOUCH_DEVICE; // render-resolution cap and rotate overlay apply to every touch device
+
+        // ---------- render resolution ----------
+        // Back-buffer pixels per CSS pixel. Desktop renders at the screen's real density up to 2x (crisp on retina /
+        // 4K, and MSAA 4x does the rest). Touch devices stop at 1.5x: a 3x phone at full density is 4x the pixels and
+        // overheats; 1.5x + MSAA 4x stays sharp at arm's length. A/B on a real device without a rebuild:
+        // add ?dpr=1 / 1.5 / 2 / 3 to the page URL (clamped 0.5..3; ignores the caps).
+        var DPR_CAP_DESKTOP = 2;
+        var DPR_CAP_TOUCH = 1.5;
+        var DPR_SOURCE = ''; // why renderDpr() picked its value (for the console line): url override / touch cap / desktop cap
+        function renderDpr() {
+          var dev = window.devicePixelRatio || 1;
+          try {
+            var m = /[?&]dpr=([0-9.]+)/.exec(location.search || '');
+            var forced = m ? parseFloat(m[1]) : NaN;
+            if (forced > 0) { DPR_SOURCE = 'url override ?dpr=' + m[1] + ', caps bypassed'; return Math.max(0.5, Math.min(3, forced)); }
+          } catch (e) {}
+          var cap = IS_PHONE ? DPR_CAP_TOUCH : DPR_CAP_DESKTOP;
+          DPR_SOURCE = (IS_PHONE ? 'touch cap ' : 'desktop cap ') + cap + (dev > cap ? ', capped' : ', not capped');
+          return Math.min(dev, cap);
+        }
+
+        var $ = function (id) { return document.getElementById(id); };
+        function show(el, on) { if (el) el.classList.toggle('occ-hidden', !on); }
+
+        var gameStarted = false;
+        var unityInstance = null;
+
+        var TIPS = [
+          'Tip: push in rhythm. Mashing PUSH wobbles the chair.',
+          'Tip: lean into corners so you do not tip over.',
+          'Tip: party mode turns phones into controllers. Find it on the main menu.',
+          'Tip: grab the cardboard boxes in a race for a surprise.',
+          'Tip: a paper stack behind you makes a very slippery floor.',
+          'Tip: brace right before a joust hit lands.'
+        ];
+
+        // ---------- banner (Unity warnings / errors) ----------
+        function showBanner(msg, type) {
+          var host = $('occ-banner');
+          if (!host) return;
+          var div = document.createElement('div');
+          div.className = 'occ-banner-item' + (type === 'error' ? ' occ-banner-error' : type === 'warning' ? ' occ-banner-warn' : '');
+          div.textContent = String(msg).replace(/<[^>]*>/g, ''); // Unity sends small HTML snippets; show plain text
+          host.appendChild(div);
+          if (type !== 'error') {
+            setTimeout(function () { if (div.parentNode) div.parentNode.removeChild(div); }, 6000);
+          }
+        }
+
+        function showFatal(msg) {
+          show($('occ-loader'), false);
+          $('occ-fatal-text').textContent = String(msg || 'The game could not start.').replace(/<[^>]*>/g, '');
+          show($('occ-fatal'), true);
+        }
+
+        // ---------- rotate overlay (portrait phone hosting the game) ----------
+        function updateRotate() {
+          var portrait = window.innerHeight > window.innerWidth * 1.05;
+          $('occ-rotate').classList.toggle('occ-on', gameStarted && IS_PHONE && portrait);
+        }
+
+        // ---------- fullscreen ----------
+        function fsElement() { return document.fullscreenElement || document.webkitFullscreenElement || null; }
+        function fsSupported() {
+          var d = document.documentElement;
+          return !!((document.fullscreenEnabled || document.webkitFullscreenEnabled) &&
+                    (d.requestFullscreen || d.webkitRequestFullscreen));
+        }
+        // Desktop/TV: bottom-right corner. Touch devices: the HUD's PUSH button lives in that corner, so the toggle
+        // sits at the top edge instead and only shows while NOT fullscreen (PLAY ON THIS DEVICE already asked for
+        // fullscreen; the button is only there to get back into it), so it never covers the HUD mid-race.
+        var gameLoaded = false;
+        function updateFsButton() {
+          var b = $('occ-fs');
+          if (!b) return;
+          b.classList.toggle('occ-fs-touch', IS_TOUCH_DEVICE);
+          show(b, gameLoaded && fsSupported() && !(IS_TOUCH_DEVICE && fsElement()));
+        }
+        document.addEventListener('fullscreenchange', updateFsButton);
+        document.addEventListener('webkitfullscreenchange', updateFsButton);
+
+        function toggleFullscreen() {
+          try {
+            if (fsElement()) {
+              (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+              return;
+            }
+            var el = document.documentElement;
+            var req = el.requestFullscreen || el.webkitRequestFullscreen;
+            var p = req.call(el, { navigationUI: 'hide' });
+            var lock = function () {
+              // Phones: try to pin landscape once fullscreen (only allowed in fullscreen, fails quietly elsewhere).
+              try {
+                if (IS_PHONE && screen.orientation && screen.orientation.lock) {
+                  screen.orientation.lock('landscape').catch(function () {});
+                }
+              } catch (e) {}
+            };
+            if (p && p.then) p.then(lock).catch(function () {}); else lock();
+          } catch (e) {}
+          setTimeout(function () { var c = $('unity-canvas'); if (c) c.focus(); }, 50);
+        }
+
+        // ---------- game ----------
+        function startGame() {
+          if (gameStarted) return;
+          gameStarted = true;
+          show($('occ-landing'), false);
+          show($('occ-ctl'), false);
+          show($('occ-game'), true);
+          document.body.className = 'occ-mode-game';
+          updateRotate();
+
+          var tipEl = $('occ-tip');
+          var tipIdx = Math.floor(Math.random() * TIPS.length);
+          tipEl.textContent = TIPS[tipIdx];
+          var tipTimer = setInterval(function () { tipIdx = (tipIdx + 1) % TIPS.length; tipEl.textContent = TIPS[tipIdx]; }, 4500);
+
+          var canvas = $('unity-canvas');
+          canvas.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+
+          var buildUrl = 'Build';
+          var loaderUrl = buildUrl + '/{{{ LOADER_FILENAME }}}';
+          var config = {
+            arguments: [],
+            dataUrl: buildUrl + '/{{{ DATA_FILENAME }}}',
+            frameworkUrl: buildUrl + '/{{{ FRAMEWORK_FILENAME }}}',
+            codeUrl: buildUrl + '/{{{ CODE_FILENAME }}}',
+            streamingAssetsUrl: 'StreamingAssets',
+            companyName: {{{ JSON.stringify(COMPANY_NAME) }}},
+            productName: {{{ JSON.stringify(PRODUCT_NAME) }}},
+            productVersion: {{{ JSON.stringify(PRODUCT_VERSION) }}},
+            fullscreenElementID: 'occ-game',
+            showBanner: showBanner,
+            // Unity keeps the WebGL back buffer equal to the canvas CSS size times devicePixelRatio.
+            // The canvas fills the window, so the game always renders at the window's real aspect (no squashing).
+            matchWebGLToCanvasSize: true,
+            // Render resolution (back-buffer pixels per CSS pixel): see renderDpr().
+            devicePixelRatio: renderDpr()
+          };
+          try { console.log('[OCC RENDER] devicePixelRatio ' + (window.devicePixelRatio || 1) + ' -> render ' + config.devicePixelRatio + ' (' + DPR_SOURCE + ')'); } catch (e) {}
+
+          var fill = $('occ-bar-fill');
+          var text = $('occ-load-text');
+          var script = document.createElement('script');
+          script.src = loaderUrl;
+          script.onerror = function () { clearInterval(tipTimer); showFatal('Could not download the game files. Check your connection and try again.'); };
+          script.onload = function () {
+            if (typeof createUnityInstance !== 'function') { clearInterval(tipTimer); showFatal('The game loader did not start.'); return; }
+            createUnityInstance(canvas, config, function (progress) {
+              var pct = Math.max(0, Math.min(100, Math.round(progress * 100)));
+              fill.style.width = pct + '%';
+              text.textContent = progress < 0.9 ? 'Loading ' + pct + '%' : 'Warming up the chairs...';
+            }).then(function (instance) {
+              unityInstance = instance;
+              window.OCCWeb.unity = instance;
+              clearInterval(tipTimer);
+              fill.style.width = '100%';
+              var loader = $('occ-loader');
+              loader.classList.add('occ-fade');
+              setTimeout(function () { show(loader, false); }, 450);
+              gameLoaded = true;
+              updateFsButton();
+              canvas.focus();
+            }).catch(function (message) {
+              clearInterval(tipTimer);
+              showFatal(message);
+            });
+          };
+          document.body.appendChild(script);
+        }
+
+        // ---------- controller ----------
+        var controllerStarted = false;
+        function startController(code, fromLanding) {
+          if (controllerStarted) return;
+          controllerStarted = true;
+          show($('occ-landing'), false);
+          show($('occ-game'), false);
+          show($('occ-ctl'), true);
+          document.body.className = 'occ-mode-ctl';
+          if (window.OCCController) window.OCCController.start($('occ-ctl'), code, !!fromLanding);
+          else $('occ-ctl').textContent = 'Controller failed to load. Reload the page.';
+        }
+
+        // ---------- landing ----------
+        function cleanCode(v) { return String(v || '').toUpperCase().replace(/[^A-Z]/g, '').slice(0, 4); }
+        function showLanding() {
+          show($('occ-game'), false);
+          show($('occ-ctl'), false);
+          show($('occ-landing'), true);
+          document.body.className = 'occ-mode-landing';
+          var input = $('occ-code-in');
+          var err = $('occ-code-err');
+          input.addEventListener('input', function () { var c = cleanCode(input.value); if (c !== input.value) input.value = c; err.textContent = ''; });
+          function go() {
+            var c = cleanCode(input.value);
+            if (c.length !== 4) { err.textContent = 'The code is 4 letters.'; return; }
+            try { history.replaceState(null, '', location.pathname + location.search + '#join=' + c); } catch (e) {}
+            input.blur();
+            startController(c, true);
+          }
+          $('occ-code-go').addEventListener('click', go);
+          input.addEventListener('keydown', function (e) { if (e.key === 'Enter') go(); });
+          $('occ-play-here').addEventListener('click', function () {
+            // A user gesture: a good moment to go fullscreen on phones (Android; iOS ignores it).
+            if (IS_PHONE && fsSupported()) toggleFullscreen();
+            startGame();
+          });
+        }
+
+        // ---------- router ----------
+        function joinCodeFromHash() {
+          var m = /(?:^|[#&])join=([A-Za-z]{4})(?:&|$)/.exec(location.hash || '');
+          return m ? m[1].toUpperCase() : '';
+        }
+        function route() {
+          var code = joinCodeFromHash();
+          if (code) { startController(code); return; }                 // phone controller: never loads Unity
+          if (/(?:^|[#&])play(?:&|$)/.test(location.hash || '')) { startGame(); return; } // #play forces the game
+          if (IS_TOUCH_DEVICE) { showLanding(); return; }
+          startGame();                                                  // desktop / TV: straight into the game
+        }
+
+        window.OCCWeb = {
+          isPhone: IS_PHONE,
+          isTouchDevice: IS_TOUCH_DEVICE,
+          unity: null,
+          toggleFullscreen: toggleFullscreen,
+          startGame: startGame
+        };
+
+        $('occ-fs').addEventListener('click', toggleFullscreen);
+        window.addEventListener('resize', updateRotate);
+        window.addEventListener('orientationchange', function () { setTimeout(updateRotate, 200); });
+        window.addEventListener('hashchange', function () {
+          // Landing page -> someone pasted a join link: switch to the controller. Never interrupt a running game.
+          if (gameStarted) return;
+          var code = joinCodeFromHash();
+          if (code && !controllerStarted) startController(code);
+          else if (code && controllerStarted && window.OCCController && window.OCCController.code() !== code) location.reload();
+        });
+        // iOS Safari ignores user-scalable=no; stop pinch gestures on the game and the controller.
+        document.addEventListener('gesturestart', function (e) { e.preventDefault(); });
+
+        route();
+      })();
+    </script>
+  </body>
+</html>

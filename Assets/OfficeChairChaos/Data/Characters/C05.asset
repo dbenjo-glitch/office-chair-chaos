@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 899416366a4a35c4db118267e1f4308d, type: 3}
+  m_Name: C05
+  m_EditorClassIdentifier: Assembly-CSharp::OCC.CharacterDefinition
+  id: C05
+  displayName: Sir Roundtable
+  blurb: An overweight knight in full armour. Mostly belly plate.
+  shirtColor: {r: 0.75, g: 0.77, b: 0.8, a: 1}
+  skinColor: {r: 0.9, g: 0.75, b: 0.62, a: 1}
+  pantsColor: {r: 0.6, g: 0.62, b: 0.66, a: 1}
+  bellyScale: 1.5
+  model: {fileID: 8990553891330805071, guid: 80194a9f1af16bd4895b38bf44ffd86d, type: 3}
+  modelYaw: 90
+  seatedHeight: 1.36
+  forwardOffset: 0.12
+  stickId: 
+  leftHanded: 0
+  seatOffset: {x: 0, y: 0, z: 0}
+  menuSwayDeg: 1.2
+  menuSwayPeriod: 7
+  menuBreathDeg: 1.4
+  menuBreathRate: 14
+  menuLookDeg: 8
+  menuLookInterval: {x: 3, y: 6}
+  menuLookCentre: 0.5
+  menuPostureDeg: -2
+  menuHeadPitchDeg: -3

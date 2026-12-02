@@ -1,0 +1,642 @@
+/* Office Chair Chaos web page: full-window game, phone landing card and phone controller.
+   Palette: yellow #FFC71A, ink #1A1A24, paper #FAF5E6.
+   Note: every selector line starts with a class, element or "body", never a bare id, so Unity's template
+   preprocessor can never mistake a line for a directive. */
+
+:root {
+  --occ-yellow: #FFC71A;
+  --occ-ink: #1A1A24;
+  --occ-ink2: #262634;
+  --occ-ink3: #343446;
+  --occ-paper: #FAF5E6;
+  --occ-red: #FF5A4D;
+  --occ-blue: #8FD0FF;
+  --occ-green: #4DD966;
+  --occ-player: #FFC71A;
+  --occ-font: "Arial Black", "Segoe UI Black", "Helvetica Neue", Arial, Roboto, sans-serif;
+  --occ-sat: env(safe-area-inset-top, 0px);
+  --occ-sar: env(safe-area-inset-right, 0px);
+  --occ-sab: env(safe-area-inset-bottom, 0px);
+  --occ-sal: env(safe-area-inset-left, 0px);
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--occ-ink);
+  color: var(--occ-paper);
+  font-family: var(--occ-font);
+  overscroll-behavior: none;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  position: fixed;
+  top: 0; right: 0; bottom: 0; left: 0;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.occ-hidden { display: none !important; }
+
+button {
+  font-family: var(--occ-font);
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  touch-action: manipulation;
+}
+
+input {
+  font-family: var(--occ-font);
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+/* ================================ game ================================ */
+
+body.occ-mode-game { touch-action: none; }
+
+canvas#unity-canvas {
+  position: fixed;
+  top: 0; right: 0; bottom: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  background: var(--occ-ink);
+  outline: none;
+  touch-action: none;
+}
+
+.occ-loader {
+  position: fixed;
+  top: 0; right: 0; bottom: 0; left: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(ellipse at 50% 35%, var(--occ-ink3) 0%, var(--occ-ink) 70%);
+  transition: opacity 0.4s ease;
+}
+.occ-loader.occ-fade { opacity: 0; pointer-events: none; }
+
+.occ-loader-inner {
+  width: min(520px, 86vw);
+  text-align: center;
+}
+
+.occ-chair {
+  width: min(120px, 22vmin);
+  height: min(120px, 22vmin);
+  display: block;
+  margin: 0 auto 14px;
+  animation: occ-wobble 1.6s ease-in-out infinite;
+  transform-origin: 50% 85%;
+}
+.occ-chair-small { width: 72px; height: 72px; margin-bottom: 8px; }
+
+@keyframes occ-wobble {
+  0%, 100% { transform: rotate(-6deg); }
+  50% { transform: rotate(6deg); }
+}
+
+.occ-title {
+  font-size: clamp(26px, 6.2vmin, 54px);
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  line-height: 1.05;
+  color: var(--occ-yellow);
+  text-transform: uppercase;
+  text-shadow: 0 4px 0 rgba(0, 0, 0, 0.35);
+  margin-bottom: 22px;
+}
+.occ-title-small { font-size: 28px; margin-bottom: 6px; }
+
+.occ-bar {
+  height: 22px;
+  border-radius: 12px;
+  background: var(--occ-paper);
+  border: 3px solid var(--occ-paper);
+  overflow: hidden;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.35);
+}
+.occ-bar-fill {
+  height: 100%;
+  width: 0%;
+  border-radius: 9px;
+  background: repeating-linear-gradient(-45deg, var(--occ-yellow) 0 14px, #FFB300 14px 28px);
+  transition: width 0.25s ease;
+}
+
+.occ-load-text {
+  margin-top: 12px;
+  font-size: 16px;
+  letter-spacing: 0.06em;
+  color: var(--occ-paper);
+}
+.occ-tip {
+  margin-top: 18px;
+  min-height: 2.6em;
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  color: rgba(250, 245, 230, 0.7);
+}
+
+.occ-fatal {
+  position: fixed;
+  top: 0; right: 0; bottom: 0; left: 0;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(26, 26, 36, 0.92);
+}
+
+.occ-card {
+  width: min(460px, 88vw);
+  padding: 24px;
+  border-radius: 18px;
+  background: var(--occ-paper);
+  color: var(--occ-ink);
+  text-align: center;
+  box-shadow: 0 8px 0 rgba(0, 0, 0, 0.4);
+}
+.occ-card-title { font-size: 24px; margin-bottom: 10px; }
+.occ-card-text {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  margin-bottom: 18px;
+  word-break: break-word;
+}
+
+.occ-banner {
+  position: fixed;
+  top: calc(8px + var(--occ-sat));
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 50;
+  width: min(640px, 92vw);
+  pointer-events: none;
+}
+.occ-banner-item {
+  margin-bottom: 6px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: rgba(26, 26, 36, 0.9);
+  color: var(--occ-paper);
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  text-align: center;
+}
+.occ-banner-warn { background: var(--occ-yellow); color: var(--occ-ink); }
+.occ-banner-error { background: var(--occ-red); color: #fff; }
+
+/* Small fullscreen toggle, bottom-right corner (clear of the HUD's PUSH button, pause and info panels). */
+.occ-fs {
+  position: fixed;
+  right: calc(6px + var(--occ-sar));
+  bottom: calc(6px + var(--occ-sab));
+  z-index: 30;
+  width: 34px;
+  height: 34px;
+  padding: 6px;
+  border: none;
+  border-radius: 9px;
+  background: rgba(26, 26, 36, 0.55);
+  color: var(--occ-paper);
+  opacity: 0.55;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+.occ-fs:hover, .occ-fs:focus-visible { opacity: 1; }
+/* Touch devices: top-centre edge, away from PUSH (bottom-right) and pause (top-left); only shown when not fullscreen. */
+.occ-fs.occ-fs-touch {
+  top: calc(6px + var(--occ-sat));
+  left: 50%;
+  right: auto;
+  bottom: auto;
+  transform: translateX(-50%);
+}
+.occ-fs svg { width: 100%; height: 100%; display: block; }
+
+.occ-rotate {
+  position: fixed;
+  top: 0; right: 0; bottom: 0; left: 0;
+  z-index: 60;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--occ-ink);
+  text-align: center;
+  padding: 24px;
+}
+.occ-rotate.occ-on { display: flex; }
+.occ-rotate-phone {
+  width: 54px;
+  height: 92px;
+  border: 5px solid var(--occ-yellow);
+  border-radius: 12px;
+  margin-bottom: 26px;
+  animation: occ-turn 2s ease-in-out infinite;
+}
+@keyframes occ-turn {
+  0%, 20% { transform: rotate(0deg); }
+  55%, 100% { transform: rotate(-90deg); }
+}
+.occ-rotate-text { font-size: 24px; color: var(--occ-yellow); margin-bottom: 8px; }
+.occ-rotate-sub { font-family: "Segoe UI", Roboto, Arial, sans-serif; font-weight: 600; font-size: 15px; opacity: 0.75; }
+
+/* ================================ buttons ================================ */
+
+.occ-btn {
+  min-height: 56px;
+  padding: 0 22px;
+  border: none;
+  border-radius: 14px;
+  font-size: 20px;
+  letter-spacing: 0.04em;
+  color: var(--occ-ink);
+  cursor: pointer;
+  box-shadow: 0 5px 0 rgba(0, 0, 0, 0.45);
+}
+.occ-btn:active { transform: translateY(3px); box-shadow: 0 2px 0 rgba(0, 0, 0, 0.45); }
+.occ-btn:disabled { opacity: 0.45; }
+.occ-btn-yellow { background: var(--occ-yellow); }
+.occ-btn-paper { background: var(--occ-paper); }
+.occ-btn-ghost { background: transparent; color: var(--occ-paper); box-shadow: inset 0 0 0 2px rgba(250, 245, 230, 0.4); }
+.occ-btn-wide { width: 100%; }
+
+/* ================================ landing ================================ */
+
+.occ-landing {
+  position: fixed;
+  top: 0; right: 0; bottom: 0; left: 0;
+  display: flex;
+  overflow-y: auto;
+  touch-action: pan-y;
+  -webkit-overflow-scrolling: touch;
+  padding: calc(16px + var(--occ-sat)) calc(16px + var(--occ-sar)) calc(16px + var(--occ-sab)) calc(16px + var(--occ-sal));
+  box-sizing: border-box;
+  background: radial-gradient(ellipse at 50% 20%, var(--occ-ink3) 0%, var(--occ-ink) 70%);
+}
+/* margin:auto centres the card but, unlike align-items:center, never pushes its top out of the scrollable area
+   when the card is taller than the screen (landscape phones are only about 320-390 px tall). */
+.occ-landing-card { width: min(440px, 100%); margin: auto; text-align: center; }
+.occ-landing-brand { margin-bottom: 18px; }
+.occ-landing-section {
+  padding: 18px;
+  border-radius: 18px;
+  background: var(--occ-ink2);
+  box-shadow: inset 0 0 0 2px rgba(250, 245, 230, 0.08);
+}
+.occ-landing-head { font-size: 22px; color: var(--occ-yellow); margin-bottom: 4px; }
+.occ-landing-sub {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  opacity: 0.75;
+  margin: 6px 0 12px;
+}
+.occ-landing-err { min-height: 1.3em; margin-top: 8px; color: var(--occ-red); font-size: 14px; }
+.occ-code-row { display: flex; gap: 10px; }
+.occ-code-in {
+  flex: 1;
+  min-width: 0;
+  height: 56px;
+  border: none;
+  border-radius: 14px;
+  background: var(--occ-paper);
+  color: var(--occ-ink);
+  font-size: 28px; /* >= 16px so iOS does not zoom on focus */
+  letter-spacing: 0.3em;
+  text-align: center;
+  text-transform: uppercase;
+}
+.occ-or { margin: 14px 0; font-size: 14px; opacity: 0.5; }
+
+/* ================================ controller ================================ */
+
+body.occ-mode-ctl { touch-action: none; }
+
+.occ-ctl {
+  position: fixed;
+  top: 0; right: 0; bottom: 0; left: 0;
+  touch-action: none;
+  background: var(--occ-ink);
+}
+
+.occ-scr {
+  position: absolute;
+  top: 0; right: 0; bottom: 0; left: 0;
+  box-sizing: border-box;
+  padding: calc(12px + var(--occ-sat)) calc(12px + var(--occ-sar)) calc(12px + var(--occ-sab)) calc(12px + var(--occ-sal));
+  display: flex;
+  flex-direction: column;
+}
+.occ-scr-center { align-items: center; justify-content: center; text-align: center; }
+.occ-scr-scroll { overflow-y: auto; touch-action: pan-y; -webkit-overflow-scrolling: touch; }
+/* Scrolling screens centre with auto margins instead (overflow-safe: a tall form scrolls, it never clips at the top). */
+.occ-scr-center.occ-scr-scroll { justify-content: flex-start; }
+.occ-scr-center.occ-scr-scroll > * { margin-top: auto; margin-bottom: auto; flex: none; }
+
+.occ-ctl-title { font-size: 22px; color: var(--occ-yellow); margin-bottom: 6px; }
+.occ-ctl-sub {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  opacity: 0.8;
+}
+.occ-ctl-code { font-size: 54px; letter-spacing: 0.18em; color: var(--occ-paper); margin: 4px 0 2px; }
+.occ-field-label { font-size: 13px; letter-spacing: 0.08em; opacity: 0.7; margin: 14px 0 6px; text-align: left; }
+.occ-field {
+  width: 100%;
+  box-sizing: border-box;
+  height: 56px;
+  padding: 0 16px;
+  border: none;
+  border-radius: 14px;
+  background: var(--occ-paper);
+  color: var(--occ-ink);
+  font-size: 22px;
+}
+.occ-form { width: min(420px, 100%); }
+.occ-form .occ-btn { margin-top: 16px; }
+.occ-err { min-height: 1.4em; margin-top: 10px; color: var(--occ-red); font-size: 15px; }
+.occ-spinner {
+  width: 44px; height: 44px;
+  border: 5px solid rgba(250, 245, 230, 0.2);
+  border-top-color: var(--occ-yellow);
+  border-radius: 50%;
+  animation: occ-spin 0.9s linear infinite;
+  margin: 0 auto 18px;
+}
+@keyframes occ-spin { to { transform: rotate(360deg); } }
+
+/* lobby */
+.occ-lobby-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+.occ-dot { width: 18px; height: 18px; border-radius: 50%; background: var(--occ-player); flex: none; box-shadow: 0 0 0 3px rgba(250, 245, 230, 0.15); }
+.occ-lobby-name { flex: 1; min-width: 0; font-size: 20px; color: var(--occ-player); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.occ-lobby-room { font-size: 14px; opacity: 0.7; white-space: nowrap; }
+.occ-small-btn { min-height: 40px; padding: 0 12px; font-size: 14px; border-radius: 10px; }
+/* Narrow portrait phones: the name gets its own line instead of being squeezed to "S..." by the buttons. */
+@media (max-width: 420px) {
+  .occ-lobby-head { flex-wrap: wrap; row-gap: 6px; }
+  .occ-lobby-head .occ-dot { order: 0; }
+  .occ-lobby-name { order: 1; flex: 1 1 calc(100% - 28px); }
+  .occ-lobby-room { order: 2; flex: 1 1 auto; }
+  .occ-lobby-head .occ-small-btn { order: 3; }
+}
+.occ-lobby-body { flex: 1; min-height: 0; overflow-y: auto; touch-action: pan-y; -webkit-overflow-scrolling: touch; }
+.occ-roster {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(132px, 1fr));
+  gap: 10px;
+  margin: 8px 0 12px;
+}
+.occ-rider {
+  min-height: 72px;
+  padding: 8px;
+  border: none;
+  border-radius: 14px;
+  background: var(--occ-ink2);
+  color: var(--occ-paper);
+  font-size: 16px;
+  line-height: 1.15;
+  box-shadow: inset 0 0 0 2px rgba(250, 245, 230, 0.12);
+  cursor: pointer;
+}
+.occ-rider.occ-sel { background: var(--occ-player); color: var(--occ-ink); box-shadow: inset 0 0 0 3px var(--occ-paper); }
+.occ-rider-random { font-size: 14px; opacity: 0.85; }
+.occ-lobby-foot { flex: none; padding-top: 8px; }
+.occ-ready-msg { min-height: 1.4em; text-align: center; font-size: 15px; margin-bottom: 8px; color: var(--occ-green); }
+.occ-btn-ready { background: var(--occ-green); }
+.occ-btn-ready.occ-is-ready { background: var(--occ-paper); }
+
+/* results */
+.occ-big-msg { font-size: clamp(28px, 9vmin, 64px); color: var(--occ-yellow); margin: 8px 0 14px; }
+
+/* reconnect banner + hit flash */
+.occ-ctl-banner {
+  position: absolute;
+  left: 50%;
+  top: calc(8px + var(--occ-sat));
+  transform: translateX(-50%);
+  z-index: 20;
+  padding: 10px 16px;
+  border-radius: 12px;
+  background: var(--occ-yellow);
+  color: var(--occ-ink);
+  font-size: 15px;
+  white-space: nowrap;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.4);
+  pointer-events: none;
+}
+.occ-flash {
+  position: absolute;
+  top: 0; right: 0; bottom: 0; left: 0;
+  z-index: 30;
+  background: var(--occ-red);
+  opacity: 0;
+  pointer-events: none;
+}
+.occ-flash.occ-go { animation: occ-flash 0.6s ease-out; }
+@keyframes occ-flash { 0% { opacity: 0.85; } 100% { opacity: 0; } }
+
+/* ---- the pad ---- */
+.occ-pad {
+  position: absolute;
+  top: 0; right: 0; bottom: 0; left: 0;
+  box-sizing: border-box;
+  padding: calc(8px + var(--occ-sat)) calc(10px + var(--occ-sar)) calc(10px + var(--occ-sab)) calc(10px + var(--occ-sal));
+  display: grid;
+  gap: 10px;
+  /* landscape (default) */
+  grid-template-columns: 1.25fr 0.62fr 0.62fr 0.95fr;
+  grid-template-rows: auto 0.7fr 1fr 1fr;
+  /* RESET sits over the lean column, never directly above PUSH, so a thumb mashing PUSH cannot land on it. */
+  grid-template-areas:
+    "top   top   top   top"
+    "steer reset item  item"
+    "steer leanl leanr push"
+    "steer brake brace push";
+}
+.occ-pad.occ-no-brace {
+  grid-template-areas:
+    "top   top   top   top"
+    "steer reset item  item"
+    "steer leanl leanr push"
+    "steer brake brake push";
+}
+@media (orientation: portrait) {
+  .occ-pad {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto 0.55fr 0.65fr 0.65fr 1.9fr;
+    grid-template-areas:
+      "top   top"
+      "item  reset"
+      "leanl leanr"
+      "brake brace"
+      "steer push";
+  }
+  .occ-pad.occ-no-brace {
+    grid-template-areas:
+      "top   top"
+      "item  reset"
+      "leanl leanr"
+      "brake brake"
+      "steer push";
+  }
+}
+
+.occ-top {
+  grid-area: top;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 40px;
+  padding: 4px 12px;
+  border-radius: 12px;
+  background: var(--occ-ink2);
+  box-shadow: inset 0 -4px 0 var(--occ-player);
+}
+.occ-top-name { flex: 0 1 auto; max-width: 30%; font-size: 15px; color: var(--occ-player); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.occ-top-msg { flex: 1; min-width: 0; text-align: center; font-size: clamp(16px, 4.6vmin, 28px); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.occ-top-mode { flex: 0 0 auto; font-size: 13px; opacity: 0.65; }
+
+.occ-k {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  border: none;
+  border-radius: 18px;
+  color: var(--occ-ink);
+  font-size: clamp(14px, 3.8vmin, 24px);
+  letter-spacing: 0.03em;
+  line-height: 1.1;
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.45);
+  touch-action: none;
+  overflow: hidden;
+  transition: transform 0.05s, box-shadow 0.05s, filter 0.05s;
+}
+.occ-k.occ-down { transform: translateY(4px); box-shadow: 0 2px 0 rgba(0, 0, 0, 0.45); filter: brightness(0.88); }
+.occ-k small { display: block; font-size: 0.6em; opacity: 0.7; margin-top: 2px; }
+
+.occ-k-push { grid-area: push; background: var(--occ-yellow); font-size: clamp(22px, 7vmin, 44px); border-radius: 26px; }
+.occ-k-brake { grid-area: brake; background: var(--occ-paper); }
+.occ-k-brace { grid-area: brace; background: var(--occ-red); color: #fff; }
+.occ-k-leanl { grid-area: leanl; background: var(--occ-blue); }
+.occ-k-leanr { grid-area: leanr; background: var(--occ-blue); }
+.occ-k-reset {
+  grid-area: reset;
+  background-color: var(--occ-ink3);
+  /* hold-to-confirm fill: grows left to right under the label while held */
+  background-image: linear-gradient(var(--occ-red), var(--occ-red));
+  background-repeat: no-repeat;
+  background-position: left center;
+  background-size: 0% 100%;
+  color: var(--occ-paper);
+  font-size: clamp(12px, 3vmin, 18px);
+}
+.occ-k-reset.occ-arming { animation: occ-arm 0.6s linear forwards; }
+@keyframes occ-arm { from { background-size: 0% 100%; } to { background-size: 100% 100%; } }
+
+/* rename overlay (inline: window.prompt would block the keep-alive) */
+.occ-rename { z-index: 15; background: rgba(26, 26, 36, 0.96); }
+.occ-rename-row { display: flex; gap: 12px; }
+.occ-rename-row .occ-btn { flex: 1; }
+.occ-k-item { grid-area: item; background: var(--occ-green); }
+.occ-k-item.occ-off { visibility: hidden; }
+.occ-pad.occ-no-brace .occ-k-brace { display: none; }
+
+.occ-steer {
+  grid-area: steer;
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  border-radius: 22px;
+  background: var(--occ-ink2);
+  box-shadow: inset 0 0 0 2px rgba(250, 245, 230, 0.1);
+  touch-action: none;
+  overflow: hidden;
+}
+.occ-steer-track {
+  position: absolute;
+  left: 12%;
+  right: 12%;
+  top: 50%;
+  height: 14px;
+  margin-top: -7px;
+  border-radius: 7px;
+  background: rgba(250, 245, 230, 0.14);
+}
+.occ-steer-knob {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: clamp(64px, 17vmin, 110px);
+  height: clamp(64px, 17vmin, 110px);
+  margin: 0;
+  border-radius: 50%;
+  background: var(--occ-player);
+  box-shadow: 0 5px 0 rgba(0, 0, 0, 0.45), inset 0 0 0 4px rgba(250, 245, 230, 0.5);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+.occ-steer-label {
+  position: absolute;
+  left: 0; right: 0;
+  bottom: 10px;
+  text-align: center;
+  font-size: 14px;
+  letter-spacing: 0.12em;
+  opacity: 0.55;
+  pointer-events: none;
+}
+.occ-steer-arrows {
+  position: absolute;
+  left: 4%; right: 4%;
+  top: 50%;
+  margin-top: -0.6em;
+  display: flex;
+  justify-content: space-between;
+  font-size: 22px;
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+/* rider is off the chair: dim the pad (input is ignored by the game until they are back on) */
+.occ-pad.occ-ejected .occ-k, .occ-pad.occ-ejected .occ-steer { filter: grayscale(0.7) brightness(0.7); }
+
+/* ================================ short screens ================================ */
+/* Landscape phones and iOS Safari with its toolbars: drop the chair art and tighten the spacing so the landing card
+   and the phone's join form fit on one screen. They still scroll (never clip) on anything shorter. Kept last so these
+   rules win over the base ones above. */
+@media (max-height: 480px) {
+  .occ-landing-brand .occ-chair { display: none; }
+  .occ-landing-brand { margin-bottom: 8px; }
+  .occ-title-small { font-size: 22px; margin-bottom: 2px; }
+  .occ-landing-section { padding: 10px 14px; }
+  .occ-landing-sub { margin: 2px 0 8px; font-size: 13px; }
+  .occ-landing-err { margin-top: 4px; }
+  .occ-or { margin: 6px 0; }
+  .occ-code-in { height: 48px; }
+  .occ-ctl-title { font-size: 18px; margin-bottom: 2px; }
+  .occ-field { height: 46px; }
+  .occ-field-label { margin: 8px 0 4px; }
+  .occ-form .occ-btn { margin-top: 10px; }
+  .occ-err { margin-top: 6px; }
+}

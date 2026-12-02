@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13135eaf3ad94974d8e2fe9ea352ee7e, type: 3}
+  m_Name: W06
+  m_EditorClassIdentifier: Assembly-CSharp::OCC.WheelDefinition
+  id: W06
+  displayName: Snail
+  blurb: Little snails pull you along. Leaves a (purely decorative) slime trail.
+  price: 300
+  wheelColor: {r: 0.85, g: 0.55, b: 0.2, a: 1}
+  emissive: {r: 0, g: 0, b: 0, a: 1}
+  trail: 1
+  trailColor: {r: 0.5, g: 1, b: 0.3, a: 0.6}
+  particleColor: {r: 0.5, g: 1, b: 0.3, a: 0.7}
+  particleSize: 0.12
+  floatyParticles: 0
+  wheelScale: 1
+  shape: 3
+  model: {fileID: 5470151177755972010, guid: 2efcda26393c2d64bb9df267bdf84c32, type: 3}
+  modelYaw: 180
+  modelPitch: 0
+  modelSize: 1.25
+  spins: 0
+  contactInset: 0
+  note: 

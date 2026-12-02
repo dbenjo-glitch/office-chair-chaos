@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 899416366a4a35c4db118267e1f4308d, type: 3}
+  m_Name: C04
+  m_EditorClassIdentifier: Assembly-CSharp::OCC.CharacterDefinition
+  id: C04
+  displayName: Ms. Chalk
+  blurb: Schoolteacher. Pencil in her bun, a chameleon on her shoulder.
+  shirtColor: {r: 0.55, g: 0.3, b: 0.55, a: 1}
+  skinColor: {r: 0.95, g: 0.8, b: 0.7, a: 1}
+  pantsColor: {r: 0.3, g: 0.25, b: 0.4, a: 1}
+  bellyScale: 1
+  model: {fileID: 4128489600726062764, guid: 66e6971157d1d8e4c97e68fb0bfbdde4, type: 3}
+  modelYaw: 0
+  seatedHeight: 1.18
+  forwardOffset: 0.12
+  stickId: 
+  leftHanded: 0
+  seatOffset: {x: 0, y: 0, z: 0.04}
+  menuSwayDeg: 1
+  menuSwayPeriod: 9
+  menuBreathDeg: 0.9
+  menuBreathRate: 15
+  menuLookDeg: 16
+  menuLookInterval: {x: 1.8, y: 3.5}
+  menuLookCentre: 0.5
+  menuPostureDeg: -1
+  menuHeadPitchDeg: -1

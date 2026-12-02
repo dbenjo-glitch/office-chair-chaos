@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca937d24dc618ac40a6dabd3acecae80, type: 3}
+  m_Name: H04
+  m_EditorClassIdentifier: Assembly-CSharp::OCC.ChairDefinition
+  id: H04
+  displayName: Wooden Bar Stool
+  blurb: Expert balance challenge. Tall, narrow and twitchy, with a caster conversion.
+  mass: 80
+  supportRadius: 0.35
+  casterCount: 4
+  comHeight: 0.62
+  pushImpulse: 64
+  pushInterval: 0.38
+  softSpeed: 6.3
+  maxYawRate: 3.4
+  steerGain: 10
+  lateralGrip: 6
+  rollResistance: 0.22
+  casterFriction: 0.9
+  brakeDecel: 6
+  leanTorque: 9
+  uprightTorque: 22
+  tipWarnAngle: 26
+  ejectAngle: 52
+  ejectHoldTime: 0.35
+  impactEjectDeltaV: 2.2
+  pushSideOffset: 0.09
+  pushTiltLimit: 28
+  turnLeanAssist: 0.06
+  singleCasterAssist: 0.6
+  seatHeight: 0.78
+  bodyWidth: 0.55
+  bodyHeight: 1.35
+  visualHeight: 1
+  visualYaw: 0
+  characterLift: 0.18
+  riderOffset: {x: 0, y: 0, z: 0}
+  casterCut: 0
+  maxRiderWiden: 1
+  widenFromY: 0
+  placeholderColor: {r: 0.6, g: 0.42, b: 0.22, a: 1}
+  model: {fileID: 8172343217693984707, guid: 515474c907780d840b38072da1fefc82, type: 3}
+  statPush: 3
+  statTurn: 5
+  statStability: 1
+  statMass: 2

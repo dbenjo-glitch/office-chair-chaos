@@ -1,0 +1,174 @@
+# Track test hot_desking / hd_grey4 (2026-11-09 03:26)
+
+Items off, time scale 2. Bots only.
+- wipeout: You (The Agent) at 11.2 s, fire, at (44.9, 0.0, 21.3), next gate 2
+- wipeout: The Salaryman at 11.2 s, fire, at (44.7, 0.0, 14.4), next gate 2
+- wipeout: Ms. Chalk at 11.2 s, fire, at (47.3, 0.0, 13.0), next gate 2
+- wipeout: You (The Agent) at 18.3 s, fire, at (43.1, 0.0, 21.9), next gate 2
+- wipeout: The Gamer at 22.6 s, impact, at (7.3, 0.0, 33.9), next gate 4
+- wipeout: The Gamer at 30.6 s, impact, at (8.1, 0.0, 32.5), next gate 4
+- wipeout: The Salaryman at 32.4 s, impact, at (6.7, 0.0, 33.7), next gate 4
+- wipeout: Ms. Chalk at 34.0 s, impact, at (7.5, 0.1, 31.7), next gate 4
+- wipeout: The Gamer at 38.4 s, impact, at (7.5, 0.1, 32.8), next gate 4
+- wipeout: You (The Agent) at 39.3 s, impact, at (8.1, 0.0, 31.9), next gate 4
+- wipeout: The Salaryman at 40.1 s, impact, at (6.9, 0.0, 35.2), next gate 4
+- wipeout: Ms. Chalk at 41.7 s, impact, at (8.0, -0.1, 32.3), next gate 4
+- wipeout: The Gamer at 46.6 s, impact, at (7.7, 0.3, 32.4), next gate 4
+- wipeout: You (The Agent) at 47.3 s, rammed, at (9.7, 0.0, 34.6), next gate 4
+- wipeout: The Salaryman at 48.7 s, tilt, at (9.6, 1.0, 33.2), next gate 4
+- wipeout: Ms. Chalk at 51.2 s, tilt, at (8.5, 0.4, 32.0), next gate 4
+- wipeout: The Gamer at 55.5 s, impact, at (7.6, -0.1, 33.4), next gate 4
+- wipeout: The Salaryman at 56.7 s, tilt, at (7.8, 0.3, 32.5), next gate 4
+- wipeout: You (The Agent) at 59.8 s, impact, at (8.1, -0.1, 32.7), next gate 4
+- wipeout: Ms. Chalk at 61.1 s, impact, at (8.9, 0.0, 31.8), next gate 4
+- wipeout: The Gamer at 63.2 s, impact, at (7.9, 0.0, 33.1), next gate 4
+- wipeout: The Salaryman at 63.7 s, rammed, at (8.8, 0.0, 33.5), next gate 4
+- wipeout: You (The Agent) at 67.9 s, impact, at (8.2, 0.0, 32.3), next gate 4
+- wipeout: Ms. Chalk at 68.8 s, impact, at (6.8, 0.0, 34.1), next gate 4
+- wipeout: The Salaryman at 71.5 s, impact, at (7.7, 0.2, 31.7), next gate 4
+- wipeout: The Gamer at 72.4 s, tilt, at (8.3, 0.6, 34.6), next gate 4
+- wipeout: You (The Agent) at 75.5 s, impact, at (8.2, 0.0, 32.4), next gate 4
+- wipeout: Ms. Chalk at 76.5 s, tilt, at (7.9, 0.1, 33.5), next gate 4
+- wipeout: The Salaryman at 80.5 s, impact, at (6.8, -0.1, 33.0), next gate 4
+- wipeout: You (The Agent) at 82.6 s, rammed, at (8.7, 0.0, 33.9), next gate 4
+- wipeout: The Gamer at 83.8 s, tilt, at (9.7, 0.6, 32.0), next gate 4
+- wipeout: Ms. Chalk at 85.4 s, tilt, at (8.0, 0.3, 32.6), next gate 4
+- wipeout: You (The Agent) at 90.3 s, impact, at (8.4, 0.0, 32.5), next gate 4
+- wipeout: The Gamer at 92.8 s, impact, at (7.1, -0.1, 33.3), next gate 4
+- wipeout: Ms. Chalk at 94.1 s, impact, at (7.4, 0.1, 35.1), next gate 4
+- wipeout: The Salaryman at 98.8 s, reset, at (6.9, -0.1, 32.5), next gate 4
+- wipeout: You (The Agent) at 99.1 s, impact, at (7.5, 0.0, 31.8), next gate 4
+- wipeout: The Gamer at 100.7 s, impact, at (7.5, -0.1, 33.4), next gate 4
+- wipeout: Ms. Chalk at 102.6 s, impact, at (8.4, 0.0, 32.8), next gate 4
+- wipeout: The Salaryman at 106.8 s, tilt, at (7.5, 0.2, 32.9), next gate 4
+- wipeout: The Gamer at 109.3 s, impact, at (8.2, 0.0, 32.7), next gate 4
+- wipeout: You (The Agent) at 110.3 s, impact, at (7.7, -0.1, 33.5), next gate 4
+- wipeout: Ms. Chalk at 114.6 s, impact, at (7.6, 0.0, 33.0), next gate 4
+- wipeout: The Salaryman at 114.7 s, tilt, at (8.4, 0.4, 32.1), next gate 4
+- wipeout: The Gamer at 117.2 s, impact, at (7.0, 0.0, 33.3), next gate 4
+- wipeout: You (The Agent) at 119.7 s, impact, at (8.7, 0.1, 31.7), next gate 4
+- wipeout: Ms. Chalk at 123.4 s, impact, at (6.1, 0.0, 31.5), next gate 4
+- wipeout: The Gamer at 125.8 s, impact, at (7.8, 0.0, 33.5), next gate 4
+- wipeout: The Salaryman at 126.6 s, impact, at (8.1, 0.0, 32.4), next gate 4
+- wipeout: You (The Agent) at 129.8 s, impact, at (8.6, 0.0, 32.5), next gate 4
+- wipeout: Ms. Chalk at 132.3 s, impact, at (8.2, 0.0, 33.2), next gate 4
+- wipeout: The Gamer at 134.5 s, rammed, at (8.7, 0.3, 33.4), next gate 4
+- wipeout: The Salaryman at 134.9 s, impact, at (8.5, 0.0, 32.1), next gate 4
+- wipeout: You (The Agent) at 138.1 s, impact, at (8.2, 0.0, 32.0), next gate 4
+- wipeout: Ms. Chalk at 141.1 s, impact, at (7.5, -0.1, 33.7), next gate 4
+- wipeout: The Gamer at 142.5 s, impact, at (7.8, 0.0, 32.8), next gate 4
+- wipeout: The Salaryman at 143.2 s, impact, at (6.3, 0.1, 31.5), next gate 4
+- wipeout: You (The Agent) at 147.4 s, impact, at (8.7, 0.0, 31.8), next gate 4
+- wipeout: Ms. Chalk at 148.5 s, impact, at (8.0, 0.0, 32.7), next gate 4
+- wipeout: The Gamer at 150.4 s, impact, at (7.7, 0.0, 34.0), next gate 4
+- wipeout: The Salaryman at 151.5 s, tilt, at (9.5, 0.3, 33.1), next gate 4
+- wipeout: You (The Agent) at 155.7 s, impact, at (7.6, 0.0, 32.2), next gate 4
+- wipeout: Ms. Chalk at 156.7 s, impact, at (8.7, 0.0, 31.9), next gate 4
+- wipeout: The Gamer at 158.4 s, impact, at (7.3, 0.1, 33.2), next gate 4
+- wipeout: The Salaryman at 160.6 s, impact, at (7.8, 0.0, 34.0), next gate 4
+- wipeout: You (The Agent) at 164.8 s, rammed, at (8.3, 0.0, 32.8), next gate 4
+- wipeout: The Gamer at 166.4 s, impact, at (7.7, 0.0, 34.0), next gate 4
+- wipeout: Ms. Chalk at 166.4 s, tilt, at (12.2, 0.4, 33.3), next gate 4
+- wipeout: The Salaryman at 168.5 s, tilt, at (8.0, 0.4, 34.1), next gate 4
+- wipeout: You (The Agent) at 173.0 s, impact, at (8.2, 0.1, 32.4), next gate 4
+- wipeout: Ms. Chalk at 175.4 s, impact, at (8.4, 0.0, 32.4), next gate 4
+- wipeout: The Salaryman at 176.1 s, impact, at (7.0, 0.0, 34.3), next gate 4
+- wipeout: The Gamer at 177.0 s, impact, at (7.9, -0.1, 33.2), next gate 4
+- wipeout: Ms. Chalk at 183.3 s, tilt, at (6.9, 0.4, 32.9), next gate 4
+- wipeout: The Salaryman at 184.0 s, impact, at (7.6, 0.0, 33.9), next gate 4
+- wipeout: You (The Agent) at 184.6 s, impact, at (8.7, 0.1, 31.0), next gate 4
+- wipeout: The Gamer at 186.3 s, tilt, at (6.2, 0.3, 35.9), next gate 4
+- wipeout: The Salaryman at 191.6 s, impact, at (7.3, 0.0, 33.3), next gate 4
+- wipeout: Ms. Chalk at 192.1 s, tilt, at (8.9, 1.7, 34.6), next gate 4
+- wipeout: You (The Agent) at 192.2 s, rammed, at (9.7, 0.1, 34.7), next gate 4
+- wipeout: The Gamer at 194.7 s, impact, at (7.9, 0.3, 31.9), next gate 4
+- wipeout: The Salaryman at 199.4 s, rammed, at (6.8, -0.1, 32.9), next gate 4
+- wipeout: Ms. Chalk at 200.6 s, tilt, at (8.5, 0.3, 31.4), next gate 4
+- wipeout: The Gamer at 204.8 s, impact, at (8.5, 0.0, 32.6), next gate 4
+- wipeout: The Salaryman at 208.9 s, impact, at (8.6, 0.0, 32.6), next gate 4
+- wipeout: Ms. Chalk at 209.0 s, impact, at (7.4, 0.2, 31.5), next gate 4
+- wipeout: You (The Agent) at 210.3 s, reset, at (7.6, -0.1, 33.5), next gate 4
+- wipeout: The Gamer at 212.8 s, impact, at (7.6, -0.1, 33.7), next gate 4
+- wipeout: Ms. Chalk at 216.5 s, impact, at (7.1, 0.0, 33.8), next gate 4
+- wipeout: The Salaryman at 216.8 s, impact, at (6.6, 0.2, 32.6), next gate 4
+- wipeout: You (The Agent) at 219.1 s, impact, at (8.2, 0.0, 32.7), next gate 4
+- wipeout: The Gamer at 221.7 s, impact, at (8.1, 0.0, 33.5), next gate 4
+- wipeout: Ms. Chalk at 224.3 s, impact, at (8.4, 0.0, 31.8), next gate 4
+- wipeout: The Salaryman at 224.4 s, impact, at (7.2, 0.0, 34.1), next gate 4
+- wipeout: The Gamer at 229.4 s, impact, at (7.4, 0.0, 33.9), next gate 4
+- wipeout: You (The Agent) at 229.7 s, impact, at (9.0, 0.1, 31.6), next gate 4
+- wipeout: The Salaryman at 231.1 s, rammed, at (11.1, 0.0, 33.8), next gate 4
+- wipeout: Ms. Chalk at 232.1 s, impact, at (8.3, 0.0, 32.5), next gate 4
+- wipeout: The Gamer at 237.2 s, impact, at (7.2, 0.0, 33.3), next gate 4
+- wipeout: You (The Agent) at 238.6 s, impact, at (8.5, 0.1, 32.8), next gate 4
+- wipeout: The Salaryman at 239.3 s, impact, at (8.0, 0.2, 31.0), next gate 4
+- wipeout: Ms. Chalk at 240.4 s, impact, at (8.1, 0.0, 33.5), next gate 4
+- wipeout: The Gamer at 246.2 s, impact, at (8.0, 0.0, 33.3), next gate 4
+- wipeout: You (The Agent) at 246.4 s, impact, at (8.4, 0.0, 32.2), next gate 4
+- wipeout: The Salaryman at 246.6 s, rammed, at (7.7, 0.1, 34.3), next gate 4
+- wipeout: The Salaryman at 254.6 s, tilt, at (8.4, 0.4, 31.9), next gate 4
+- wipeout: The Gamer at 256.2 s, tilt, at (8.7, 0.3, 34.3), next gate 4
+- wipeout: Ms. Chalk at 258.8 s, reset, at (7.9, -0.1, 33.0), next gate 4
+- wipeout: The Salaryman at 262.4 s, impact, at (8.3, 0.0, 32.2), next gate 4
+- wipeout: Ms. Chalk at 266.5 s, impact, at (7.7, 0.0, 31.8), next gate 4
+- wipeout: You (The Agent) at 268.0 s, rammed, at (7.5, -0.1, 33.2), next gate 4
+- wipeout: The Salaryman at 270.4 s, impact, at (7.6, 0.0, 34.2), next gate 4
+- wipeout: The Gamer at 272.3 s, impact, at (8.4, -0.1, 32.5), next gate 4
+- wipeout: Ms. Chalk at 274.8 s, tilt, at (9.3, 0.4, 33.2), next gate 4
+- wipeout: The Salaryman at 277.9 s, impact, at (6.9, 0.0, 34.0), next gate 4
+- wipeout: The Gamer at 280.0 s, impact, at (7.8, 0.0, 33.3), next gate 4
+- wipeout: You (The Agent) at 280.8 s, impact, at (8.8, 0.0, 32.2), next gate 4
+- wipeout: You (The Agent) at 289.7 s, impact, at (7.3, 0.0, 34.1), next gate 4
+- wipeout: Ms. Chalk at 291.0 s, reset, at (7.4, -0.1, 32.5), next gate 4
+- wipeout: The Gamer at 292.8 s, impact, at (8.8, 0.0, 32.2), next gate 4
+- wipeout: The Salaryman at 293.3 s, impact, at (7.8, -0.1, 33.5), next gate 4
+- wipeout: You (The Agent) at 297.2 s, impact, at (7.8, 0.0, 32.4), next gate 4
+- wipeout: Ms. Chalk at 299.3 s, tilt, at (7.7, 0.2, 31.9), next gate 4
+- wipeout: The Gamer at 300.7 s, impact, at (7.3, 0.1, 33.3), next gate 4
+- wipeout: The Salaryman at 300.8 s, impact, at (8.1, 0.0, 32.9), next gate 4
+- wipeout: You (The Agent) at 305.7 s, impact, at (8.0, 0.0, 31.9), next gate 4
+- wipeout: Ms. Chalk at 306.7 s, impact, at (7.8, 0.0, 33.4), next gate 4
+- wipeout: The Gamer at 308.5 s, impact, at (7.4, -0.1, 34.4), next gate 4
+- wipeout: The Salaryman at 310.9 s, impact, at (8.3, 0.0, 33.0), next gate 4
+- wipeout: You (The Agent) at 314.0 s, impact, at (8.3, 0.0, 32.5), next gate 4
+- wipeout: Ms. Chalk at 314.9 s, impact, at (8.1, 0.0, 33.4), next gate 4
+- wipeout: The Gamer at 318.0 s, impact, at (8.1, 0.0, 33.2), next gate 4
+- wipeout: The Salaryman at 318.2 s, rammed, at (9.1, 0.1, 33.3), next gate 4
+- wipeout: You (The Agent) at 323.6 s, impact, at (7.5, -0.2, 33.0), next gate 4
+- wipeout: The Salaryman at 327.0 s, impact, at (7.4, -0.1, 32.9), next gate 4
+- wipeout: Ms. Chalk at 333.4 s, reset, at (8.4, -0.1, 32.4), next gate 4
+- wipeout: The Gamer at 336.4 s, reset, at (6.7, -0.2, 33.4), next gate 4
+- wipeout: The Salaryman at 337.7 s, impact, at (8.2, 0.0, 33.3), next gate 4
+- wipeout: Ms. Chalk at 341.9 s, impact, at (7.7, 0.0, 32.2), next gate 4
+- wipeout: You (The Agent) at 342.0 s, reset, at (6.9, -0.1, 34.3), next gate 4
+- wipeout: The Gamer at 344.9 s, impact, at (7.4, 0.0, 33.2), next gate 4
+- wipeout: The Salaryman at 346.1 s, tilt, at (8.1, 0.4, 31.5), next gate 4
+- wipeout: You (The Agent) at 350.6 s, impact, at (8.5, 0.2, 31.9), next gate 4
+- wipeout: Ms. Chalk at 351.6 s, impact, at (8.5, 0.0, 33.1), next gate 4
+- wipeout: The Gamer at 352.9 s, impact, at (7.4, 0.0, 33.5), next gate 4
+- wipeout: The Salaryman at 353.4 s, rammed, at (8.1, 0.0, 33.9), next gate 4
+- wipeout: You (The Agent) at 358.5 s, impact, at (8.3, 0.0, 33.0), next gate 4
+- wipeout: Ms. Chalk at 359.9 s, impact, at (8.0, 0.0, 31.6), next gate 4
+- wipeout: The Gamer at 361.1 s, impact, at (7.5, 0.0, 33.7), next gate 4
+- wipeout: The Salaryman at 361.3 s, impact, at (8.0, -0.1, 33.1), next gate 4
+- wipeout: The Gamer at 368.1 s, rammed, at (9.8, 0.0, 35.4), next gate 4
+- wipeout: Ms. Chalk at 368.4 s, tilt, at (8.6, 1.5, 34.5), next gate 4
+- wipeout: The Salaryman at 369.7 s, tilt, at (9.3, 0.3, 33.5), next gate 4
+- wipeout: You (The Agent) at 369.9 s, tilt, at (8.4, 0.1, 32.6), next gate 4
+- wipeout: Ms. Chalk at 376.1 s, impact, at (7.7, 0.1, 32.4), next gate 4
+- wipeout: The Gamer at 376.6 s, tilt, at (8.4, 0.4, 31.7), next gate 4
+- wipeout: Ms. Chalk at 383.7 s, impact, at (8.0, 0.1, 31.5), next gate 4
+- wipeout: The Gamer at 384.6 s, impact, at (7.8, 0.0, 33.1), next gate 4
+- wipeout: You (The Agent) at 388.0 s, reset, at (5.5, -0.2, 32.8), next gate 4
+- wipeout: The Salaryman at 388.1 s, reset, at (6.0, -0.1, 34.3), next gate 4
+- wipeout: Ms. Chalk at 391.6 s, impact, at (8.2, 0.0, 32.4), next gate 4
+- wipeout: The Gamer at 392.2 s, rammed, at (8.6, 0.0, 33.3), next gate 4
+
+## Race 1
+
+| rider | chair | skill | finish | wipeouts | stopped s | splits |
+|---|---|---|---|---|---|---|
+| You (The Agent) | H01 | 0.3 | DNF | 37 | 83.1 | 1.7 6.2 19.3 6.6 - -  |
+| The Gamer | H02 | 0.6 | DNF | 42 | 27.9 | 1.6 6.2 6.8 4.6 - -  |
+| The Salaryman | H02 | 0.6 | DNF | 42 | 67.5 | 2.8 6.5 11.1 4.8 - -  |
+| Ms. Chalk | H02 | 0.5 | DNF | 41 | 64.6 | 2.8 6.0 12.2 8.7 - -  |

@@ -1,0 +1,54 @@
+# Unity generated
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.vs/
+.idea/
+.vscode/
+sysinfo.txt
+crashlytics-buildid.txt
+*.apk
+*.aab
+*.unitypackage
+
+# Builds (the game is played from the Unity Play link in README.md)
+/Builds/
+/WebGL Builds/
+/webgl_sharing/
+/connectwebgl.zip
+
+# Large working files kept off the repo
+/RaceMapDevelopment/_baseline/
+/RaceMapDevelopment/_tripo_source/
+/pitch/Office_Chair_Chaos_Pitch.html
+
+# Test evidence: only the before/after shots used in the QA report are kept
+/RaceMapDevelopment/evidence/**
+!/RaceMapDevelopment/evidence/**/
+!/RaceMapDevelopment/evidence/qa/before/race/overtime_t20_caster0.png
+!/RaceMapDevelopment/evidence/qa/after/race/overtime_t20_caster0.png
+!/RaceMapDevelopment/evidence/qa/before/menu/H01_W03_caster0.png
+!/RaceMapDevelopment/evidence/qa/after/menu/H01_W03_caster0.png
+!/RaceMapDevelopment/evidence/qa/before/menu/H03_W04_side.png
+!/RaceMapDevelopment/evidence/qa/after/menu/H03_W04_side.png
+!/RaceMapDevelopment/evidence/qa/final/menu/H01_W01_side.png
+!/RaceMapDevelopment/evidence/qa/final/menu/H03_W05_chair34.png
+!/RaceMapDevelopment/evidence/*.md
+/webgl_sharing
+/cmp_pose.js

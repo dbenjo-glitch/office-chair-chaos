@@ -1,0 +1,381 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:office-chair-chaos:map-format:1",
+  "title": "Office Chair Chaos map, format 1",
+  "description": "Shape check only. Every object rejects unknown fields and every array has a cap. Physics, connectivity, allowlists and budgets are checked by the validator described in FUTURE_MAP_EDITOR.md, because JSON Schema cannot express them. Lengths are metres, times are seconds, angles are degrees.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["formatVersion", "catalogVersion", "meta", "theme", "route", "modules", "hazards", "checkpoints", "spawns", "finish", "props", "dress"],
+  "properties": {
+    "formatVersion": { "const": 1 },
+    "catalogVersion": { "type": "integer", "minimum": 1, "maximum": 9999 },
+    "meta": { "$ref": "#/$defs/meta" },
+    "theme": { "$ref": "#/$defs/theme" },
+    "route": { "$ref": "#/$defs/route" },
+    "modules": {
+      "type": "array",
+      "maxItems": 24,
+      "items": { "oneOf": [
+        { "$ref": "#/$defs/elevatorBank" },
+        { "$ref": "#/$defs/island" },
+        { "$ref": "#/$defs/turntable" }
+      ] }
+    },
+    "hazards": {
+      "type": "array",
+      "maxItems": 12,
+      "items": { "oneOf": [
+        { "$ref": "#/$defs/flameRow" },
+        { "$ref": "#/$defs/windZone" },
+        { "$ref": "#/$defs/lowGravity" }
+      ] }
+    },
+    "checkpoints": {
+      "description": "Ordered gates in race order. Each spans the local track width. Recovery is at the last gate crossed.",
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 24,
+      "items": { "$ref": "#/$defs/checkpoint" }
+    },
+    "spawns": { "$ref": "#/$defs/spawns" },
+    "finish": { "$ref": "#/$defs/finish" },
+    "props": {
+      "type": "array",
+      "maxItems": 120,
+      "items": { "$ref": "#/$defs/prop" }
+    },
+    "dress": {
+      "description": "Looks only. Nothing here has a collider.",
+      "type": "array",
+      "maxItems": 40,
+      "items": { "oneOf": [
+        { "$ref": "#/$defs/sign" },
+        { "$ref": "#/$defs/discoFloor" },
+        { "$ref": "#/$defs/confetti" },
+        { "$ref": "#/$defs/spinner" }
+      ] }
+    }
+  },
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z][a-z0-9_]{0,31}$" },
+    "coord": { "type": "number", "minimum": -500, "maximum": 500 },
+    "lateral": { "type": "number", "minimum": -30, "maximum": 30 },
+    "seconds": { "type": "number", "minimum": 0, "maximum": 120 },
+    "anchor": {
+      "description": "A spot on the track, tied to a node so that editing elsewhere does not move it. along is metres from that node (negative is before it).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "node", "along"],
+      "properties": {
+        "path": { "$ref": "#/$defs/id" },
+        "node": { "$ref": "#/$defs/id" },
+        "along": { "type": "number", "minimum": -300, "maximum": 300 }
+      }
+    },
+    "meta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "title", "oneLiner", "tier", "origin"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "title": { "type": "string", "pattern": "^[ -~]*$", "minLength": 3, "maxLength": 32 },
+        "oneLiner": { "type": "string", "pattern": "^[ -~]*$", "minLength": 8, "maxLength": 120 },
+        "tier": { "enum": ["sprint", "standard", "spectacle"] },
+        "origin": { "enum": ["official", "player", "ai_assisted"] },
+        "remixOf": { "$ref": "#/$defs/id" }
+      }
+    },
+    "theme": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["base", "zones"],
+      "properties": {
+        "base": { "$ref": "#/$defs/id" },
+        "zones": {
+          "type": "array",
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "from", "theme"],
+            "properties": {
+              "id": { "$ref": "#/$defs/id" },
+              "from": { "$ref": "#/$defs/anchor" },
+              "theme": { "$ref": "#/$defs/id" }
+            }
+          }
+        }
+      }
+    },
+    "node": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "x", "y", "z", "halfWidth", "radius"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "x": { "$ref": "#/$defs/coord" },
+        "y": { "type": "number", "minimum": 0, "maximum": 40 },
+        "z": { "$ref": "#/$defs/coord" },
+        "halfWidth": { "type": "number", "minimum": 1.75, "maximum": 20 },
+        "radius": { "type": "number", "minimum": 3, "maximum": 60 }
+      }
+    },
+    "path": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "closed", "floor", "wall", "nodes"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "closed": { "type": "boolean" },
+        "floor": { "$ref": "#/$defs/id" },
+        "wall": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["style", "height"],
+          "properties": {
+            "style": { "$ref": "#/$defs/id" },
+            "height": { "type": "number", "minimum": 1.2, "maximum": 6 }
+          }
+        },
+        "ceilingHeight": { "type": "number", "minimum": 2.4, "maximum": 12 },
+        "nodes": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 40,
+          "items": { "$ref": "#/$defs/node" }
+        }
+      }
+    },
+    "route": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "laps", "paths"],
+      "properties": {
+        "kind": { "enum": ["point_to_point", "circuit"] },
+        "laps": { "type": "integer", "minimum": 1, "maximum": 3 },
+        "paths": {
+          "description": "In race order. Consecutive paths must be joined by an elevator_bank module.",
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 6,
+          "items": { "$ref": "#/$defs/path" }
+        }
+      }
+    },
+    "elevatorBank": {
+      "description": "Drive-through lifts. Sits between the end of fromPath and the start of toPath. Up only.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "type", "fromPath", "toPath", "bays", "travelSeconds", "dwellBottom", "dwellTop", "phaseStart"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "type": { "const": "elevator_bank" },
+        "fromPath": { "$ref": "#/$defs/id" },
+        "toPath": { "$ref": "#/$defs/id" },
+        "bays": { "type": "integer", "minimum": 1, "maximum": 2 },
+        "travelSeconds": { "type": "number", "minimum": 3, "maximum": 8 },
+        "dwellBottom": { "type": "number", "minimum": 2, "maximum": 8 },
+        "dwellTop": { "type": "number", "minimum": 1.5, "maximum": 6 },
+        "phaseStart": { "$ref": "#/$defs/seconds" }
+      }
+    },
+    "island": {
+      "description": "A solid strip that follows the track and makes a chair-only slot. Set shortcut when the slot is a route bots may take.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "type", "style", "at", "length", "latFrom", "latTo"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "type": { "const": "island" },
+        "style": { "$ref": "#/$defs/id" },
+        "at": { "$ref": "#/$defs/anchor" },
+        "length": { "type": "number", "minimum": 1, "maximum": 40 },
+        "latFrom": { "$ref": "#/$defs/lateral" },
+        "latTo": { "$ref": "#/$defs/lateral" },
+        "shortcut": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["side", "minBotSkill"],
+          "properties": {
+            "side": { "enum": ["left", "right"] },
+            "minBotSkill": { "type": "number", "minimum": 0, "maximum": 1 }
+          }
+        }
+      }
+    },
+    "turntable": {
+      "description": "Provisional. The physics limit is measured for a parked chair only, and a flush edge has not been proven.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "type", "at", "radius", "degreesPerSecond"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "type": { "const": "turntable" },
+        "at": { "$ref": "#/$defs/anchor" },
+        "radius": { "type": "number", "minimum": 2, "maximum": 10 },
+        "degreesPerSecond": { "type": "number", "minimum": -30, "maximum": 30 }
+      }
+    },
+    "flameLane": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["lateral", "halfWidth", "period", "warn", "burn", "phase"],
+      "properties": {
+        "lateral": { "$ref": "#/$defs/lateral" },
+        "halfWidth": { "type": "number", "minimum": 1.5, "maximum": 3 },
+        "period": { "type": "number", "minimum": 6, "maximum": 30 },
+        "warn": { "type": "number", "minimum": 1.5, "maximum": 5 },
+        "burn": { "type": "number", "minimum": 0.5, "maximum": 3.5 },
+        "phase": { "type": "number", "minimum": 0, "maximum": 30 }
+      }
+    },
+    "divider": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["lateral", "width", "from", "to"],
+      "properties": {
+        "lateral": { "$ref": "#/$defs/lateral" },
+        "width": { "type": "number", "minimum": 0.4, "maximum": 1.2 },
+        "from": { "type": "number", "minimum": 0, "maximum": 30 },
+        "to": { "type": "number", "minimum": 0, "maximum": 30 }
+      }
+    },
+    "flameRow": {
+      "description": "Parallel lanes that burn on fixed clocks tied to the race clock, with desk dividers and a lane board. Must sit on a straight.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "type", "at", "length", "lanes", "dividers"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "type": { "const": "flame_row" },
+        "at": { "$ref": "#/$defs/anchor" },
+        "length": { "type": "number", "minimum": 6, "maximum": 30 },
+        "lanes": { "type": "array", "minItems": 2, "maxItems": 4, "items": { "$ref": "#/$defs/flameLane" } },
+        "dividers": { "type": "array", "maxItems": 8, "items": { "$ref": "#/$defs/divider" } }
+      }
+    },
+    "windZone": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "type", "at", "length", "lateral", "halfSpan", "direction", "accel", "onSeconds", "offSeconds"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "type": { "const": "wind_zone" },
+        "at": { "$ref": "#/$defs/anchor" },
+        "length": { "type": "number", "minimum": 2, "maximum": 40 },
+        "lateral": { "$ref": "#/$defs/lateral" },
+        "halfSpan": { "type": "number", "minimum": 1, "maximum": 20 },
+        "direction": { "enum": ["forward", "back", "left", "right"] },
+        "accel": { "type": "number", "minimum": 0.2, "maximum": 3 },
+        "onSeconds": { "type": "number", "minimum": 0, "maximum": 20 },
+        "offSeconds": { "type": "number", "minimum": 0, "maximum": 20 }
+      }
+    },
+    "lowGravity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "type", "at", "length", "lateral", "halfSpan", "lift"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "type": { "const": "low_gravity" },
+        "at": { "$ref": "#/$defs/anchor" },
+        "length": { "type": "number", "minimum": 4, "maximum": 60 },
+        "lateral": { "$ref": "#/$defs/lateral" },
+        "halfSpan": { "type": "number", "minimum": 1, "maximum": 20 },
+        "lift": { "type": "number", "minimum": 0.1, "maximum": 0.7 }
+      }
+    },
+    "checkpoint": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "at"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "at": { "$ref": "#/$defs/anchor" }
+      }
+    },
+    "spawns": {
+      "description": "A two-column grid behind this line, rows 3.5 m apart. No free-form spawn points.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["at", "slots", "halfSpan"],
+      "properties": {
+        "at": { "$ref": "#/$defs/anchor" },
+        "slots": { "type": "integer", "minimum": 1, "maximum": 6 },
+        "halfSpan": { "type": "number", "minimum": 1.2, "maximum": 3 }
+      }
+    },
+    "finish": {
+      "description": "On a point-to-point this is one more gate after the last checkpoint. On a circuit it must be the start line.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["at", "celebration"],
+      "properties": {
+        "at": { "$ref": "#/$defs/anchor" },
+        "celebration": { "enum": ["none", "confetti", "disco"] }
+      }
+    },
+    "prop": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "at", "lateral", "yaw"],
+      "properties": {
+        "kind": { "$ref": "#/$defs/id" },
+        "at": { "$ref": "#/$defs/anchor" },
+        "lateral": { "$ref": "#/$defs/lateral" },
+        "yaw": { "type": "number", "minimum": -180, "maximum": 180 }
+      }
+    },
+    "sign": {
+      "description": "Signs pick an approved phrase. No free text in the world.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "phrase", "at", "lateral", "up", "yaw", "height"],
+      "properties": {
+        "type": { "const": "sign" },
+        "phrase": { "$ref": "#/$defs/id" },
+        "at": { "$ref": "#/$defs/anchor" },
+        "lateral": { "$ref": "#/$defs/lateral" },
+        "up": { "type": "number", "minimum": 0.5, "maximum": 12 },
+        "yaw": { "type": "number", "minimum": -180, "maximum": 180 },
+        "height": { "type": "number", "minimum": 0.3, "maximum": 3 }
+      }
+    },
+    "discoFloor": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "at", "length", "tile", "halfSpan", "palette", "beat"],
+      "properties": {
+        "type": { "const": "disco_floor" },
+        "at": { "$ref": "#/$defs/anchor" },
+        "length": { "type": "number", "minimum": 2, "maximum": 40 },
+        "tile": { "type": "number", "minimum": 1.5, "maximum": 6 },
+        "halfSpan": { "type": "number", "minimum": 1, "maximum": 20 },
+        "palette": { "$ref": "#/$defs/id" },
+        "beat": { "type": "number", "minimum": 0.25, "maximum": 4 }
+      }
+    },
+    "confetti": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "at"],
+      "properties": {
+        "type": { "const": "confetti" },
+        "at": { "$ref": "#/$defs/anchor" }
+      }
+    },
+    "spinner": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "kind", "at", "lateral", "up", "degreesPerSecond"],
+      "properties": {
+        "type": { "const": "spinner" },
+        "kind": { "$ref": "#/$defs/id" },
+        "at": { "$ref": "#/$defs/anchor" },
+        "lateral": { "$ref": "#/$defs/lateral" },
+        "up": { "type": "number", "minimum": 2.4, "maximum": 20 },
+        "degreesPerSecond": { "type": "number", "minimum": -120, "maximum": 120 }
+      }
+    }
+  }
+}

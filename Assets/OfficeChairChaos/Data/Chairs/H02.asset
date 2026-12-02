@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca937d24dc618ac40a6dabd3acecae80, type: 3}
+  m_Name: H02
+  m_EditorClassIdentifier: Assembly-CSharp::OCC.ChairDefinition
+  id: H02
+  displayName: Gaming Chair
+  blurb: Straight-line specialist. Wider turns, a bit top heavy.
+  mass: 98
+  supportRadius: 0.35
+  casterCount: 5
+  comHeight: 0.62
+  pushImpulse: 76
+  pushInterval: 0.42
+  softSpeed: 6.8
+  maxYawRate: 2
+  steerGain: 6.5
+  lateralGrip: 4.5
+  rollResistance: 0.18
+  casterFriction: 0.9
+  brakeDecel: 6
+  leanTorque: 9
+  uprightTorque: 16
+  tipWarnAngle: 30
+  ejectAngle: 55
+  ejectHoldTime: 0.3
+  impactEjectDeltaV: 2.6
+  pushSideOffset: 0.17
+  pushTiltLimit: 40
+  turnLeanAssist: 0
+  singleCasterAssist: 0
+  seatHeight: 0.52
+  bodyWidth: 0.75
+  bodyHeight: 1.35
+  visualHeight: 1.4
+  visualYaw: 90
+  characterLift: 0
+  riderOffset: {x: 0, y: 0, z: 0}
+  casterCut: 0
+  maxRiderWiden: 1
+  widenFromY: 0
+  placeholderColor: {r: 0.75, g: 0.1, b: 0.12, a: 1}
+  model: {fileID: 6993200364803534504, guid: 99f036eb546b45544a0f9998ddb29579, type: 3}
+  statPush: 4
+  statTurn: 2
+  statStability: 3
+  statMass: 3

@@ -1,0 +1,179 @@
+# Track test hot_desking / hd_grey2 (2026-11-09 03:14)
+
+Items off, time scale 2. Bots only.
+- wipeout: You (The Agent) at 11.2 s, fire, at (45.9, 0.0, 19.0), next gate 2
+- wipeout: The Sports Crashout at 11.2 s, fire, at (47.4, 0.0, 11.8), next gate 2
+- wipeout: Ms. Chalk at 14.3 s, impact, at (41.4, 0.0, 28.5), next gate 2
+- wipeout: You (The Agent) at 18.2 s, fire, at (43.1, 0.0, 21.3), next gate 2
+- wipeout: Sir Roundtable at 24.6 s, impact, at (8.5, 0.0, 32.7), next gate 4
+- wipeout: Sir Roundtable at 35.1 s, tilt, at (7.1, 0.0, 33.0), next gate 4
+- wipeout: Ms. Chalk at 35.5 s, impact, at (8.8, 0.1, 31.6), next gate 4
+- wipeout: You (The Agent) at 39.6 s, impact, at (8.2, 0.0, 31.6), next gate 4
+- wipeout: Ms. Chalk at 43.1 s, impact, at (9.1, 0.0, 31.7), next gate 4
+- wipeout: Sir Roundtable at 43.9 s, impact, at (7.5, 0.0, 33.2), next gate 4
+- wipeout: The Sports Crashout at 45.8 s, reset, at (6.8, 0.0, 31.1), next gate 4
+- wipeout: You (The Agent) at 47.2 s, impact, at (8.6, -0.1, 31.7), next gate 4
+- wipeout: Ms. Chalk at 50.7 s, impact, at (9.1, 0.1, 31.6), next gate 4
+- wipeout: The Sports Crashout at 53.6 s, impact, at (7.3, 0.0, 32.2), next gate 4
+- wipeout: Sir Roundtable at 54.4 s, tilt, at (7.3, 0.4, 34.3), next gate 4
+- wipeout: You (The Agent) at 54.6 s, impact, at (8.6, 0.0, 32.4), next gate 4
+- wipeout: Ms. Chalk at 58.7 s, impact, at (9.1, 0.1, 31.5), next gate 4
+- wipeout: The Sports Crashout at 61.6 s, impact, at (8.4, 0.0, 31.9), next gate 4
+- wipeout: Sir Roundtable at 64.3 s, tilt, at (9.1, 0.4, 32.8), next gate 4
+- wipeout: Ms. Chalk at 66.7 s, tilt, at (8.0, 0.1, 32.7), next gate 4
+- wipeout: The Sports Crashout at 69.6 s, tilt, at (7.4, 0.6, 31.8), next gate 4
+- wipeout: You (The Agent) at 72.9 s, reset, at (7.2, -0.1, 34.1), next gate 4
+- wipeout: Sir Roundtable at 73.2 s, impact, at (7.7, 0.0, 32.3), next gate 4
+- wipeout: Ms. Chalk at 74.8 s, impact, at (9.0, 0.1, 31.5), next gate 4
+- wipeout: The Sports Crashout at 75.9 s, rammed, at (13.1, 0.0, 34.3), next gate 4
+- wipeout: You (The Agent) at 81.6 s, impact, at (8.9, 0.0, 31.9), next gate 4
+- wipeout: Sir Roundtable at 81.7 s, impact, at (7.2, 0.0, 32.6), next gate 4
+- wipeout: Ms. Chalk at 82.8 s, impact, at (7.8, -0.1, 33.3), next gate 4
+- wipeout: The Sports Crashout at 85.4 s, impact, at (7.9, 0.0, 33.8), next gate 4
+- wipeout: You (The Agent) at 89.2 s, tilt, at (8.5, 0.2, 32.1), next gate 4
+- wipeout: Sir Roundtable at 89.7 s, rammed, at (9.0, 0.0, 32.9), next gate 4
+- wipeout: Ms. Chalk at 90.6 s, impact, at (7.3, 0.0, 33.8), next gate 4
+- wipeout: The Sports Crashout at 93.7 s, tilt, at (7.3, 0.5, 31.8), next gate 4
+- wipeout: You (The Agent) at 96.8 s, impact, at (8.4, 0.0, 32.2), next gate 4
+- wipeout: Ms. Chalk at 98.4 s, impact, at (7.8, 0.0, 33.4), next gate 4
+- wipeout: Sir Roundtable at 99.4 s, impact, at (8.5, 0.0, 32.8), next gate 4
+- wipeout: You (The Agent) at 107.2 s, impact, at (8.2, 0.0, 33.2), next gate 4
+- wipeout: Sir Roundtable at 107.8 s, impact, at (7.6, 0.0, 34.3), next gate 4
+- wipeout: Ms. Chalk at 109.8 s, impact, at (9.4, 0.1, 31.2), next gate 4
+- wipeout: The Sports Crashout at 111.9 s, reset, at (8.5, 0.0, 32.1), next gate 4
+- wipeout: Sir Roundtable at 116.3 s, impact, at (8.3, 0.0, 31.9), next gate 4
+- wipeout: Ms. Chalk at 118.6 s, impact, at (8.7, 0.0, 32.6), next gate 4
+- wipeout: The Sports Crashout at 120.7 s, impact, at (8.5, 0.0, 31.9), next gate 4
+- wipeout: Sir Roundtable at 125.2 s, tilt, at (8.7, 0.3, 31.6), next gate 4
+- wipeout: You (The Agent) at 125.6 s, reset, at (6.8, -0.1, 32.5), next gate 4
+- wipeout: Ms. Chalk at 126.1 s, tilt, at (9.9, 0.4, 32.8), next gate 4
+- wipeout: Ms. Chalk at 133.8 s, impact, at (6.7, 0.0, 34.4), next gate 4
+- wipeout: The Sports Crashout at 134.9 s, rammed, at (7.3, 0.0, 32.4), next gate 4
+- wipeout: Sir Roundtable at 135.0 s, rammed, at (8.7, 0.0, 32.7), next gate 4
+- wipeout: You (The Agent) at 136.4 s, tilt, at (12.4, 0.4, 32.3), next gate 4
+- wipeout: The Sports Crashout at 142.8 s, impact, at (7.9, 0.0, 32.5), next gate 4
+- wipeout: Ms. Chalk at 144.1 s, tilt, at (8.6, 0.4, 31.1), next gate 4
+- wipeout: You (The Agent) at 146.5 s, impact, at (8.9, 0.0, 32.0), next gate 4
+- wipeout: The Sports Crashout at 151.1 s, tilt, at (7.2, 0.5, 32.2), next gate 4
+- wipeout: Ms. Chalk at 152.1 s, impact, at (9.0, 0.0, 31.9), next gate 4
+- wipeout: Sir Roundtable at 153.2 s, reset, at (6.7, -0.3, 33.7), next gate 4
+- wipeout: You (The Agent) at 154.2 s, impact, at (8.1, 0.1, 32.1), next gate 4
+- wipeout: You (The Agent) at 161.6 s, impact, at (8.1, 0.0, 32.4), next gate 4
+- wipeout: Ms. Chalk at 161.9 s, impact, at (8.4, 0.0, 31.4), next gate 4
+- wipeout: Sir Roundtable at 167.9 s, impact, at (9.1, 0.1, 31.7), next gate 4
+- wipeout: You (The Agent) at 168.9 s, impact, at (8.0, 0.0, 32.9), next gate 4
+- wipeout: The Sports Crashout at 169.4 s, reset, at (6.5, 0.0, 31.2), next gate 4
+- wipeout: Ms. Chalk at 173.4 s, impact, at (9.1, 0.0, 30.8), next gate 4
+- wipeout: Sir Roundtable at 176.0 s, rammed, at (8.5, 0.0, 32.5), next gate 4
+- wipeout: You (The Agent) at 177.6 s, tilt, at (11.0, 0.4, 32.0), next gate 4
+- wipeout: Ms. Chalk at 181.3 s, impact, at (8.1, 0.1, 31.2), next gate 4
+- wipeout: You (The Agent) at 186.7 s, impact, at (9.0, 0.0, 32.1), next gate 4
+- wipeout: The Sports Crashout at 187.6 s, reset, at (6.4, -0.3, 34.1), next gate 4
+- wipeout: Ms. Chalk at 191.8 s, impact, at (9.4, 0.0, 31.1), next gate 4
+- wipeout: You (The Agent) at 194.2 s, impact, at (8.2, 0.0, 32.9), next gate 4
+- wipeout: Sir Roundtable at 194.5 s, reset, at (7.3, -0.1, 32.2), next gate 4
+- wipeout: Ms. Chalk at 201.7 s, tilt, at (7.9, 0.4, 33.4), next gate 4
+- wipeout: Sir Roundtable at 204.0 s, impact, at (6.7, 0.0, 34.3), next gate 4
+- wipeout: The Sports Crashout at 206.0 s, reset, at (8.5, 0.0, 32.4), next gate 4
+- wipeout: You (The Agent) at 209.7 s, impact, at (8.3, 0.0, 33.3), next gate 4
+- wipeout: Ms. Chalk at 210.1 s, impact, at (9.1, 0.0, 31.2), next gate 4
+- wipeout: The Sports Crashout at 211.9 s, rammed, at (14.7, 0.0, 34.1), next gate 4
+- wipeout: You (The Agent) at 217.6 s, impact, at (7.5, 0.0, 32.9), next gate 4
+- wipeout: Ms. Chalk at 218.9 s, impact, at (7.8, -0.1, 33.5), next gate 4
+- wipeout: Sir Roundtable at 219.4 s, impact, at (8.4, 0.0, 31.6), next gate 4
+- wipeout: You (The Agent) at 226.4 s, impact, at (7.0, -0.1, 31.8), next gate 4
+- wipeout: Sir Roundtable at 228.9 s, impact, at (7.8, 0.0, 32.2), next gate 4
+- wipeout: The Sports Crashout at 230.3 s, reset, at (7.7, -0.1, 33.3), next gate 4
+- wipeout: Ms. Chalk at 233.0 s, fire, at (0.1, 0.0, 11.1), next gate 5
+- wipeout: You (The Agent) at 234.2 s, tilt, at (8.6, 0.1, 31.9), next gate 4
+- wipeout: The Sports Crashout at 238.7 s, tilt, at (7.5, 0.5, 31.4), next gate 4
+- wipeout: Sir Roundtable at 239.6 s, impact, at (7.3, 0.0, 33.2), next gate 4
+- wipeout: You (The Agent) at 241.7 s, impact, at (8.0, 0.0, 32.0), next gate 4
+- wipeout: Ms. Chalk at 243.9 s, impact, at (3.1, 0.0, 3.2), next gate 0
+- wipeout: Sir Roundtable at 248.4 s, impact, at (8.3, 0.2, 31.5), next gate 4
+- wipeout: You (The Agent) at 249.3 s, impact, at (8.3, 0.0, 32.4), next gate 4
+- wipeout: Ms. Chalk at 249.8 s, impact, at (3.4, 0.0, 3.5), next gate 0
+- wipeout: Ms. Chalk at 255.9 s, impact, at (3.5, 0.0, 2.8), next gate 0
+- wipeout: Sir Roundtable at 257.0 s, impact, at (6.8, 0.0, 34.2), next gate 4
+- wipeout: The Sports Crashout at 257.0 s, reset, at (6.7, -0.3, 32.7), next gate 4
+- wipeout: You (The Agent) at 257.4 s, tilt, at (7.7, 0.2, 32.0), next gate 4
+- wipeout: Ms. Chalk at 261.6 s, impact, at (3.7, 0.0, 4.1), next gate 0
+- wipeout: The Sports Crashout at 265.4 s, tilt, at (7.1, 0.5, 31.6), next gate 4
+- wipeout: Sir Roundtable at 266.8 s, impact, at (8.1, 0.0, 30.9), next gate 4
+- wipeout: You (The Agent) at 267.3 s, fire, at (4.7, 0.0, 23.6), next gate 5
+- wipeout: Ms. Chalk at 268.0 s, impact, at (3.5, 0.0, 2.7), next gate 0
+- wipeout: The Sports Crashout at 273.7 s, tilt, at (6.8, 0.4, 32.2), next gate 4
+- wipeout: Ms. Chalk at 274.0 s, impact, at (3.7, 0.0, 3.0), next gate 0
+- wipeout: You (The Agent) at 274.3 s, fire, at (4.6, 0.0, 15.5), next gate 5
+- wipeout: Sir Roundtable at 275.6 s, impact, at (8.2, -0.1, 32.1), next gate 4
+- wipeout: Ms. Chalk at 277.1 s, fire, at (0.7, 0.0, 10.9), next gate 0
+- wipeout: You (The Agent) at 279.8 s, fire, at (5.7, 0.0, 22.6), next gate 5
+- wipeout: The Sports Crashout at 282.1 s, tilt, at (7.2, 0.4, 32.1), next gate 4
+- wipeout: Ms. Chalk at 283.5 s, impact, at (3.6, 0.0, 3.3), next gate 0
+- wipeout: Sir Roundtable at 284.3 s, impact, at (8.6, 0.0, 32.3), next gate 4
+- wipeout: You (The Agent) at 285.3 s, fire, at (6.1, 0.0, 19.0), next gate 5
+- wipeout: Ms. Chalk at 289.9 s, tilt, at (3.5, 0.4, 3.5), next gate 0
+- wipeout: You (The Agent) at 290.8 s, fire, at (6.4, 0.0, 18.8), next gate 5
+- wipeout: The Sports Crashout at 291.0 s, tilt, at (5.4, 0.4, 32.3), next gate 4
+- wipeout: Sir Roundtable at 292.9 s, impact, at (8.4, 0.1, 32.0), next gate 4
+- wipeout: You (The Agent) at 296.3 s, fire, at (5.5, 0.0, 23.3), next gate 5
+- wipeout: The Sports Crashout at 298.8 s, impact, at (6.9, 0.0, 32.2), next gate 4
+- wipeout: You (The Agent) at 301.8 s, fire, at (5.3, 0.0, 19.8), next gate 5
+- wipeout: Sir Roundtable at 306.0 s, rammed, at (7.7, -0.1, 32.8), next gate 4
+- wipeout: You (The Agent) at 307.3 s, fire, at (5.5, 0.0, 23.3), next gate 5
+- wipeout: Ms. Chalk at 308.2 s, reset, at (2.7, -0.1, 2.1), next gate 0
+- wipeout: Ms. Chalk at 310.2 s, fire, at (0.5, 0.0, 11.8), next gate 0
+- wipeout: You (The Agent) at 312.8 s, fire, at (5.5, 0.0, 23.4), next gate 5
+- wipeout: Sir Roundtable at 314.6 s, impact, at (7.5, 0.2, 34.6), next gate 4
+- wipeout: Ms. Chalk at 316.7 s, tilt, at (3.2, 0.3, 3.4), next gate 0
+- wipeout: The Sports Crashout at 317.1 s, reset, at (8.3, -0.1, 33.0), next gate 4
+- wipeout: You (The Agent) at 318.3 s, fire, at (5.4, 0.0, 21.6), next gate 5
+- wipeout: Sir Roundtable at 323.1 s, impact, at (8.8, 0.1, 32.2), next gate 4
+- wipeout: Ms. Chalk at 323.1 s, tilt, at (3.5, 0.2, 3.6), next gate 0
+- wipeout: You (The Agent) at 323.8 s, fire, at (6.9, 0.0, 19.1), next gate 5
+- wipeout: You (The Agent) at 329.3 s, fire, at (6.2, 0.0, 18.8), next gate 5
+- wipeout: Ms. Chalk at 331.0 s, impact, at (3.5, 0.0, 3.9), next gate 0
+- wipeout: Sir Roundtable at 331.7 s, impact, at (7.9, 0.0, 33.5), next gate 4
+- wipeout: Ms. Chalk at 333.0 s, fire, at (0.5, 0.0, 11.8), next gate 0
+- wipeout: You (The Agent) at 334.8 s, fire, at (5.5, 0.0, 23.5), next gate 5
+- wipeout: The Sports Crashout at 335.3 s, reset, at (8.4, 0.0, 32.2), next gate 4
+- wipeout: Ms. Chalk at 339.1 s, impact, at (3.6, 0.0, 3.8), next gate 0
+- wipeout: Sir Roundtable at 340.1 s, impact, at (8.7, 0.0, 32.5), next gate 4
+- wipeout: You (The Agent) at 340.3 s, fire, at (6.3, 0.0, 18.8), next gate 5
+- wipeout: Ms. Chalk at 345.2 s, impact, at (3.6, 0.0, 2.9), next gate 0
+- wipeout: You (The Agent) at 345.8 s, fire, at (5.6, 0.0, 23.2), next gate 5
+- wipeout: Sir Roundtable at 348.8 s, impact, at (7.0, 0.0, 33.2), next gate 4
+- wipeout: You (The Agent) at 351.3 s, fire, at (5.5, 0.0, 23.4), next gate 5
+- wipeout: Ms. Chalk at 351.6 s, impact, at (3.4, 0.0, 3.8), next gate 0
+- wipeout: The Sports Crashout at 353.8 s, reset, at (7.6, -0.2, 31.9), next gate 4
+- wipeout: Ms. Chalk at 354.1 s, fire, at (0.5, 0.0, 11.6), next gate 0
+- wipeout: You (The Agent) at 356.8 s, fire, at (7.1, 0.0, 18.8), next gate 5
+- wipeout: Sir Roundtable at 357.2 s, impact, at (7.9, 0.1, 31.7), next gate 4
+- wipeout: Ms. Chalk at 360.2 s, impact, at (3.4, 0.0, 3.7), next gate 0
+- wipeout: You (The Agent) at 362.3 s, fire, at (5.6, 0.0, 22.8), next gate 5
+- wipeout: Ms. Chalk at 366.6 s, tilt, at (3.5, 0.4, 3.3), next gate 0
+- wipeout: Sir Roundtable at 367.6 s, impact, at (8.7, 0.0, 32.3), next gate 4
+- wipeout: You (The Agent) at 367.8 s, fire, at (5.7, 0.0, 23.0), next gate 5
+- wipeout: The Sports Crashout at 372.0 s, reset, at (7.2, 0.0, 31.6), next gate 4
+- wipeout: You (The Agent) at 373.3 s, fire, at (6.3, 0.0, 18.7), next gate 5
+- wipeout: Ms. Chalk at 374.6 s, impact, at (2.9, 0.0, 2.5), next gate 0
+- wipeout: Ms. Chalk at 376.6 s, fire, at (0.5, 0.0, 11.8), next gate 0
+- wipeout: You (The Agent) at 378.8 s, fire, at (6.2, 0.0, 18.9), next gate 5
+- wipeout: Sir Roundtable at 379.2 s, rammed, at (8.2, 0.0, 32.3), next gate 4
+- wipeout: You (The Agent) at 384.3 s, fire, at (5.5, 0.0, 23.3), next gate 5
+- wipeout: You (The Agent) at 389.8 s, fire, at (5.5, 0.0, 21.5), next gate 5
+- wipeout: The Sports Crashout at 390.2 s, reset, at (8.8, 0.0, 32.3), next gate 4
+- wipeout: Ms. Chalk at 390.9 s, reset, at (3.4, -0.1, 3.1), next gate 0
+- wipeout: Sir Roundtable at 391.3 s, impact, at (8.1, 0.0, 33.4), next gate 4
+- wipeout: You (The Agent) at 395.3 s, fire, at (5.6, 0.0, 22.7), next gate 5
+- wipeout: The Sports Crashout at 398.9 s, tilt, at (7.8, 0.3, 31.5), next gate 4
+- wipeout: Sir Roundtable at 399.8 s, impact, at (8.3, -0.1, 32.1), next gate 4
+
+## Race 1
+
+| rider | chair | skill | finish | wipeouts | stopped s | splits |
+|---|---|---|---|---|---|---|
+| You (The Agent) | H01 | 0.3 | DNF | 50 | 67.1 | 1.6 6.6 21.5 5.3 231.4 -  |
+| Sir Roundtable | H01 | 0.5 | DNF | 38 | 51.4 | 1.6 7.2 7.2 4.9 - -  |
+| The Sports Crashout | H03 | 0.7 | DNF | 31 | 195.0 | 2.8 6.1 11.8 8.1 - -  |
+| Ms. Chalk | H01 | 0.7 | DNF | 48 | 52.7 | 2.9 7.0 15.8 5.9 197.2 -  |

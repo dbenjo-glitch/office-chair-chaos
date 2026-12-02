@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 899416366a4a35c4db118267e1f4308d, type: 3}
+  m_Name: C06
+  m_EditorClassIdentifier: Assembly-CSharp::OCC.CharacterDefinition
+  id: C06
+  displayName: The Sports Crashout
+  blurb: Rugby player. The belt says LOSER. He disagrees.
+  shirtColor: {r: 0.1, g: 0.55, b: 0.25, a: 1}
+  skinColor: {r: 0.8, g: 0.6, b: 0.45, a: 1}
+  pantsColor: {r: 1, g: 1, b: 1, a: 1}
+  bellyScale: 1.1
+  model: {fileID: 8761445106130458745, guid: 3e5dcfe5ef5c669428a7a74cab080017, type: 3}
+  modelYaw: 90
+  seatedHeight: 1.34
+  forwardOffset: 0.12
+  stickId: 
+  leftHanded: 0
+  seatOffset: {x: 0, y: 0, z: 0}
+  menuSwayDeg: 3
+  menuSwayPeriod: 5
+  menuBreathDeg: 1.6
+  menuBreathRate: 20
+  menuLookDeg: 16
+  menuLookInterval: {x: 1.5, y: 3}
+  menuLookCentre: 0.3
+  menuPostureDeg: 3
+  menuHeadPitchDeg: 0

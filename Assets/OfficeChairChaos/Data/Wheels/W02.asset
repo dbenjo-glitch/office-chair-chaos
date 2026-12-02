@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13135eaf3ad94974d8e2fe9ea352ee7e, type: 3}
+  m_Name: W02
+  m_EditorClassIdentifier: Assembly-CSharp::OCC.WheelDefinition
+  id: W02
+  displayName: Pirate Ship
+  blurb: Ship's wheels that throw sea spray on hard turns.
+  price: 500
+  wheelColor: {r: 0.45, g: 0.28, b: 0.12, a: 1}
+  emissive: {r: 0, g: 0, b: 0, a: 1}
+  trail: 0
+  trailColor: {r: 0, g: 0, b: 0, a: 0}
+  particleColor: {r: 0.4, g: 0.7, b: 1, a: 0.8}
+  particleSize: 0.12
+  floatyParticles: 0
+  wheelScale: 1
+  shape: 4
+  model: {fileID: 6154251984120824111, guid: e6e252e5c16e40249aa9cc4c67fa8077, type: 3}
+  modelYaw: 0
+  modelPitch: 0
+  modelSize: 1.5
+  spins: 1
+  contactInset: 0
+  note: 

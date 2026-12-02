@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13135eaf3ad94974d8e2fe9ea352ee7e, type: 3}
+  m_Name: W05
+  m_EditorClassIdentifier: Assembly-CSharp::OCC.WheelDefinition
+  id: W05
+  displayName: Spin Critter
+  blurb: An original spiky ball critter that curls up and spins. Kicks up stars.
+  price: 800
+  wheelColor: {r: 0.1, g: 0.35, b: 0.9, a: 1}
+  emissive: {r: 0, g: 0.1, b: 0.4, a: 1}
+  trail: 0
+  trailColor: {r: 0, g: 0, b: 0, a: 0}
+  particleColor: {r: 1, g: 0.9, b: 0.2, a: 0.9}
+  particleSize: 0.12
+  floatyParticles: 0
+  wheelScale: 1
+  shape: 0
+  model: {fileID: 672167839731699017, guid: 6cea4fada5260b644a8e4ea7443888dd, type: 3}
+  modelYaw: 0
+  modelPitch: 0
+  modelSize: 1.4
+  spins: 1
+  contactInset: 0
+  note: 

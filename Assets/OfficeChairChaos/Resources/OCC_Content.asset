@@ -1,0 +1,270 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 08e334ace63f82043b80afb845ea4384, type: 3}
+  m_Name: OCC_Content
+  m_EditorClassIdentifier: Assembly-CSharp::OCC.ContentRegistry
+  chairs:
+  - {fileID: 11400000, guid: 4daccf2ddc07761418eae5a230818c88, type: 2}
+  - {fileID: 11400000, guid: b68a5cbe81ddd8441a56e01df10a4cf6, type: 2}
+  - {fileID: 11400000, guid: bd81805d39f4ac34b83676b6be13dfe6, type: 2}
+  - {fileID: 11400000, guid: c5acb0b417f0c2741915866f6f08f2eb, type: 2}
+  characters:
+  - {fileID: 11400000, guid: f7abd637d6905b54b873ffae386be930, type: 2}
+  - {fileID: 11400000, guid: bdd38440137245c4aa3777d5279b00a8, type: 2}
+  - {fileID: 11400000, guid: 9cc5eb479af00ca41858a612dcab1c54, type: 2}
+  - {fileID: 11400000, guid: 7a5f16529299e8045a90f0bd8dbaaa64, type: 2}
+  - {fileID: 11400000, guid: 4c7fbb5f2eff1a64aa2e39a3e0f3a53d, type: 2}
+  - {fileID: 11400000, guid: d9db5a5d47485ff4ea4388c78f689621, type: 2}
+  - {fileID: 11400000, guid: 79109fd54582bed49be13d0c113f60b2, type: 2}
+  wheels:
+  - {fileID: 11400000, guid: 370d4f31e8fdce34292e5e537715f89e, type: 2}
+  - {fileID: 11400000, guid: 3ce71fa362e173a4a98969ac60e45941, type: 2}
+  - {fileID: 11400000, guid: 57168206e7162434d856efc5eb630a18, type: 2}
+  - {fileID: 11400000, guid: d4b2683cec4edf74cb47474a22dbc172, type: 2}
+  - {fileID: 11400000, guid: 4e5a22c2fd040894cae14515511bc894, type: 2}
+  - {fileID: 11400000, guid: 4d6a4c5b06a56a6499d02daa1770d20d, type: 2}
+  - {fileID: 11400000, guid: d808ad415941ef340a80faa1c9349126, type: 2}
+  props:
+  - id: desk
+    model: {fileID: 3086594936125743688, guid: f9f2d712500ec5145a0e1f09bccd91d3, type: 3}
+    height: 1.2
+    yaw: 180
+  - id: watercooler
+    model: {fileID: 3673303222321740163, guid: 585aa9a30d097eb418ce75cbebb928c9, type: 3}
+    height: 1.6
+    yaw: 0
+  - id: plant
+    model: {fileID: 5523465201393570717, guid: 4229ba0b748eb554aa435f4d88e3aef5, type: 3}
+    height: 1.7
+    yaw: 0
+  - id: vending
+    model: {fileID: 680358856322931723, guid: cc4d2ce6b95856d498e3d61fb828673b, type: 3}
+    height: 2
+    yaw: 90
+  - id: copier
+    model: {fileID: 2316404751575046642, guid: 1d54c71780ac0b748a7214dbf6fbeaa5, type: 3}
+    height: 1.25
+    yaw: 0
+  - id: fridge
+    model: {fileID: 2638269074362804144, guid: 0f9db4150e697204ea4c2e89a96dc29e, type: 3}
+    height: 2
+    yaw: 0
+  - id: cone
+    model: {fileID: 3707582216447689717, guid: 0bc0d2b67214d7e43908307c5ab10f36, type: 3}
+    height: 0.7
+    yaw: 0
+  - id: lance
+    model: {fileID: 3027390280662427783, guid: 66ec6000e4a266f4692e962ef38ef103, type: 3}
+    height: 0.3
+    yaw: 0
+  - id: stick_pointer
+    model: {fileID: 5310940691448169676, guid: adb06726e11d54e4f9b63fe1cabff401, type: 3}
+    height: 1.29
+    yaw: 0
+  - id: stick_grabber
+    model: {fileID: 6301554493887755087, guid: a10b931929d9e0140842c183af61230e, type: 3}
+    height: 1.21
+    yaw: 0
+  - id: stick_broom
+    model: {fileID: 7302793619518047417, guid: 582fa0635de5d8b499c44e0f9e53b591, type: 3}
+    height: 1.29
+    yaw: 0
+  - id: wetfloor
+    model: {fileID: 9050284938838242122, guid: ae734845755ad0c4eaacf20fb421f41c, type: 3}
+    height: 0.9
+    yaw: 90
+  - id: filing
+    model: {fileID: 7561233538274178692, guid: 4dceebe7c7c8d9842bdf5f9dfd6646f8, type: 3}
+    height: 1.4
+    yaw: 90
+  - id: whiteboard
+    model: {fileID: 488236429422848626, guid: 039d54ee384b3544bb2a11ae0d795ae7, type: 3}
+    height: 1.8
+    yaw: 0
+  - id: coffee
+    model: {fileID: 5395039312679155237, guid: 31f104f3354ca6a44bfb48d0708ccd2b, type: 3}
+    height: 1.5
+    yaw: 0
+  - id: couch
+    model: {fileID: 8606766901824655869, guid: bccf3191fbb81c64ca5ac4699288143a, type: 3}
+    height: 0.95
+    yaw: 90
+  - id: d_trash_small
+    model: {fileID: -293203802875518696, guid: cbb62a2b87b29cd45bd622fce0f15c4e, type: 3}
+    height: 0.45
+    yaw: 0
+  - id: d_trash_large
+    model: {fileID: -293203802875518696, guid: cbf4d1770e0be6b4a9038e20b0bf056b, type: 3}
+    height: 0.85
+    yaw: 0
+  - id: d_box_open
+    model: {fileID: 2107409826236812522, guid: c6f17a265781986409b9a984b89dfdce, type: 3}
+    height: 0.4
+    yaw: 0
+  - id: d_boxes
+    model: {fileID: -293203802875518696, guid: bee4cb157ad5a594dbc69c5bd7ff742b, type: 3}
+    height: 0.8
+    yaw: 0
+  - id: d_box_closed
+    model: {fileID: 2107409826236812522, guid: d2ba3e0b82a175e4baf769152a2a17d4, type: 3}
+    height: 0.4
+    yaw: 0
+  - id: d_bookcase
+    model: {fileID: -293203802875518696, guid: 4e2670f0abea61748910686ecdbbbfc5, type: 3}
+    height: 2
+    yaw: 0
+  - id: d_lamp
+    model: {fileID: -293203802875518696, guid: 6bc2f5a1e37e1884d9b6aed7110239fc, type: 3}
+    height: 0.45
+    yaw: 0
+  - id: d_laptop
+    model: {fileID: 2107409826236812522, guid: 0148f85771edd964183dbf63fa2be461, type: 3}
+    height: 0.22
+    yaw: 180
+  - id: d_screen
+    model: {fileID: 2107409826236812522, guid: 7c9ea7ac845b2f74faec3062d436a419, type: 3}
+    height: 0.42
+    yaw: 180
+  - id: d_monitor
+    model: {fileID: -293203802875518696, guid: 006ea2d642361bb418acc4647648313f, type: 3}
+    height: 0.42
+    yaw: 0
+  - id: d_bottle
+    model: {fileID: -293203802875518696, guid: 90746ed507b1d1f49b8a06167fd31e3f, type: 3}
+    height: 0.28
+    yaw: 0
+  - id: d_papers
+    model: {fileID: -293203802875518696, guid: a0a246d5e7d6f274ea707bc4fb188ed0, type: 3}
+    height: 0.04
+    yaw: 0
+  - id: d_trashbags
+    model: {fileID: -293203802875518696, guid: a706ae5ac62ed3d4e8d98503bcb2525c, type: 3}
+    height: 0.6
+    yaw: 0
+  - id: d_coatrack
+    model: {fileID: 2107409826236812522, guid: c91f961024c09da438f26a48de1fbbbc, type: 3}
+    height: 1.75
+    yaw: 0
+  - id: d_officechair
+    model: {fileID: -293203802875518696, guid: ae06d6d1fd184a44cbabfb23a1796ad2, type: 3}
+    height: 1
+    yaw: 0
+  - id: d_plant_tall
+    model: {fileID: -293203802875518696, guid: 0e467f7868650244cb3c0b27ae382ff2, type: 3}
+    height: 1.5
+    yaw: 0
+  - id: d_plant_small
+    model: {fileID: 2107409826236812522, guid: 6a14a7f563d278e44933803f0766a541, type: 3}
+    height: 0.6
+    yaw: 0
+  - id: d_printer
+    model: {fileID: -293203802875518696, guid: f486171cfc5b65442991a182a4f7bf72, type: 3}
+    height: 0.3
+    yaw: 0
+  - id: d_rug
+    model: {fileID: 2107409826236812522, guid: 68149d3653dc86941998248cc43faf72, type: 3}
+    height: 0.02
+    yaw: 0
+  - id: d_painting
+    model: {fileID: -293203802875518696, guid: 31c324439f59ad24db249375811ce30d, type: 3}
+    height: 0.03
+    yaw: 0
+  - id: d_mug
+    model: {fileID: -5388892356792933280, guid: f485e2abbcb67404abe0a4d858456833, type: 3}
+    height: 0.1
+    yaw: 0
+  - id: d_armchair
+    model: {fileID: -293203802875518696, guid: eeebddcdcf7291f4398b0e15abed46e5, type: 3}
+    height: 0.9
+    yaw: 0
+  - id: hero_gary
+    model: {fileID: 8253117349355205097, guid: 815e7700a98cdda40a27351119388a4c, type: 3}
+    height: 3.7
+    yaw: 90
+  - id: hero_dj_booth
+    model: {fileID: 3674844221107990855, guid: 764e6cec8efd52e4eaee1aafccaefa72, type: 3}
+    height: 1.35
+    yaw: 90
+  - id: hero_satellite
+    model: {fileID: 1756211787271794007, guid: 0c6fba871b161a649b8e8b9d940a798c, type: 3}
+    height: 3.2
+    yaw: 90
+  - id: hero_pizza_slice
+    model: {fileID: 2077344677364151320, guid: 4bf5ace16d08878498e7cadc6c2c0995, type: 3}
+    height: 6
+    yaw: 90
+  - id: hero_mascot
+    model: {fileID: 3519014131562206289, guid: 1bebba3186352d14692a02485ff5d93f, type: 3}
+    height: 2.05
+    yaw: 90
+  - id: hero_extinguisher
+    model: {fileID: 2905089516641810849, guid: 724c1744046e5594a97c75d686af8ff1, type: 3}
+    height: 0.7
+    yaw: 90
+  - id: stick_paddle
+    model: {fileID: 7117863706109622089, guid: 59ed4c8eb87ec8940976749f75523999, type: 3}
+    height: 1.3
+    yaw: 0
+  - id: stick_noodle
+    model: {fileID: 2932058592179922163, guid: c1fd8427d8e1ba94797675cd2db931e2, type: 3}
+    height: 1.3
+    yaw: 0
+  - id: stick_blower
+    model: {fileID: 4288938284654585021, guid: 047fad1319d76154e9621450b06c1285, type: 3}
+    height: 1.3
+    yaw: 0
+  - id: hero_forklift
+    model: {fileID: 1067964153038512028, guid: 0405c1d604e3ce140bd1b68c52c6764b, type: 3}
+    height: 2.1
+    yaw: 90
+  - id: hero_conveyor
+    model: {fileID: 922128102932647657, guid: 3923d2e3124db1f4eaac91b96574278b, type: 3}
+    height: 0.9
+    yaw: 90
+  - id: hero_mailcart
+    model: {fileID: 1416505837539207077, guid: 7fe229b2a411c59428a0be0acc0b07e6, type: 3}
+    height: 1.1
+    yaw: 90
+  - id: hero_sorting_desk
+    model: {fileID: 8162150246396542252, guid: 51e02c693bfa06e46b29100fd0467a67, type: 3}
+    height: 1.05
+    yaw: 90
+  - id: hero_tube_station
+    model: {fileID: 3146956941473389945, guid: 9b2964452d7b1324a9c72a3e53523806, type: 3}
+    height: 2.3
+    yaw: 90
+  - id: hero_pallet_rack
+    model: {fileID: 6533759368643620451, guid: 35e27df11200ae743a1460a00543f6ce, type: 3}
+    height: 2.6
+    yaw: 90
+  - id: hero_pallet_ramp
+    model: {fileID: 1827812440176988651, guid: 2d8af4d66d8bace4d9190aa80ba649f9, type: 3}
+    height: 0.55
+    yaw: 90
+  - id: hero_crate
+    model: {fileID: 2428020764017216036, guid: 98ceb0a59aa435742ae435d1e3d3e5a1, type: 3}
+    height: 1
+    yaw: 90
+  baseMaterial: {fileID: 2100000, guid: b80be56af54fe0f4f8a4cd3e0f329ba0, type: 2}
+  particleMaterial: {fileID: 2100000, guid: d9162b2b43cd4a54cae2fe1d9137ef15, type: 2}
+  unlitMaterial: {fileID: 2100000, guid: 183446f00521161488433cf61e28dfe7, type: 2}
+  audio:
+  - id: giggle
+    clip: {fileID: 8300000, guid: 0ca6da09a74908e4bbcfbacd83d00ec7, type: 3}
+  - id: fart
+    clip: {fileID: 8300000, guid: 546347903a2c2424585c9808cf354d0e, type: 3}
+  - id: roll
+    clip: {fileID: 8300000, guid: 1f4d733a0c522ae49a545a9c328284af, type: 3}
+  - id: screech
+    clip: {fileID: 8300000, guid: 69d3c1280e2ae384094fff999056fac5, type: 3}
+  - id: wallhit
+    clip: {fileID: 8300000, guid: 64ec2192ee52e414399666bd31188b76, type: 3}

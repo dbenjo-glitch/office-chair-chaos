@@ -1,7 +1,7 @@
 # Office Chair Chaos - Greenlight Pitch: Speaker Notes
 
 **Teletubbies** (David Benjo, Luc Fourie). ASU AME 294 "Games and AI", Capstone Greenlight Pitch.
-5:00 hard stop. Paced at about 150 words per minute.
+5:30 hard stop. Paced at about 150 words per minute.
 
 | # | Section | Time | Speaker | Target | Words |
 |---|---------|------|---------|--------|-------|
@@ -10,11 +10,10 @@
 | 3 | ONE VISUAL | 1:30-2:00 | Luc | 0:30 | ~75 |
 | 4 | PIPELINE | 2:00-3:00 | David | 1:00 | ~150 |
 | 5 | THE PROOF | 3:00-4:30 | David | 1:30 | ~220 |
-| 6 | THE ASK | 4:30-5:00 | Luc (+ David) | 0:30 | ~70 |
-| 7 | SINCE ROUND 1 | after slide 6 | David | 0:30 | ~70 |
+| 6 | SINCE ROUND 1 | 4:30-5:00 | David | 0:30 | ~70 |
+| 7 | THE ASK | 5:00-5:30 | Luc (+ David) | 0:30 | ~70 |
 
-David: 3:30 (about 520 words). Luc: 1:30 (about 220 words).
-Slide 7 (what is new since round 1) comes after slide 6. David presents it (0:30, about 70 words).
+David: 4:00 (about 590 words). Luc: 1:30 (about 220 words).
 Read the script word for word. If you are running long, skip the lines marked *(optional)*.
 
 ---
@@ -98,11 +97,26 @@ Read the script word for word. If you are running long, skip the lines marked *(
 >
 > Our top risk: when we shrink the AI-made assets for the Play Store, they could turn buggy or ugly. So we test on real devices early, budget triangles and textures per asset, keep the high-res sources, and swap anything that breaks for a cleaner re-generation or a free community model.
 
-*[Click to slide 6, hand to Luc]*
+*[Click to slide 6]*
 
 ---
 
-## Slide 6 - THE ASK (4:30-5:00)
+## Slide 6 - SINCE ROUND 1 (4:30-5:00)
+**Speaker: David Benjo. Target 0:30 (~70 words).**
+
+> Here's what's new since round one. First, we polished the game: a new menu flow, a Learn to Play training mode, control presets and a new results screen, plus a bug-fix pass.
+>
+> Second, wheels no longer sink or fade into the floor. We tracked that down and fixed it at the root cause.
+>
+> Third, five new race tracks, so six in total.
+>
+> And fourth, a new item, the Forgotten Leftovers. Grab them from the office fridge for a gas-powered boost.
+
+*[Click to slide 7, hand to Luc]*
+
+---
+
+## Slide 7 - THE ASK (5:00-5:30)
 **Speaker: Luc Fourie leads (David adds one line). Target 0:30 (~70 words).**
 
 > **Luc:** So that's Office Chair Chaos. We think the concept sells itself: people see someone jousting on an office chair and they want to try it. The game is built, it's playable, and phones are next.
@@ -113,17 +127,4 @@ Read the script word for word. If you are running long, skip the lines marked *(
 >
 > **David:** And if not yet, we'd love to know what would get it there. Thank you.
 
-*[Stop. Hard stop at 5:00.]*
-
----
-
-## Slide 7 - SINCE ROUND 1
-**Speaker: David Benjo. Target 0:30 (~70 words).**
-
-> Here's what's new since round one. First, we polished the game: a new menu flow, a Learn to Play training mode, control presets and a new results screen, plus a bug-fix pass.
->
-> Second, wheels no longer sink or fade into the floor. We tracked that down and fixed it at the root cause.
->
-> Third, five new race tracks, so six in total.
->
-> And fourth, a new item, the Forgotten Leftovers. Grab them from the office fridge for a gas-powered boost.
+*[Stop. Hard stop at 5:30.]*

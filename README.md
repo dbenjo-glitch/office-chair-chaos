@@ -8,8 +8,8 @@
 | **Members** | David Benjo, Luc Fourie |
 | **Game** | Office Chair Chaos |
 | **Play in a browser** | **https://play.unity.com/en/games/00b46960-0535-4b1e-8c80-8c7c4f690df7/webgl** (desktop or phone, landscape) |
-| **Trailer** | [`trailer/`](trailer/) |
-| **Scope and cuts** | [`PLAN.md`](PLAN.md) |
+| **Trailer** | [`trailer/office_chair_chaos_trailer.mp4`](trailer/office_chair_chaos_trailer.mp4) (54 s, real gameplay) |
+| **What we added, and why** | [`PLAN.md`](PLAN.md) |
 | **Design** | [`GDD.md`](GDD.md), [`DESIGN_DECISIONS.md`](DESIGN_DECISIONS.md) |
 | **Prompt archive** | [`PROMPT_LOG.md`](PROMPT_LOG.md) |
 | **Pitch (round 1)** | [`pitch/`](pitch/) (deck PDF and PPTX, speaker notes, poster) |

@@ -11,7 +11,8 @@
 | **Trailer** | [`trailer/office_chair_chaos_trailer.mp4`](trailer/office_chair_chaos_trailer.mp4) (48 s, real gameplay) |
 | **What we changed, and why** | [`PLAN.md`](PLAN.md) |
 | **Design** | [`GDD.md`](GDD.md), [`DESIGN_DECISIONS.md`](DESIGN_DECISIONS.md) |
-| **Prompt archive** | [`PROMPT_LOG.md`](PROMPT_LOG.md) |
+| **Write-up (Dec 9)** | [`REPORT.md`](REPORT.md): Part 1 Game Design Document (the shipped game), Part 2 Human Reflections |
+| **Prompt archive** | [`PROMPT_LOG.md`](PROMPT_LOG.md) (every prompt P00 to P84, with full long prompts in [`docs/prompt-archive/`](docs/prompt-archive/)) |
 | **Pitch (round 1)** | [`pitch/`](pitch/) (deck PDF and PPTX, speaker notes, poster) |
 
 A mobile physics comedy game: race, joust and play hot potato on office chairs. You paddle the chair along with a push stick, fight the wobble, and fall out spectacularly.
@@ -80,7 +81,7 @@ Also included:
 - Wipeout quips, camera shake and phone vibration when you're thrown out of your chair. The "ram rule" means a much faster chair hitting you hard can throw you out; bracing helps.
 - **Push sticks:** every rider paddles off the floor with a stick, like a gondola pole, so you can see the effort behind each push. Ms. Chalk has a pointer hand on a black rod, Sir Roundtable a jousting lance, Big Dave an extendable reacher-grabber, and everyone else a broom-handle pole. More ideas are in `docs/IDEAS.md`.
 - **Race power-ups** in cardboard boxes (hold one at a time):
-  - **paper stack:** dropped behind you, it lasts the whole race, and anyone who rides over it fast slips off;
+  - **paper stack:** dropped behind you, it stays for 25 s (at most 4 on the track), and anyone who rides over it fast slips off;
   - **pen:** thrown forward, it homes in on the rider ahead for 5 s, and a hit knocks them off;
   - **protein bar:** a 2 s speed boost.
 - A procedural chiptune music loop and synthesized sound effects (placeholders, replaceable without code).

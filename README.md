@@ -6,6 +6,7 @@
 |---|---|
 | **Studio** | Teletubbies |
 | **Members** | David Benjo, Luc Fourie |
+| **Credit** | Split 50/50 between David Benjo and Luc Fourie (team decision, Dec 9) |
 | **Game** | Office Chair Chaos |
 | **Play in a browser** | **https://play.unity.com/en/games/00b46960-0535-4b1e-8c80-8c7c4f690df7/webgl** (desktop or phone, landscape) |
 | **Trailer** | [`trailer/office_chair_chaos_trailer.mp4`](trailer/office_chair_chaos_trailer.mp4) (48 s, real gameplay) |
@@ -133,6 +134,7 @@ Characters, wheels and push sticks are cosmetic only. Chairs carry all the handl
 
 - **3D models:** 4 chairs, 7 characters and 10 props (desk, water cooler, plant, vending machine, copier, fridge, traffic cone, wet-floor sign, padded jousting lance) were generated in Tripo for this project, then simplified for mobile. The raw files are about 2M triangles with 4K textures. The mesh chair used Tripo Retopology (10k triangles); the rest were simplified in-editor with Unity's built-in `MeshLodUtility` to 3-14k triangles with 512-1024 px textures. See `Editor/TripoOptimizer.cs`. Raw GLBs are not in the project.
 - **Push sticks:** 3 more Tripo models (`stick_pointer`, `stick_grabber`, `stick_broom`, about 5k triangles each), plus the reused lance for the knight. In every stick mesh the floor tip sits at the local origin and the shaft runs up +Y. `StickLineup.Show()` in Play mode lines them all up.
+- **Teammate assets:** Luc Fourie sent the 3 pusher models, 4 sound effects, the 8 Mail Room and Warehouse models, and the Forgotten Leftovers model and sound. See `ASSET_CREDITS.md`.
 - **Power-ups:** the item boxes and paper stacks reuse the CC0 `d_box_closed` and `d_papers` decor, and the pen and protein bar are built from primitives.
 - Tripo exports face different directions, so each chair and character asset has a `visualYaw` / `modelYaw` that was set by eye from a lineup (`Lineup.Show()` in Play mode).
 - **Missing models fall back** to code-built placeholder shapes automatically, so nothing breaks if a prefab is removed.

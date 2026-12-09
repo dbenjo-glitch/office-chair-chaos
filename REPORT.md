@@ -1,14 +1,15 @@
 # Office Chair Chaos: Capstone Write-up
 
 **Studio:** Teletubbies (David Benjo, Luc Fourie)
+**Credit:** split 50/50 between David Benjo and Luc Fourie for all work on the project (team decision, Dec 9)
 **Course:** AME 294 "Games and AI", Capstone
 **Repo:** [dbenjo-glitch/office-chair-chaos](https://github.com/dbenjo-glitch/office-chair-chaos)
 **Last live build:** b7199157, published Nov 29 on the Unity Play link ([QA_OVERHAUL_REPORT.md](RaceMapDevelopment/QA_OVERHAUL_REPORT.md))
 
 Companion files:
-- [PROMPT_LOG.md](PROMPT_LOG.md): every prompt, with IDs P00 to P84. Prompt IDs in this report point there.
+- [PROMPT_LOG.md](PROMPT_LOG.md): every prompt, with IDs P00 to P84 (plus P35b, P39b and P63b, long briefs pasted while Claude was working). Prompt IDs in this report point there.
 - [PLAN.md](PLAN.md): the sprint plan, what shipped, what was cut and why.
-- [docs/prompt-archive/](docs/prompt-archive/): full text of the long pasted prompts (P08, P24, P29, P34, P36, P46, P52, P63, P66).
+- [docs/prompt-archive/](docs/prompt-archive/): full text of the long pasted prompts (P08, P24, P29, P34, P35b, P36, P39b, P46, P52, P63, P63b, P66).
 - [RaceMapDevelopment/](RaceMapDevelopment/) and [RaceMapDevelopment/evidence/](RaceMapDevelopment/evidence/): test reports, bot-run logs and screenshots.
 
 ---
@@ -410,8 +411,8 @@ See the price table in section 9.2. They are cosmetic only.
 - **Optimizing:** raw Tripo files were about 2 million triangles with 4K textures. `Editor/TripoOptimizer.cs` reduces them to a budget per asset type: riders 40k triangles and chairs 30k, both with 2048 px textures; wheels 4k; hero props 1.5k to 16k, with 512 to 1024 px textures. The rider budget was raised on Nov 5 after the 14k riders looked "lumpy/faceted" (code comment; [P28](PROMPT_LOG.md#p28)).
 - **Replacements (Nov 10):** Luc's email said some props looked generated. The Tripo desk and whiteboard were rebuilt from primitives. The H01 chair texture was smoothed and the holes in its backrest filled.
 - **Supplied models:**
-  - Nov 22: 8 GLBs from a zip David supplied (mail cart, tube stations, conveyors, rack frames, forklift, crates, sorting desks, pallet ramps), placed in the Mail Room and Warehouse. Who generated them is not recorded.
-  - The Forgotten Leftovers model, a GLB David supplied (17,924 triangles, cut to LODs of 2,626 and 512). Its maker is not recorded.
+  - Nov 22: Luc's 8 Tripo models, emailed Nov 18 (mail cart, tube stations, conveyors, rack frames, forklift, crates, sorting desks, pallet ramps), placed in the Mail Room and Warehouse ([P64](PROMPT_LOG.md#p64)).
+  - The Forgotten Leftovers model, a GLB Luc sent with his P63 brief (17,924 triangles, cut to LODs of 2,626 and 512).
   - Luc's 3 pusher models (section 11.4).
 - **CC0 community decor:** 22 Kenney, Quaternius and CreativeTrio models from Poly Pizza ([ASSET_CREDITS.md](ASSET_CREDITS.md)). The rule was "use CC0 community models first and save Tripo credits for hero assets." Item boxes and paper stacks reuse this decor. The pen and protein bar are built from primitives.
 - **Procedural art:**
@@ -432,7 +433,7 @@ See the price table in section 9.2. They are cosmetic only.
   - `wallhit`: wall hits above 1.6 m/s, 0.7 s cooldown;
   - `roll`: a loop per chair that follows speed;
   - `screech`: hard slides, wipeouts and rams.
-- **Leftovers clip:** `fart_boost.mp3` (10 s), supplied with the P63 brief.
+- **Leftovers clip:** `fart_boost.mp3` (10 s), sent by Luc with his P63 brief.
 - **Haptics** (`Core/Haptics.cs`): TIPPING!, item use, wipeouts and push ticks. They respect the Vibration setting. iOS Safari ignores web vibration.
 - **Tried and dropped:** ElevenLabs. "ElevenLabs didn't work because I couldn't get a downloadable file out of it" (Claude, P02).
 - **Not done:** no human listened to and tuned the mix. Volumes were "set by numbers, not by ear" (`LUC_FEEDBACK_REPORT.md`).
@@ -499,11 +500,11 @@ Two changes came before the pitch, so they are not in the table. The studio name
 | Rider seating | "Seated poses need polish" | Repair passes: wider chairs, backrests, stick in hand, knees, menu warping | David kept seeing riders through chairs in play | P29 to P33, P35 to P37 |
 | Wheels in the floor | Not in the pitch | Fixed Nov 8, root-caused Nov 29 (worst depth 4.0 cm to 0.3 cm) | Wheels "clip through or sink below the floor"; marked "Highest Priority" | P34, P66 |
 | Tracks | 1 track; extra maps in "cut first" | 6 tracks | `PLAN.md`: "One track got repetitive fast" | P39 to P43, P52 to P62 |
-| Hot Desking, Last Slice, Afterparty | Not built | Built Nov 9 after research on 20 games and 60 tracks and a ranking of 14 map ideas; dressed with Tripo landmarks | `RaceMapDevelopment/FINAL_REPORT.md` | P39 (the original brief text is not in the prompt archive), P40, P43 |
+| Hot Desking, Last Slice, Afterparty | Not built | Built Nov 9 after research on 20 games and 60 tracks and a ranking of 14 map ideas; dressed with Tripo landmarks | `RaceMapDevelopment/FINAL_REPORT.md` | P39, P39b, P40, P43 |
 | Mail Room, Warehouse, retrofits | Not built | Built Nov 18 on an "organic track" idea; Overtime Circuit and Hot Desking reworked | P52: the environment itself should "dictate the race path". P52 opens "Here is a structured prompt ready to paste into Claude", so it was drafted in another AI chat | P52, P55, P60, P61 |
-| Forgotten Leftovers | Not planned | 10 s gas boost and lunchbox pickups (Nov 22) | David's P63 brief, with the model and sound attached | P63, P64 |
+| Forgotten Leftovers | Not planned | 10 s gas boost and lunchbox pickups (Nov 22) | Luc's P63 brief, with his model and sound attached | P63, P64 |
 | Luc's feedback | Not in the pitch | Nov 10: generated-looking props replaced, 4 sounds, music speed-up, pushers. Nov 12: pushers visible in races, music ×1.2 ramp, map variety | Luc's email and playtest. His map concept image and per-map music never arrived | P44, P46, P48 |
-| Tutorial and UX | A basic Training mode (push, steer, brake, lean, wipe out, recover) | Learn to Play in 7 steps, QUICK RACE-first menu, setup previews, control presets, hold-to-reset, next-turn cue, new results screen (Nov 22) | `PLAN.md`: "New players didn't know how to push or steer" | Built in the P64 turn; the UX brief text is not in the prompt archive |
+| Tutorial and UX | A basic Training mode (push, steer, brake, lean, wipe out, recover) | Learn to Play in 7 steps, QUICK RACE-first menu, setup previews, control presets, hold-to-reset, next-turn cue, new results screen (Nov 22) | `PLAN.md`: "New players didn't know how to push or steer" | Luc's UX brief, P63b (built in the P64 turn) |
 | QA overhaul | n/a | Wheels, camera clipping, race-position bugs, landing ejects, and 22 bugs from two multi-agent reviews (Nov 29, `UNITY_IMPLEMENTATION_LOG.md`) | `PLAN.md`: "small visual bugs made the game look broken at a glance" | P66, P67 |
 | Platform | Native Android and iOS | Web build on Unity Play | Build modules need an admin install; iOS needs a Mac | none |
 | Expansion roster | More riders, chairs and wheels listed | Dropped | Each Tripo model needs optimizing, fitting and seat checks (`PLAN.md`) | none |
@@ -535,7 +536,7 @@ The prompt log covers both sprints:
 | Showcase and submission | Dec 2 | [P69](PROMPT_LOG.md#p69) to [P83](PROMPT_LOG.md#p83) |
 | Write-up | Dec 9 | [P84](PROMPT_LOG.md#p84) |
 
-One caution: the prompt log holds only prompts that David typed into Claude Code. Luc's documented input came through his email feedback and his playtest of the live link.
+One note on the record: David typed or pasted every prompt into Claude Code. Luc's input reached Claude through David: his feedback emails and playtest of the live link, two long briefs he wrote ([P63](PROMPT_LOG.md#p63), [P63b](PROMPT_LOG.md#p63b)), and the models and sounds he sent. The team splits credit for all of it 50/50.
 
 ## In our words
 
@@ -553,9 +554,10 @@ The idea and the plan came from people before the AI wrote any code.
   - a race should end at the win, plus three power-ups ([P08](PROMPT_LOG.md#p08));
   - a Jackbox-style party mode instead of online play ([P24](PROMPT_LOG.md#p24));
   - push sticks so the effort shows, with a stick per character: a pointer hand for the teacher, a Clash Royale prince-style lance for the knight, a reacher-grabber for Big Dave ([P24](PROMPT_LOG.md#p24), logged in `docs/IDEAS.md`);
-  - Afterparty in Orbit, named by the owner (`RaceMapDevelopment/MAP_RANKINGS.md`);
+  - Afterparty in Orbit, the dragon-and-elevator-to-space party map from the P39b brief ([P39b](PROMPT_LOG.md#p39b), `RaceMapDevelopment/MAP_RANKINGS.md`);
   - "organic" tracks, where the environment sets the route ([P52](PROMPT_LOG.md#p52));
-  - the Forgotten Leftovers item, with the model and sound attached ([P63](PROMPT_LOG.md#p63)).
+  - Luc's Forgotten Leftovers item: he wrote the brief and sent the model and sound ([P63](PROMPT_LOG.md#p63));
+  - Luc's UI and controls brief: Quick Race first, a simpler race setup, two-thumb presets and a better first minute, while keeping "controllable chaos" ([P63b](PROMPT_LOG.md#p63b)).
 - **Luc's input.** His Nov 9 email brought 3 pusher models, 4 sound effects, and notes that some props looked generated. It asked for faster music on the protein bar and mentioned a new map idea and per-map music. After playing the public link, he reported the missing pushers and music, and the Nov 12 brief also passed on his request for more map variety ([P44](PROMPT_LOG.md#p44), [P46](PROMPT_LOG.md#p46), `ASSET_CREDITS.md`).
 - **Prompt rules.** The long repair prompts set rules before the work began:
   - "Do not fix character problems by simply hiding body parts" ([P29](PROMPT_LOG.md#p29));
@@ -568,7 +570,7 @@ Claude Code (Claude Opus) did the building. It used Unity MCP to drive the edito
 
 - **Code and engine work.** All the C# was written by Claude. It compiled, played and tested inside the open Unity editor ([P00](PROMPT_LOG.md#p00), [P58](PROMPT_LOG.md#p58)). The first overnight build had 3 modes, maps from code and chair physics ([P00](PROMPT_LOG.md#p00)).
 - **Parallel agents.** Claude split work across subagents: a "director" and "manager", builders, and reviewers ([P04](PROMPT_LOG.md#p04), [P24](PROMPT_LOG.md#p24), [P29](PROMPT_LOG.md#p29)). Only one Unity editor exists, so agents wrote code in separate files while the main session drove Unity ([P04](PROMPT_LOG.md#p04)).
-- **3D models.** Claude generated the riders, chairs, wheels, push sticks and hero props in Tripo and shrank them with `TripoOptimizer` ([P00](PROMPT_LOG.md#p00), [P03](PROMPT_LOG.md#p03), [P24](PROMPT_LOG.md#p24), [P41](PROMPT_LOG.md#p41)). It fetched CC0 decor from Poly Pizza ([P03](PROMPT_LOG.md#p03)) and rigged the riders at runtime ([P29](PROMPT_LOG.md#p29)).
+- **3D models.** Claude generated the riders, chairs, wheels, push sticks and the Nov 9 map landmarks in Tripo (the pusher skins, the Mail Room and Warehouse models and the Leftovers model came from Luc) and shrank them with `TripoOptimizer` ([P00](PROMPT_LOG.md#p00), [P03](PROMPT_LOG.md#p03), [P24](PROMPT_LOG.md#p24), [P41](PROMPT_LOG.md#p41)). It fetched CC0 decor from Poly Pizza ([P03](PROMPT_LOG.md#p03)) and rigged the riders at runtime ([P29](PROMPT_LOG.md#p29)).
 - **Maps.** It researched 20 games and 60 tracks, ranked 14 ideas and built three tracks in one session ([P39](PROMPT_LOG.md#p39), `RaceMapDevelopment/FINAL_REPORT.md`). It later built the Mail Room and the Warehouse ([P55](PROMPT_LOG.md#p55) to [P62](PROMPT_LOG.md#p62)).
 - **Sound.** It synthesized all SFX and the music in code, and wired Luc's clips with rules and cooldowns ([P44](PROMPT_LOG.md#p44), [P48](PROMPT_LOG.md#p48)).
 - **Testing.** It ran bot regression suites at 4x speed, validation suites (554 passing at [P29](PROMPT_LOG.md#p29), 602 at [P41](PROMPT_LOG.md#p41)), simulated-touch tests (24/24 at [P64](PROMPT_LOG.md#p64)) and headless-browser smoke tests of the web build. It used multi-agent code reviews with "skeptic" checks ([P64](PROMPT_LOG.md#p64), [P66](PROMPT_LOG.md#p66)).
@@ -602,7 +604,7 @@ Every build went back to a human, who decided what was still wrong and what stay
 | Craft | Tools | Why | Tried or dropped |
 |---|---|---|---|
 | Game design | ChatGPT (design doc and the step-by-step build prompt) | David: "i started with chatgpt, from their i created a big step by step prompt..." ([P08](PROMPT_LOG.md#p08)) | — |
-| Long prompts | Pasted long-form prompts ([P29](PROMPT_LOG.md#p29), [P34](PROMPT_LOG.md#p34), [P36](PROMPT_LOG.md#p36), [P46](PROMPT_LOG.md#p46), [P63](PROMPT_LOG.md#p63), [P66](PROMPT_LOG.md#p66)) | Detailed rules and priorities. [P52](PROMPT_LOG.md#p52) opens "Here is a structured prompt ready to paste into Claude", so it was drafted in another AI chat | — |
+| Long prompts | Pasted long-form prompts, two of them (P63 and P63b) written by Luc ([P63b](PROMPT_LOG.md#p63b), [P35b](PROMPT_LOG.md#p35b), [P39b](PROMPT_LOG.md#p39b), [P29](PROMPT_LOG.md#p29), [P34](PROMPT_LOG.md#p34), [P36](PROMPT_LOG.md#p36), [P46](PROMPT_LOG.md#p46), [P63](PROMPT_LOG.md#p63), [P66](PROMPT_LOG.md#p66)) | Detailed rules and priorities. [P52](PROMPT_LOG.md#p52) opens "Here is a structured prompt ready to paste into Claude", so it was drafted in another AI chat | — |
 | Engine | Unity 6, URP | "one project exports to Android, iPhone and the web, and Claude can drive it directly" (speaker notes, slide 4) | Native Android and iOS builds dropped: admin install and a Mac needed |
 | Code and editor | Claude Code (Claude Opus) with Unity MCP | Live control of the open editor. Set up in October on an earlier class project and reused ([P00](PROMPT_LOG.md#p00): "the same method you used to connect to the treamill project") | A community MCP bridge was considered in October; Unity's own MCP server was used instead. Unity AI generators needed a subscription and were never used. Cursor came up ([P57](PROMPT_LOG.md#p57)) but is not in the pipeline ([P58](PROMPT_LOG.md#p58)) |
 | Parallel work | Claude Code subagents | Faster; one Unity editor, so agents work on separate files ([P04](PROMPT_LOG.md#p04)) | — |
@@ -678,18 +680,18 @@ Every build went back to a human, who decided what was still wrong and what stay
 
 ## Who did what
 
-From [TEAM_POLICY.md](TEAM_POLICY.md) and the evidence above.
+**Credit is split 50/50.** The team decided (Dec 9) that David and Luc share credit equally for everything in this project. The table records who did each piece, as the sources show it, from [TEAM_POLICY.md](TEAM_POLICY.md) and the evidence above.
 
 | Member | Role (TEAM_POLICY) | Documented work |
 |---|---|---|
-| David Benjo | Game design and chat direction; AI pipeline (code through Claude Code and Unity MCP, 3D through Claude and Tripo); sound and music; video and trailer. Final say on game direction. | Typed every prompt in the log (P00 to P84). Played builds and reported problems. Made the design calls (party mode, push sticks, wider chairs, pusher skins, Leftovers, organic tracks). Supplied the Leftovers model and sound and a zip of 8 GLBs. Did all sign-ins and approved publishing and submission. |
-| Luc Fourie | Presentation and pitch; playtesting and feedback; marketing and store page. Final say on presentation and marketing. | Nov 9 email: 3 pusher models, 4 sound effects, notes on generated-looking props, a request for faster boost music, and a new map idea. Later feedback asked for more map variety ([P44](PROMPT_LOG.md#p44), [P46](PROMPT_LOG.md#p46), `LUC_FEEDBACK_REPORT.md`). Playtested the live link and reported the missing pushers and music ([P46](PROMPT_LOG.md#p46)). Assigned to present Studio, One Visual and lead The Ask (`pitch/speaker-notes.md`). |
+| David Benjo | Game design and chat direction; AI pipeline (code through Claude Code and Unity MCP, 3D through Claude and Tripo); sound and music; video and trailer. Final say on game direction. | Typed or pasted every prompt into Claude Code (P00 to P84), including Luc's two briefs. Played builds and reported problems. Made design calls (party mode, push sticks, wider chairs, pusher skins, organic tracks). Did all sign-ins and approved publishing and submission. |
+| Luc Fourie | Presentation and pitch; playtesting and feedback; marketing and store page. Final say on presentation and marketing. | Nov 9 email: 3 pusher models, 4 sound effects, notes on generated-looking props, a request for faster boost music, and a new map idea. Later feedback asked for more map variety ([P44](PROMPT_LOG.md#p44), [P46](PROMPT_LOG.md#p46), `LUC_FEEDBACK_REPORT.md`). Playtested the live link and reported the missing pushers and music ([P46](PROMPT_LOG.md#p46)). Sent the 8 Tripo models for the Mail Room and Warehouse (Nov 18, [P64](PROMPT_LOG.md#p64)). Wrote the UI and controls brief behind the Nov 22 UX pass (Nov 19, [P63b](PROMPT_LOG.md#p63b)). Wrote the Forgotten Leftovers brief and sent its model and sound (Nov 20, [P63](PROMPT_LOG.md#p63)). Suggested new names for the game (top pick "Chairborne"). Assigned to present Studio, One Visual and lead The Ask (`pitch/speaker-notes.md`). |
 
 ## David's reflection
 
 *Drafted from David's prompts for him to review and rewrite in his own words before submission.*
 
-I started with ChatGPT and turned that design doc into "a big step by step prompt" for Claude Code ([P08](PROMPT_LOG.md#p08)). After that, Claude wrote the code and made the models, and my job was to play each build and say what was wrong. Often Claude said something was fixed and I could still see it: "the charchters are droopy and back to being through the chairs" ([P08](PROMPT_LOG.md#p08)), "hes still not on the chair" ([P27](PROMPT_LOG.md#p27)), "the sticks are still goign throught the charachters hands" ([P35](PROMPT_LOG.md#p35)). So my prompts got stricter. In [P36](PROMPT_LOG.md#p36) I wrote "make varified visual comparisons your measure of success", and the wheel brief banned hiding the problem ([P66](PROMPT_LOG.md#p66)). I also made the design calls: a Jackbox-style party mode and push sticks so the effort shows ([P24](PROMPT_LOG.md#p24)), wider chairs instead of smaller riders ([P30](PROMPT_LOG.md#p30)), pusher skins from Luc's models ([P48](PROMPT_LOG.md#p48)), and the Leftovers item ([P63](PROMPT_LOG.md#p63)). I decided when to publish ("Not yet", then "ok publish it", [P42](PROMPT_LOG.md#p42), [P43](PROMPT_LOG.md#p43)) and checked the repo before submitting ([P74](PROMPT_LOG.md#p74)). As I wrote about the wheel slide: "as a human/ the developer i can tell" ([P77](PROMPT_LOG.md#p77)).
+I started with ChatGPT and turned that design doc into "a big step by step prompt" for Claude Code ([P08](PROMPT_LOG.md#p08)). After that, Claude wrote the code and made most of the models (Luc sent the rest), and my job was to play each build and say what was wrong. Often Claude said something was fixed and I could still see it: "the charchters are droopy and back to being through the chairs" ([P08](PROMPT_LOG.md#p08)), "hes still not on the chair" ([P27](PROMPT_LOG.md#p27)), "the sticks are still goign throught the charachters hands" ([P35](PROMPT_LOG.md#p35)). So my prompts got stricter. In [P36](PROMPT_LOG.md#p36) I wrote "make varified visual comparisons your measure of success", and the wheel brief banned hiding the problem ([P66](PROMPT_LOG.md#p66)). I also made the design calls: a Jackbox-style party mode and push sticks so the effort shows ([P24](PROMPT_LOG.md#p24)), wider chairs instead of smaller riders ([P30](PROMPT_LOG.md#p30)), and pusher skins from Luc's models ([P48](PROMPT_LOG.md#p48)). I decided when to publish ("Not yet", then "ok publish it", [P42](PROMPT_LOG.md#p42), [P43](PROMPT_LOG.md#p43)) and checked the repo before submitting ([P74](PROMPT_LOG.md#p74)). As I wrote about the wheel slide: "as a human/ the developer i can tell" ([P77](PROMPT_LOG.md#p77)).
 
 ## Luc's reflection
 

@@ -2,6 +2,9 @@
 
 **Members:** David Benjo, Luc Fourie.
 
+## Credit
+Credit for all work on Office Chair Chaos is split 50/50 between David and Luc (agreed Dec 9, 2026). Channel ownership below says who leads each area, not who gets the credit.
+
 ## Who owns which channel
 | Channel | Owner |
 |---|---|

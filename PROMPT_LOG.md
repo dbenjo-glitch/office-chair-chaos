@@ -5,9 +5,10 @@
 This is the prompt archive for Office Chair Chaos. It records the AI prompts we used to design, build, test, pitch and ship the game, from the first ChatGPT design session on Nov 3, 2026 to the Capstone Write-up on Dec 9, 2026.
 
 - **Tools.** ChatGPT for the first design doc. Then Claude Code running Claude Opus, with the Unity MCP bridge (to drive the Unity editor), Tripo AI in Claude's browser (3D models), Chrome and Claude's in-app browser (Google Slides, Canvas, GitHub, Gmail), and Unity Play for the public web build.
-- **Who.** Every Claude Code prompt in this log was typed or pasted by David Benjo. Luc's part is described in [Luc's contributions](#lucs-contributions).
-- **IDs.** `P##` is the Nth prompt typed into Claude Code for this project, from P00 (Nov 3) to P84 (Dec 9). Short follow-ups ("continue", "Signed in") are folded into the entry they belong to. The [Full prompt index](#appendix-full-prompt-index) lists every ID.
-- **Long prompts.** The full text of the long pasted prompts is in [`docs/prompt-archive/`](docs/prompt-archive/) (P08, P24, P29, P34, P36, P46, P52, P63, P66). Entries below quote the key lines.
+- **Credit.** The team splits credit for everything in this log 50/50 between David Benjo and Luc Fourie (team decision, Dec 9). The **Who** line in each entry records who wrote the prompt text, as the sources show it.
+- **Who.** David typed or pasted every prompt into Claude Code. Two of the long prompts were written by Luc and emailed to David, who pasted them in: the Forgotten Leftovers brief ([P63](#p63)) and the UI and controls brief ([P63b](#p63b)). Luc also sent the model and sound for P63 and the eight Tripo models placed in P64. See [Luc's contributions](#lucs-contributions).
+- **IDs.** `P##` is the Nth prompt typed into Claude Code for this project, from P00 (Nov 3) to P84 (Dec 9). Short follow-ups ("continue", "Signed in") are folded into the entry they belong to. Messages sent while Claude was still working are listed in [Messages sent while Claude was working](#messages-sent-while-claude-was-working); the three long ones get their own IDs with a letter (P35b, P39b, P63b), so the other IDs stay the same. The [Full prompt index](#appendix-full-prompt-index) lists every ID.
+- **Long prompts.** The full text of the long pasted prompts is in [`docs/prompt-archive/`](docs/prompt-archive/) (P08, P24, P29, P34, P35b, P36, P39b, P46, P52, P63, P63b, P66). Entries below quote the key lines.
 - **How this log was made.** The entries were compiled on Dec 9 from the Claude Code session transcripts, not from memory. It replaces the short Nov 5 log, which paraphrased prompts and had some details wrong (noted in the entries).
 - **Conventions.** Times are Arizona time. Quotes are verbatim, with typos kept. Square brackets mark redactions (links, emails, file paths).
 
@@ -60,7 +61,7 @@ Why it worked: Claude measured before fixing. It found the physics contact was a
 ### Other bad-versus-better pairs
 - **[P82 then P83](#p82):** "email the slide show to my self" was ambiguous, so it went to the wrong account and missed Luc. Naming the sender and both recipients got the email to Luc on the next try (only the subject line had to be retyped).
 - **[P52](#p52) then [P54/P55](#p54):** P52 asked for a "Design Breakdown", so only a document came back. "did you implement the update?" then "Yes, start building" got the maps built.
-- **An unarchived request, then [P73](#p73):** Claude's P72 reply says PLAN.md was rewritten to "what we added and why" "as you asked", but that request is not among the extracted prompts. "/what we changed and why" (P73) brought back the cuts the assignment asks for.
+- **A mid-turn request, then [P73](#p73):** at 2:56 PM on Dec 2, while Claude was working, David wrote "for this part, instead of putting what we cut and why, mention what we added and why ...", and PLAN.md was rewritten to "what we added and why". "/what we changed and why" (P73) brought back the cuts the assignment asks for.
 
 ---
 
@@ -341,6 +342,7 @@ You can see that loop in this log:
 - **Wanted:** Sticks that do not pass through hands.
 - **Prompt:**
   > also the sticks are still goign throught the charachters hands
+- <a id="p35b"></a>**Mid-turn brief (P35b):** at 9:41 PM, while Claude was working, David pasted a long brief that opens "OFFICE CHAIR CHAOS — COMPLETE MAIN MENU CHARACTER PHYSICS, ANIMATION, RIGGING, AND VISUAL QUALITY OVERHAUL" ([full prompt](docs/prompt-archive/P35b.md)). This is the "owner's menu brief" in Claude's report.
 - **What came back:** The reply also covered a first main-menu pass, which it calls "the change of priorities". The report lists it as "Main menu character pass (owner's menu brief)". Resting hands are fused to the skin under them, and the stick arm, a shared torso sway, a leg drop and head glances were dragging that skin. In the menu, hands now stay planted, the stick arm is not posed, and each character got an idle personality (for example, Big Dave breathes deeply and the Salaryman slouches). Idle warping went from 9.7 cm to 2.6 cm worst. No hand points were inside a stick. Published as build d0fe96de (per the report).
 - **Decision:** Partly kept. Failure: sticks now stood 16 to 30 cm beside the hands, not in them. The hands have no fingers to grip with. In races the stick still passed through the palm. Chain: P35 then P36.
 
@@ -369,7 +371,7 @@ You can see that loop in this log:
 <a id="p39"></a>
 ### P39 · "Yes, start" (became the overnight race-map session)
 - **Date:** Nov 9, 2026, 12:54 AM AZ · **Who:** David Benjo · **Tool:** Claude Code (Claude Opus) plus Unity MCP, background research agents · **Craft:** level design, code
-- **Wanted:** At first, the P38 plan. A long race-map brief then arrived during the run; its text is not in the prompt archive. `OVERNIGHT_PROGRESS.md` says stick-hand separation and party mode "were next before this brief arrived", and the reports refer to the brief's parts up to "Part 21" (publishing off).
+- <a id="p39b"></a>**Wanted:** At first, the P38 plan. A long race-map brief, **P39b**, then arrived during the run (pasted at 1:10 AM; [full prompt](docs/prompt-archive/P39b.md)). It opens "OFFICE CHAIR CHAOS — SIX-HOUR AUTONOMOUS RACING MAP RESEARCH, DESIGN, AND UNITY DEVELOPMENT SESSION". `OVERNIGHT_PROGRESS.md` says stick-hand separation and party mode "were next before this brief arrived", and the reports refer to the brief's parts up to "Part 21" (publishing off).
 - **Prompt:**
   > Yes, start
 - **What came back:** About 4 h 40 min of work (`RaceMapDevelopment/FINAL_REPORT.md`):
@@ -379,7 +381,7 @@ You can see that loop in this log:
   - **Checks:** validation 554 pass, 0 fail. Not published.
 
   At 02:10 David saw that bots mistimed the elevator. Claude traced three causes and fixed them.
-- **Decision:** Kept, not published. Afterparty in Orbit scored last (5.70), but it was built because David named it (`MAP_RANKINGS.md`: "The owner's headline idea"). Failures: the Last Slice lift still takes a median 20 s against about 11 s expected. Bots still burn on Hot Desking flames about 1.3 times per race. The research web-search budget ran out, and the audit found about 88 claims tagged as verified that rest on excerpts. No human drove the maps. Chain: P39 then P40 then P41.
+- **Decision:** Kept, not published. Afterparty in Orbit scored last (5.70), but it was built because the P39b brief asked for it, a party with a fire-breathing dragon and an elevator to space (`MAP_RANKINGS.md`: "The owner's headline idea"). Failures: the Last Slice lift still takes a median 20 s against about 11 s expected. Bots still burn on Hot Desking flames about 1.3 times per race. The research web-search budget ran out, and the audit found about 88 claims tagged as verified that rest on excerpts. No human drove the maps. Chain: P39 then P40 then P41.
 
 <a id="p40"></a>
 ### P40 · "make the maps look nicer use assets from tripo, unity, and blender"
@@ -529,8 +531,8 @@ You can see that loop in this log:
 
 <a id="p63"></a>
 ### P63 · Forgotten Leftovers gas-boost item
-- **Date:** Nov 20, 2026, 4:59 PM AZ · **Who:** David Benjo · **Tool:** Claude Code (Claude Opus) plus Unity MCP · **Craft:** code, 3D art, sound, UX/UI
-- **Wanted:** A new boost item, a rotten burrito lunchbox that gives a 10-second fart-propelled boost. David supplied the model and the sound file.
+- **Date:** Nov 20, 2026, 4:59 PM AZ · **Who:** written by Luc Fourie (emailed to David on Nov 20, 1:50 PM, subject "tripo assets and prompt for fart", with the model and the sound attached); pasted by David · **Tool:** Claude Code (Claude Opus) plus Unity MCP · **Craft:** code, 3D art, sound, UX/UI
+- **Wanted:** A new boost item, a rotten burrito lunchbox that gives a 10-second fart-propelled boost. Luc supplied the model (`rotten food 3d model.glb`) and the sound (an MP3); David downloaded them from Luc's email.
 - **Prompt:** Pasted long-form prompt. Key lines:
   > Add a complete “Forgotten Leftovers” boost item to my existing Unity mobile chair racing game using these attached assets:
   >
@@ -560,10 +562,27 @@ You can see that loop in this log:
   - **Test.** The Play-mode test `OCCLeftoversTest` passed 20 of 20 checks (`RaceMapDevelopment/FORGOTTEN_LEFTOVERS.md`, `evidence/leftovers_test.md`). The work finished in the P64 session (the item is dated Nov 22).
 - **Decision:** Kept, with the format changes noted above. Later fixes in P64 and P66 changed the gas boost. Chain: P63 then P64 (lean taper and bot no-boost zones) then P66 (taper measured against the floor, rider-only squash).
 
+<a id="p63b"></a>
+### P63b · Luc's UI, controls and first-minute brief (pasted while Claude was working)
+- **Date:** Nov 22, 2026, 1:27 PM AZ · **Who:** written by Luc Fourie (emailed to David on Nov 19, 12:17 PM, subject "prompt for improved game user interface because it was too wordy"); pasted by David · **Tool:** Claude Code (Claude Opus) plus Unity MCP · **Craft:** UX/UI, controls, code
+- **Wanted:** A clearer opening menu, a simpler race setup, easier two-thumb touch controls, a better first minute for new players, and a cleaner HUD, without losing the chair chaos.
+- **Prompt:** Pasted long-form prompt. Key lines ([full prompt](docs/prompt-archive/P63b.md)):
+  > Preserve the game’s identity: funny office-chair physics, pushing with a stick, wobbling through corners, collisions, and entertaining wipeouts. Make the controls easier to understand while keeping room for skill.
+  >
+  > Target: a returning player can start their last-used race in no more than two taps from the main menu.
+  >
+  > All prompts must match the active input method. On mobile, show “Tap the item button” or highlight that button instead of keyboard/controller instructions.
+  >
+  > Do not turn the chair into a conventional car or remove all instability. The goal is controllable chaos.
+  >
+  > Make Race Again the primary action, with Change Track and Menu secondary.
+- **What came back:** The brief arrived while Claude was still on P63, so the work ran in the P64 session (see [P64](#p64)). Claude's UX pass, reported in `RaceMapDevelopment/UX_PASS_REPORT.md`, added a menu led by QUICK RACE, race setup with track previews, Training in 7 steps, touch presets (Classic, Simple, Easy) and a left-handed layout, multitouch fixes, hold-to-reset, a next-turn cue and a results screen with RACE AGAIN first. The UX test passed 24/24.
+- **Decision:** Kept and published in [P65](#p65). Claude's first report said QUICK RACE starts in one tap; it is two, which meets the brief's own "no more than two taps" target, and Claude corrected the report. Nothing was tried on a real phone, which the brief asked to be stated.
+
 <a id="p64"></a>
 ### P64 · Tripo props across the maps (plus the UX pass and item-tilt fixes)
 - **Date:** Nov 22, 2026, 1:32 PM AZ · **Who:** David Benjo · **Tool:** Claude Code (Claude Opus) plus Unity MCP; the project's TripoOptimizer for the Tripo GLBs · **Craft:** 3D art, level design, UX/UI, code
-- **Wanted:** The Tripo models in the attached zip placed on the maps that need them.
+- **Wanted:** The Tripo models in the attached zip placed on the maps that need them. The eight models are the ones Luc emailed to David on Nov 18 (subject "tripo assets"): mail cart, sorting workstation, conveyor belt, pneumatic mail station, pallet rack, pallet ramp, forklift and shipping crate.
 - **Prompt:** (the attached file path is shortened here)
   > tripoassets.zip"
   > also incorporate these assets across maps which need them
@@ -571,7 +590,7 @@ You can see that loop in this log:
   - **Tripo props.** Eight models: conveyor, crate, forklift, mail cart, pallet rack, pallet ramp, sorting desk and tube station. Claude optimized them, registered them and placed them visual-only, with no colliders. These match features named in P52.
     - Mail Room: the mail cart on the Trolley Run, three tube stations, four conveyors on the shelving tops, and rack end frames with a crate.
     - Warehouse: the forklift model on the forklift crossings, crate stacks, and a despatch corner with sorting desks and pallet ramps. The sorting desks were first tried in the Mail Room, but they were hidden behind 1.5 m walls, so they moved here.
-  - **UX pass.** In the same session Claude finished a UX pass based on "the UX brief". The prompt that asked for it is not among the extracted prompts. The pass added:
+  - **UX pass.** In the same session Claude finished a UX pass based on "the UX brief", which is Luc's brief, [P63b](#p63b). The pass added:
     - a new menu hierarchy with QUICK RACE;
     - race setup with track previews;
     - Training in 7 steps;
@@ -697,7 +716,7 @@ You can see that loop in this log:
     - No JavaScript hook could reach the bot autopilot, so Claude steered with keyboard input from a screen-reading script.
     - The first pushed take was 53.9 s. The browser had first misreported it as 10.2 s.
     - Take 4 replaced it at 45 s, without the "stuck-on-a-table stretch".
-  - The PLAN.md final-scope section was rewritten to "what we added and why" (7 rows). The reply says "as you asked", but that request is not among the extracted prompts.
+  - The PLAN.md final-scope section was rewritten to "what we added and why" (7 rows). The reply says "as you asked": David had asked for it at 2:56 PM while Claude was working (see [Messages sent while Claude was working](#messages-sent-while-claude-was-working)).
 - **Decision:** Kept. Claude flagged two problems before 4:30:
   - PLAN.md no longer covered the assignment's "what you cut and why".
   - The GitHub one-line description had typos ("Luc Foure", "jost", "moels").
@@ -812,7 +831,12 @@ You can see that loop in this log:
 <a id="lucs-contributions"></a>
 ## Luc's contributions
 
-This section lists only what the sources show. It does not put words in Luc's mouth.
+The team splits credit for the whole project 50/50 (team decision, Dec 9). This section lists only what the sources show Luc did. It does not put words in Luc's mouth.
+
+- **Forgotten Leftovers (Nov 20).** Luc wrote the whole brief for the gas-boost item and emailed it to David with the rotten-food model and the fart sound attached. David pasted it in as [P63](#p63). The item shipped in the Nov 22 build.
+- **UI, controls and first-minute brief (Nov 19).** Luc reviewed the build and wrote a brief on the menu, race setup, two-thumb controls, the HUD and Training. David pasted it in as [P63b](#p63b), and it became the Nov 22 UX pass.
+- **Mail Room and Warehouse models (Nov 18).** Luc emailed the eight Tripo models (mail cart, sorting workstation, conveyor belt, pneumatic mail station, pallet rack, pallet ramp, forklift, shipping crate) that Claude placed on the two new maps in [P64](#p64).
+- **Name ideas (Nov 19).** Luc suggested renaming the game, with "Chairborne" as his top pick and the tagline "Clock in. Roll out." The game is still called Office Chair Chaos.
 
 - **Playtest feedback, Nov 9 email (used in [P44](#p44), Nov 10).** Luc said the mesh chair, the whiteboard and the "monitor in the back" looked generated. He asked for sounds, faster music on a protein bar, pushers, a new map idea and per-map music. Sources: `RaceMapDevelopment/UNITY_IMPLEMENTATION_LOG.md` ("Classmate email changes (2026-11-10)"), `RaceMapDevelopment/LUC_FEEDBACK_REPORT.md`.
 - **Follow-up playtest (used in [P46](#p46), Nov 12).** He tested the public Unity Play link (P46: "This link is a reference to the build Luc tested"). `LUC_FEEDBACK_REPORT.md` says his pushers were already in the published Nov 10 build (cfd0c926), but only as a Customize option. He reported that the pushers were missing and the music did not speed up, and he asked for more map variety. P46 quotes him: "None of the 3d objects that I loaded as things to push a chair with are in the new link." and "Also the music doesn't speed up when a protein bar is eaten."
@@ -822,11 +846,11 @@ This section lists only what the sources show. It does not put words in Luc's mo
 - **Pitch and showcase roles.** In P08 David set Luc's presenting part at 1:30. `pitch/speaker-notes.md` assigns Luc slide 1 (Studio), slide 3 (One Visual) and slide 7 (The Ask, "Luc (+ David)"), about 1:30 of the 5:30 talk. The script was written with Claude, so it shows the assignment, not Luc's own words. The sources do not record the delivery itself.
 - **Credit and team records.** In [P11](#p11) David asked for "the same things for both of us for now", and slide 1 gave David and Luc identical Co-founder cards. `TEAM_POLICY.md` gives Luc presentation and pitch, playtesting and feedback, and marketing, with the final say on presentation and marketing. The Canvas group lists the studio as David and Luc Fourie ([P69](#p69)), and the Dec 2 submission was a group submission ([P81](#p81)).
 - **Kept in the loop.** On Dec 2 the final slide show, speaker notes, game link and repo link were emailed to Luc at 4:48 PM ([P82/P83](#p82)).
-- **Not shown by the sources:** who made the Forgotten Leftovers model and sound ([P63](#p63)) or the `tripoassets.zip` models ([P64](#p64)). P25 and P26 mention "my friend", but the sources do not say who that is.
+- **Not shown by the sources:** which tool made Luc's sounds, or how he drafted his briefs. (His model emails are titled "tripo assets".) P25 and P26 mention "my friend", but the sources do not say who that is.
 
 ### Luc's own prompts
 
-No prompts typed by Luc are in the sources used for this log. Luc's work is listed above from the project records.
+Two long prompts in this log were written by Luc: [P63](#p63) (Forgotten Leftovers, emailed Nov 20) and [P63b](#p63b) (UI and controls, emailed Nov 19). Both full texts are in [`docs/prompt-archive/`](docs/prompt-archive/). David pasted them into Claude Code.
 
 ---
 
@@ -932,10 +956,12 @@ Every prompt typed into Claude Code for this project. Times are Arizona time.
 | P33 | Nov 8, 8:10 PM | "work on all of these." | [P33](#p33) |
 | P34 | Nov 8, 9:11 PM | Physics brief: wheels sinking in turns | [P34](#p34) |
 | P35 | Nov 8, 9:32 PM | Sticks through the characters' hands | [P35](#p35) |
+| P35b | Nov 8, 9:41 PM | Main-menu character overhaul brief (pasted mid-turn) | [P35b](#p35b) |
 | P36 | Nov 8, 10:34 PM | Main-menu warping brief, verified visual comparisons ★ | [P36](#p36) |
 | P37 | Nov 8, 10:34 PM | Request interrupted (the P36 work ran in this turn) | [P36](#p36) |
 | P38 | Nov 9, 12:53 AM | Plan for the next 6 hours | [P38](#p38) |
 | P39 | Nov 9, 12:54 AM | "Yes, start" (overnight race-map session) | [P39](#p39) |
+| P39b | Nov 9, 1:10 AM | Six-hour race-map brief (pasted mid-turn) | [P39b](#p39b) |
 | P40 | Nov 9, 11:05 AM | Make the maps look nicer | [P40](#p40) |
 | P41 | Nov 9, 2:13 PM | "Signed in now": Tripo hero models | [P41](#p41) |
 | P42 | Nov 9, 2:48 PM | "Not yet" (do not publish) | [P41](#p41) |
@@ -959,7 +985,8 @@ Every prompt typed into Claude Code for this project. Times are Arizona time.
 | P60 | Nov 18, 4:14 AM | Continue for the next few hours | [P60](#p60) |
 | P61 | Nov 18, 4:25 AM | Publish once done | [P60](#p60) |
 | P62 | Nov 18, 6:13 AM | "is it published yet?" | [P60](#p60) |
-| P63 | Nov 20, 4:59 PM | Forgotten Leftovers gas-boost item | [P63](#p63) |
+| P63 | Nov 20, 4:59 PM | Forgotten Leftovers gas-boost item (written by Luc) | [P63](#p63) |
+| P63b | Nov 22, 1:27 PM | UI and controls brief (written by Luc; pasted mid-turn) | [P63b](#p63b) |
 | P64 | Nov 22, 1:32 PM | Place the Tripo props zip across the maps | [P64](#p64) |
 | P65 | Nov 22, 7:07 PM | "Build and publish" | [P65](#p65) |
 | P66 | Nov 29, 5:41 AM | QA overhaul: wheels and full audit ★ | [P66](#p66) |
@@ -981,3 +1008,53 @@ Every prompt typed into Claude Code for this project. Times are Arizona time.
 | P82 | Dec 2, 4:04 PM | Email the slide show to myself | [P82](#p82) |
 | P83 | Dec 2, 4:11 PM | Corrected email: school account to David and Luc | [P82](#p82) |
 | P84 | Dec 9, 1:59 AM | Capstone Write-up | [P84](#p84) |
+
+<a id="messages-sent-while-claude-was-working"></a>
+## Messages sent while Claude was working
+
+Claude Code lets you type while it is busy. These messages were queued into the running turn, so the first pass of this log missed them. They are listed here verbatim (typos kept), with the entry whose turn they arrived in. The three long briefs sent this way have their own IDs: [P35b](#p35b), [P39b](#p39b) and [P63b](#p63b).
+
+| Time (AZ) | Message | During |
+|---|---|---|
+| Nov 3, 11:55 PM | "i put both tripo and eleven labs in your browser" | [P00](#p00) |
+| Nov 4, 12:44 AM | "continue, keep polishing dont stop until 7am" | [P00](#p00) |
+| Nov 4, 7:07 AM | "how is eveything going?" | [P00](#p00) |
+| Nov 4, 11:36 AM | "also fix how the charchaters sit on the chairs as thewy currently are sitting through thte chair" | [P03](#p02) |
+| Nov 4, 11:36 AM | "also create animations for the charchters, allow them to feel more natural and comfortable, they are currently stiff, for the the knight, maybe when he turns his helment leans with it a bit too, stuff like that" | [P03](#p02) |
+| Nov 4, 11:37 AM | "also polish out the desingn of the chairs, they are choppy and blocky and not veyr round on the wheels" | [P03](#p02) |
+| Nov 4, 11:38 AM | "also when you change the wheels of the chairs, the plastic on es are currently staying and the new wheels are being put beside the plastic ones rather than replacing them, fix that" | [P03](#p02) |
+| Nov 4, 11:51 AM | "for additonal assests to decorate the rooms use assets made by other people off of tripo or blender rather than wating tripo tokens" | [P03](#p02) |
+| Nov 4, 2:25 PM | "in 20 minutes i will need you to pause work on the game" | [P06](#p04) |
+| Nov 4, 2:35 PM | "take a 5 minute break" | [P07](#p04) |
+| Nov 4, 3:13 PM | "also make a trailer, i need this all done within an hour. so if you think you wont be able to add the cardbaord box and powerups and do everyhting else at that time, then skip the cardbaord box and powerups for now" | [P08](#p08) |
+| Nov 4, 3:32 PM | "ypu can skip the end race immedietly part, focus on the assignment for the next 30 minutes rather than the game, the game can look buggy for now, we can fix that later. give me the trailer, teh completed slideshow with the images and if at the end possible a unity play link" | [P08](#p08) |
+| Nov 4, 3:38 PM | "make sure the trailer works, its included in the slideshow, it follows all the correct rubrics" | [P08](#p08) |
+| Nov 4, 3:47 PM | "update the pitch to have the photos inside and the trailer" | [P08](#p08) |
+| Nov 4, 3:51 PM | "for now skip on publishing it" | [P08](#p08) |
+| Nov 4, 3:51 PM | "i need the slides done now, you have 15 minutes to get them done edited and good" | [P08](#p08) |
+| Nov 4, 3:51 PM | "plus include the trailer" | [P08](#p08) |
+| Nov 4, 4:05 PM | "i meant google slides" | [P09](#p09) |
+| Nov 4, 4:09 PM | "i have 1 minute" | [P10](#p09) |
+| Nov 4, 4:40 PM | "i also put my google drive access inside your web so take it straight to the web with the trailer inside already." | [P12](#p12) |
+| Nov 5, 1:49 PM | "mute the sound you make so i dont need to hear it, just to clarify im not telling you to mute the game as a whole, rather just your web browser for the next few hours" | [P24](#p24) |
+| Nov 5, 4:15 PM | "stop for now, we will continue later" | [P24](#p24) |
+| Nov 5, 6:46 PM | "and all of the players are going through the chairs, and the rendering of each charachter is still smooshed or chopy" | [P27](#p27) |
+| Nov 5, 6:47 PM | [screenshot] "and the stick is goign through all of them" | [P27](#p27) |
+| Nov 5, 6:47 PM | [screenshot] "this chair is still rendered poorly and missing a wheel" | [P27](#p27) |
+| Nov 5, 7:12 PM | "pause. i actually need to go right now" | [P28](#p28) |
+| Nov 8, 4:38 PM | "the knees are bugging on the charahcter. the stick need to push off the ground." | [P31](#p31) |
+| Nov 8, 4:40 PM | "fix the maps, the desks should be grounded to the ground. and on the race way there are random props thrown around" | [P31](#p31) |
+| Nov 8, 9:30 PM | "also rename the rugby player, to "The Sports Crashout"" | [P34](#p34) |
+| Nov 8, 10:36 PM | [screenshot] "this is a good example of somethign thats not right, her legs are through the chair and the stick is through her" | [P36](#p36) |
+| Nov 8, 10:36 PM | [screenshot] "and the hover wheels should be attached diferently, roatted them 180 degrees horizontally" | [P36](#p36) |
+| Nov 9, 2:02 AM | "the ai's you are using to test the game are not doing good at the levator, they arnt timing it well" | [P39](#p39) |
+| Nov 10, 5:35 PM | "once you add the things discussed in the email, publish a new link" | [P44](#p44) |
+| Nov 12, 3:19 PM | "i logged in" | [P51](#p48) |
+| Nov 22, 1:30 PM | [the P63b UX brief pasted again, identical text] | [P63](#p63) |
+| Nov 22, 1:31 PM | [the P63 Forgotten Leftovers brief pasted again] | [P63](#p63) |
+| Nov 22, 1:32 PM | "like the mail room" | [P64](#p64) |
+| Nov 22, 1:32 PM | "okay, i expect you to run for hours while im gone working on all of this" | [P64](#p64) |
+| Dec 2, 2:56 PM | "for this part, instead of putting what we cut and why, mention what we added and why updated to show what you cut and why." | [P72](#p69) |
+| Dec 2, 3:02 PM | "start first by filling in the repository" | [P72](#p69) |
+| Dec 2, 4:46 PM | "do it again, also send the newest game link" | [P83](#p82) |
+| Dec 9, 2:02 AM | "the team brought the creativity and the idea of the game. We also brought the collaboration and mixed our ideas together through communications. we also built the bones of the game through prompting the idea with cvhatgpt before even sending it ot claud ecode. then we sent it to cclaude code and every time we launched a new update we would play test it screenshot what went wrong, things to fix, etcc. thigst htat the ai cant catch yet. and each playthrough we would note what creative elements stayed, what we want to add, and what claude removed. and based off of that we would create new prompt to adjust the game to maintain the human touch, our creativity, as well as make sure its working and fun." | [P84](#p84) |

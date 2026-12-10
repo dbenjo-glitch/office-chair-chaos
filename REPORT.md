@@ -435,7 +435,7 @@ See the price table in section 9.2. They are cosmetic only.
   - `screech`: hard slides, wipeouts and rams.
 - **Leftovers clip:** `fart_boost.mp3` (10 s), sent by Luc with his P63 brief.
 - **Haptics** (`Core/Haptics.cs`): TIPPING!, item use, wipeouts and push ticks. They respect the Vibration setting. iOS Safari ignores web vibration.
-- **Tried and dropped:** ElevenLabs. "ElevenLabs didn't work because I couldn't get a downloadable file out of it" (Claude, P02).
+- **Tried and dropped (by Claude):** ElevenLabs. "ElevenLabs didn't work because I couldn't get a downloadable file out of it" (Claude, P02). Luc later made his sound effects in ElevenLabs himself (see Luc's reflection).
 - **Not done:** no human listened to and tuned the mix. Volumes were "set by numbers, not by ear" (`LUC_FEEDBACK_REPORT.md`).
 
 ## 14. UX flow, screen by screen
@@ -611,7 +611,7 @@ Every build went back to a human, who decided what was still wrong and what stay
 | Hero 3D models | Tripo AI in the browser, then `TripoOptimizer` | Free use of credits ([P00](PROMPT_LOG.md#p00)); a cheaper 25-credit setting when credits ran low ([P41](PROMPT_LOG.md#p41)) | Blender asked for in [P40](PROMPT_LOG.md#p40) but not installed, so Tripo plus code was used |
 | Decor 3D models | CC0 models (Kenney, Quaternius, CreativeTrio) from Poly Pizza | "use CC0 community models first and save Tripo credits for hero assets" (`ASSET_CREDITS.md`) | Kenney's direct link failed with a 403, so Claude switched to Poly Pizza ([P03](PROMPT_LOG.md#p03)) |
 | Textures and simple props | Procedural textures and primitives in code | Cheap, and replaced props that "look generated" ([P44](PROMPT_LOG.md#p44)) | Tripo desk and whiteboard dropped |
-| Sound and music | Code-synthesized SFX and music; Luc's 4 MP3s; the Leftovers MP3 | Speaker notes: "made in code by Claude, not ElevenLabs" | ElevenLabs dropped: no downloadable file ([P02](PROMPT_LOG.md#p02)) |
+| Sound and music | Code-synthesized SFX and music; Luc's 4 MP3s; the Leftovers MP3 | Speaker notes: "made in code by Claude, not ElevenLabs" Claude's own ElevenLabs attempt was dropped: no downloadable file ([P02](PROMPT_LOG.md#p02)). Luc used ElevenLabs himself to make his sound effects (Luc's reflection) |
 | Trailer | Headless Edge recording of the web build; captions by Claude | [P08](PROMPT_LOG.md#p08), [P72](PROMPT_LOG.md#p72), `trailer/README.md` | YouTube embed dropped at "create a channel" ([P16](PROMPT_LOG.md#p16)); Google Drive video would not load in Claude's browser ([P14](PROMPT_LOG.md#p14)) |
 | Pitch deck | HTML deck, PDF, PPTX, Google Slides | [P08](PROMPT_LOG.md#p08) to [P14](PROMPT_LOG.md#p14); the final HTML deck plays the trailer ([P80](PROMPT_LOG.md#p80)) | — |
 | Hosting | Unity Play (web build) | A shareable link ([P19](PROMPT_LOG.md#p19)) | itch.io suggested for Party Mode ([P24](PROMPT_LOG.md#p24), [P38](PROMPT_LOG.md#p38)) but not used |
@@ -689,10 +689,14 @@ Every build went back to a human, who decided what was still wrong and what stay
 
 ## David's reflection
 
-*Drafted from David's prompts for him to review and rewrite in his own words before submission.*
+*Built from David's own words in his prompts, with the prompt IDs they come from.*
 
 I started with ChatGPT and turned that design doc into "a big step by step prompt" for Claude Code ([P08](PROMPT_LOG.md#p08)). After that, Claude wrote the code and made most of the models (Luc sent the rest), and my job was to play each build and say what was wrong. Often Claude said something was fixed and I could still see it: "the charchters are droopy and back to being through the chairs" ([P08](PROMPT_LOG.md#p08)), "hes still not on the chair" ([P27](PROMPT_LOG.md#p27)), "the sticks are still goign throught the charachters hands" ([P35](PROMPT_LOG.md#p35)). So my prompts got stricter. In [P36](PROMPT_LOG.md#p36) I wrote "make varified visual comparisons your measure of success", and the wheel brief banned hiding the problem ([P66](PROMPT_LOG.md#p66)). I also made the design calls: a Jackbox-style party mode and push sticks so the effort shows ([P24](PROMPT_LOG.md#p24)), wider chairs instead of smaller riders ([P30](PROMPT_LOG.md#p30)), and pusher skins from Luc's models ([P48](PROMPT_LOG.md#p48)). I decided when to publish ("Not yet", then "ok publish it", [P42](PROMPT_LOG.md#p42), [P43](PROMPT_LOG.md#p43)) and checked the repo before submitting ([P74](PROMPT_LOG.md#p74)). As I wrote about the wheel slide: "as a human/ the developer i can tell" ([P77](PROMPT_LOG.md#p77)).
 
 ## Luc's reflection
 
-_Luc's written reflection was not available when this report was compiled. His documented contributions are listed in [Who did what](#who-did-what). If Luc writes his own reflection, it replaces this note._
+*Written by Luc Fourie (sent by email on Dec 9). Quoted as he wrote it.*
+
+> For the office chair project, I helped come up with creative ideas for the game and made assets using Tripo and ElevenLabs. I decided what I wanted the assets to look and sound like, and the AI generated 3D models and sound effects based on my descriptions. I learned that AI is useful for quickly turning an idea into something I can see or hear. It also makes it easier to try different versions. I still had to decide what fit the game. A model can look good on its own and feel out of place next to the other objects, and a sound can be funny the first time but get annoying after a few plays. AI helped me make assets faster, and I used my own judgment to decide which ones made sense for the player.
+
+Where this shows in the prompt archive: his pusher models and four sound effects ([P44](PROMPT_LOG.md#p44), [P46](PROMPT_LOG.md#p46), [P48](PROMPT_LOG.md#p48)), the Mail Room and Warehouse models ([P64](PROMPT_LOG.md#p64)), the Forgotten Leftovers brief, model and sound ([P63](PROMPT_LOG.md#p63)), and the UI and controls brief ([P63b](PROMPT_LOG.md#p63b)). His point that a sound "can be funny the first time but get annoying after a few plays" matches the giggle cooldown added in the [P46](PROMPT_LOG.md#p46) run.

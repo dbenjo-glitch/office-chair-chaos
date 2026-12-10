@@ -51,10 +51,10 @@ Supplied by Luc Fourie by email for the AME 294 class project. Originals are kep
 
 | id | file | what it is | notes |
 |---|---|---|---|
-| giggle | Audio/giggle.mp3 | giggle when a paper stack or pen knocks someone off | AI-generated sound effect per its file name |
-| wallhit | Audio/wallhit.mp3 | chair hitting a wall or prop | AI-generated sound effect per its file name |
-| roll | Audio/roll.mp3 | looping chair-rolling sound | AI-generated sound effect per its file name |
-| screech | Audio/screech.mp3 | tyre screech on hard turns, wipeouts and bumps | AI-generated sound effect per its file name |
+| giggle | Audio/giggle.mp3 | giggle when a paper stack or pen knocks someone off | made by Luc in ElevenLabs |
+| wallhit | Audio/wallhit.mp3 | chair hitting a wall or prop | made by Luc in ElevenLabs |
+| roll | Audio/roll.mp3 | looping chair-rolling sound | made by Luc in ElevenLabs |
+| screech | Audio/screech.mp3 | tyre screech on hard turns, wipeouts and bumps | made by Luc in ElevenLabs |
 | stick_paddle | Models/stick_paddle.prefab | rowing (kayak) paddle pusher | Tripo model, reduced to 3,950 triangles |
 | stick_noodle | Models/stick_noodle.prefab | pool noodle pusher | Tripo model, reduced to 4,990 triangles, slimmed in PushStick |
 | stick_blower | Models/stick_blower.prefab | leaf blower pusher | Tripo model, reduced to 3,553 triangles |

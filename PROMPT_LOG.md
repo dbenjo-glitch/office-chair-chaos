@@ -846,7 +846,8 @@ The team splits credit for the whole project 50/50 (team decision, Dec 9). This 
 - **Pitch and showcase roles.** In P08 David set Luc's presenting part at 1:30. `pitch/speaker-notes.md` assigns Luc slide 1 (Studio), slide 3 (One Visual) and slide 7 (The Ask, "Luc (+ David)"), about 1:30 of the 5:30 talk. The script was written with Claude, so it shows the assignment, not Luc's own words. The sources do not record the delivery itself.
 - **Credit and team records.** In [P11](#p11) David asked for "the same things for both of us for now", and slide 1 gave David and Luc identical Co-founder cards. `TEAM_POLICY.md` gives Luc presentation and pitch, playtesting and feedback, and marketing, with the final say on presentation and marketing. The Canvas group lists the studio as David and Luc Fourie ([P69](#p69)), and the Dec 2 submission was a group submission ([P81](#p81)).
 - **Kept in the loop.** On Dec 2 the final slide show, speaker notes, game link and repo link were emailed to Luc at 4:48 PM ([P82/P83](#p82)).
-- **Not shown by the sources:** which tool made Luc's sounds, or how he drafted his briefs. (His model emails are titled "tripo assets".) P25 and P26 mention "my friend", but the sources do not say who that is.
+- **Tools.** In his reflection (REPORT.md, Dec 9) Luc says he made his assets with Tripo (3D models) and ElevenLabs (sound effects), describing what he wanted and choosing what fit the game.
+- **Not shown by the sources:** how he drafted his briefs. P25 and P26 mention "my friend", but the sources do not say who that is.
 
 ### Luc's own prompts
 
